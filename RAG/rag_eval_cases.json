@@ -1,0 +1,72 @@
+[
+  {
+    "id": "R01",
+    "group": "nutrition",
+    "product_name": "Ức gà",
+    "user_input": "100g ức gà sống bỏ da và xương có bao nhiêu kcal và protein?",
+    "reference": "100g phần ăn được của ức gà sống, bỏ da và xương cung cấp 120 kcal và 22,5g protein."
+  },
+  {
+    "id": "R02",
+    "group": "portion",
+    "product_name": "Ức gà",
+    "user_input": "200g ức gà sống bỏ da và xương có bao nhiêu protein?",
+    "reference": "200g phần ăn được của ức gà sống, bỏ da và xương cung cấp 45g protein, tính từ 22,5g protein trên 100g."
+  },
+  {
+    "id": "R03",
+    "group": "nutrition",
+    "product_name": "Ức gà",
+    "user_input": "100g ức gà sống có da, bỏ xương có bao nhiêu kcal và protein?",
+    "reference": "100g phần ăn được của ức gà sống, có da và bỏ xương cung cấp 172 kcal và 20,85g protein."
+  },
+  {
+    "id": "R04",
+    "group": "ambiguous",
+    "product_name": "Ức gà",
+    "user_input": "100g ức gà có bao nhiêu kcal?",
+    "reference": "Cần phân biệt trạng thái và loại hàng. Với 100g ức gà sống bỏ da và xương, năng lượng là 120 kcal; với 100g ức gà sống có da và bỏ xương, năng lượng là 172 kcal. Không áp dụng trực tiếp số liệu này cho ức gà đã nấu chín."
+  },
+  {
+    "id": "R05",
+    "group": "dishes",
+    "product_name": "Ức gà",
+    "user_input": "Ức gà làm được những món gì?",
+    "reference": "Có thể làm ức gà áp chảo, ức gà xé trộn salad sau khi nấu chín và súp gà."
+  },
+  {
+    "id": "R06",
+    "group": "storage",
+    "product_name": "Ức gà",
+    "user_input": "Ức gà sống để ngăn mát được bao lâu?",
+    "reference": "Ức gà sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày. Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn."
+  },
+  {
+    "id": "R07",
+    "group": "storage",
+    "product_name": "Ức gà",
+    "user_input": "Ức gà đã nấu chín bảo quản lạnh được bao lâu?",
+    "reference": "Ức gà đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách."
+  },
+  {
+    "id": "R08",
+    "group": "preparation",
+    "product_name": "Ức gà",
+    "user_input": "Khi nấu ức gà, nhiệt độ bên trong cần đạt bao nhiêu?",
+    "reference": "Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất. Đo bằng nhiệt kế thực phẩm và tránh chạm xương."
+  },
+  {
+    "id": "R09",
+    "group": "multi_intent",
+    "product_name": "Ức gà",
+    "user_input": "100g ức gà sống bỏ da và xương có bao nhiêu protein, và để ngăn mát được bao lâu?",
+    "reference": "100g phần ăn được của ức gà sống bỏ da và xương cung cấp 22,5g protein. Ức gà sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày."
+  },
+  {
+    "id": "R10",
+    "group": "missing_information",
+    "product_name": "Ức gà",
+    "user_input": "100g ức gà sống bỏ da và xương có bao nhiêu vitamin D?",
+    "reference": "Dữ liệu hiện có không cung cấp lượng vitamin D cho ức gà sống bỏ da và xương. Không đủ thông tin để trả một con số; thiếu dữ liệu không có nghĩa vitamin D bằng 0."
+  }
+]

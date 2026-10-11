@@ -1,1234 +1,1321 @@
-\# CẨM NANG NÔNG SẢN: CÁC LOẠI THỊT TƯƠI SỐNG \& PHÂN LOẠI CHI TIẾT (CHUẨN HÓA DỮ LIỆU RAG)
+# CẨM NANG NÔNG SẢN: CÁC LOẠI THỊT TƯƠI SỐNG & TRỨNG
 
+---
 
+# THỊT BA CHỈ LỢN (BA RỌI HEO)
 
-\---
+## Thịt ba chỉ lợn: Nhận diện và tên gọi
 
+- Phần thịt có các lớp nạc và mỡ xen kẽ; tỷ lệ mỡ thay đổi theo miếng.
 
+## Thịt ba chỉ lợn: Cách chọn
 
-\# THỊT BA CHỈ LỢN (BA RỌI HEO)
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt ba chỉ lợn: Có thể làm những món gì
 
-\## Thịt ba chỉ lợn: Đặc điểm nhận diện \& Phân hạng quy cách
+- Ba chỉ kho trứng; ba chỉ nướng; ba chỉ luộc; ba chỉ xào.
 
-\- Nằm ở phần bụng lợn, gồm các lớp thịt nạc và mỡ xếp chồng xen kẽ nhau thành 3 - 5 dải đều đặn từ lớp da vào trong. Tỷ lệ nạc và mỡ cân đối (khoảng 60% nạc - 40% mỡ hoặc 70% nạc - 30% mỡ).
+## Thịt ba chỉ lợn: Sơ chế và chế biến
 
-\- Ba chỉ rút sườn là phần ngon nhất: thớ thịt dày, phẳng phiu, các lớp liên kết chặt chẽ không bị rời rạc. Khi nấu chín, mỡ thơm ngậy giòn trong suốt, thịt nạc mềm ngọt không bị khô xác.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
-\- Tiêu chuẩn phân hạng:
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-&#x20; + Hạng 1 (VIP): Ba chỉ rút sườn vuông vức, đủ 5 dải nạc mỡ đan xen đều đặn, bì mỏng dưới 0.3cm, không dính mỡ khổ dày.
+## Thịt ba chỉ lợn: Bảo quản
 
-&#x20; + Hạng 2: Ba chỉ dải bì dày, tỷ lệ mỡ chiếm trên 50% hoặc dải ba chỉ mỏng sát bầu vú.
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Thịt ba chỉ lợn: Lưu ý khi sử dụng
 
-\## Thịt ba chỉ lợn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Chọn miếng ba chỉ có dải nạc và mỡ dính chặt khít vào nhau, không bị lỏng lẻo hay rách rời khi cầm lên. Thịt nạc có màu hồng tươi hoặc đỏ nhạt sáng; lớp mỡ có màu trắng đục tự nhiên; lớp da mỏng sạch lông.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Mặt cắt se khô ráo, không bị nhớt; dùng đầu ngón tay ấn vào thấy đàn hồi tốt, vết lõm biến mất ngay lập tức.
+## Thịt ba chỉ lợn: Dinh dưỡng — thịt ba chỉ lợn sống, cả nạc và mỡ
 
-\- Tránh chọn miếng thịt có lớp mỡ vàng ố, nạc đỏ bầm thâm xỉn, hoặc giữa thớ thịt nạc có các hạt trắng đục li ti như hạt gạo (thịt lợn gạo nhiễm ấu trùng sán).
+- Cơ sở: **100 g phần ăn được**, thịt ba chỉ lợn sống, cả nạc và mỡ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt ba chỉ lợn. Bản ghi gốc: Pork, fresh, belly, raw.
+- Năng lượng: 518 kcal; protein: 9,34 g; chất béo: 53,01 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 185 mg; natri: 32 mg; canxi: 5 mg; sắt: 0,52 mg.
+- Vitamin C: 0,3 mg; vitamin A (RAE): 3 µg; vitamin B12: 0,84 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 167812, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/167812/nutrients).
 
+---
 
-\## Thịt ba chỉ lợn: Có thể làm những món gì \& Mẹo sơ chế
+# THỊT MÁ ĐÀO LỢN (NẠC MÁ HEO)
 
-\- Mẹo sơ chế khử mùi hôi: Cạo sạch lông tơ ở bì, chà xát muối hạt và chanh tươi lên toàn bộ miếng thịt rồi rửa lại bằng nước sạch; chần sơ qua nước sôi có thả vài lát gừng tươi và củ hành đập dập trong 2 phút rồi vớt ra xối nước lạnh để bì giòn.
+## Thịt má đào lợn: Nhận diện và tên gọi
 
-\- Món kho \& rim: Thịt kho tàu với trứng cút/trứng vịt nước dừa xiêm, ba chỉ kho tiêu đen nồi đất, ba chỉ kho dưa cải chua, ba chỉ rim mắm ruốc sả ớt.
+- Thịt vùng má, có mô liên kết; quy cách cắt và tỷ lệ mỡ tùy sản phẩm.
 
-\- Món quay \& nướng: Ba chỉ quay giòn bì nổ cốm, ba chỉ nướng riềng mẻ than hoa, ba chỉ nướng sa tế/mật ong nồi chiên không dầu, ba chỉ một nắng chiên giòn.
+## Thịt má đào lợn: Cách chọn
 
-\- Món luộc \& xào: Ba chỉ luộc chấm mắm tôm/mắm tép cuộn bánh tráng rau sống, ba chỉ xào chua ngọt, ba chỉ xào sả ớt.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt má đào lợn: Có thể làm những món gì
 
-\## Thịt ba chỉ lợn: Quy cách bảo quản
+- Má đào xào hành tây; má đào nướng; má đào hấp gừng.
 
-\- Ngăn mát tủ lạnh (0 - 4°C): Thấm thật khô nước, bọc kín bằng màng bọc thực phẩm hoặc túi hút chân không, bảo quản được trong 2 - 3 ngày.
+## Thịt má đào lợn: Sơ chế và chế biến
 
-\- Ngăn đông đá (-18°C): Cắt thành từng tảng hoặc chia phần vừa bữa ăn, bọc kín khí trữ đông dùng tốt nhất trong vòng 3 - 4 tháng.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
+## Thịt má đào lợn: Bảo quản
 
-\## Thịt ba chỉ lợn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Cung cấp khoảng 260 kcal/100g, giàu Protein động vật, Vitamin B1, B6, Kẽm và Axit béo. Người bị rối loạn mỡ máu, cao huyết áp hoặc gan nhiễm mỡ nên hạn chế ăn phần mỡ thừa.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn thịt lợn cùng lúc với gan dê (dễ gây đầy hơi, trướng bụng) hoặc thịt chim cút (phản ứng sinh nhiệt khó tiêu); tránh nấu cùng cam thảo.
+## Thịt má đào lợn: Lưu ý khi sử dụng
 
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\## Thịt ba chỉ lợn: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+## Thịt má đào lợn: Dinh dưỡng — dữ liệu cần bổ sung
 
-\- Sản lượng ổn định quanh năm.
+- Chưa có bản ghi dinh dưỡng khớp đủ loài hoặc phần thực phẩm trong các nguồn đã đối chiếu. Má đào là phần cơ má; không thay bằng bản ghi jowl có nhiều mỡ hoặc thịt lợn nạc chung.
+- Chưa gán số kcal, protein, chất béo, carbohydrate hoặc vi chất. Thiếu số liệu không có nghĩa là bằng 0.
+- Cần bổ sung nguồn phân tích đúng sản phẩm, nêu rõ trạng thái và 100 g phần ăn được; nếu có nhãn dinh dưỡng, dùng số liệu trên nhãn cho đúng hàng bán.
 
-\- Nguồn nuôi chất lượng cao: Hệ thống chăn nuôi an toàn sinh học VietGAP tại Đồng Nai, Bình Phước, Hà Nam; lợn đen bản địa thả đồi tại Hà Giang, Cao Bằng, Sơn La.
+Nguồn đối chiếu: [Viện Dinh dưỡng 2007](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf) và [USDA SR Legacy 2018](https://fdc.nal.usda.gov/download-datasets/).
 
+---
 
+# THỊT NẠC VAI / NẠC DĂM LỢN
 
-\---
+## Thịt nạc vai: Nhận diện và tên gọi
 
+- Thịt vùng vai, có thể xen mỡ; thường dùng thái miếng hoặc xay.
 
+## Thịt nạc vai: Cách chọn
 
-\# THỊT MÁ ĐÀO LỢN (NẠC MÁ HEO)
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt nạc vai: Có thể làm những món gì
 
-\## Thịt má đào lợn: Đặc điểm nhận diện \& Phân hạng quy cách
+- Nạc vai kho; thịt viên; nạc vai nướng.
 
-\- Là phần cơ nạc nằm áp sát gò má bên trong hàm dưới của con lợn; mỗi con lợn chỉ có đúng 2 miếng thịt má đào (trọng lượng khoảng 200g - 350g/con), là phần thịt hiếm và đắt giá.
+## Thịt nạc vai: Sơ chế và chế biến
 
-\- Thớ thịt nạc đỏ hồng xen kẽ các đường gân tơ và vân mỡ mỏng đan chéo chằng chịt tựa như vân đá cẩm thạch. Khác với thịt nọng (chủ yếu là mỡ giòn), má đào hầu như là nạc nguyên chất có gân tơ nên ăn cực kỳ mềm, mọng nước và giòn sần sật, không bị khô bã hay ngấy mỡ.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
-\- Phân hạng: Hàng tuyển chọn mổ tươi trong ngày, thớ gân cẩm thạch dày khít, không bị dính diềm mỡ họng ngoài.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
+## Thịt nạc vai: Bảo quản
 
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\## Thịt má đào lợn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\- Miếng thịt nhỏ gọn, dẹt, thớ săn chắc, đường vân gân trắng li ti phân bố đều. Thịt có màu hồng đào tươi sáng tự nhiên, ấn tay vào thấy dẻo dính nhẹ đặc trưng của thịt tươi mới mổ, đàn hồi cực tốt.
+## Thịt nạc vai: Lưu ý khi sử dụng
 
-\- Tránh mua miếng thịt bị chảy nhớt, có mùi ôi tanh hoặc ngả màu xám nhạt do rã đông nhiều lần.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Thịt nạc vai: Dinh dưỡng — thịt vai lợn sống, chỉ phần nạc
 
-\## Thịt má đào lợn: Có thể làm những món gì \& Mẹo sơ chế
+- Cơ sở: **100 g phần ăn được**, thịt vai lợn sống, chỉ phần nạc; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt nạc vai. Bản ghi gốc: Pork, fresh, shoulder, whole, separable lean only, raw.
+- Năng lượng: 148 kcal; protein: 19,55 g; chất béo: 7,14 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: chưa có số liệu.
+- Kali: 341 mg; natri: 76 mg; canxi: 14 mg; sắt: 1,22 mg.
+- Vitamin C: 0,8 mg; vitamin A (RAE): 2 µg; vitamin B12: 0,84 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Mẹo sơ chế: Rửa sạch với nước muối loãng, dùng dao lạng bỏ lớp màng mỏng bên ngoài; thái lát mỏng ngang thớ để giữ trọn độ giòn mọng.
+Nguồn: [USDA FoodData Central — FDC 167845, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/167845/nutrients).
 
-\- Món xào nhanh: Má đào xào hành tây cần tỏi, má đào xào sả ớt cay, má đào xào ngồng tỏi, má đào xào ớt chuông.
+## Thịt nạc vai: Dinh dưỡng — thịt vai lợn sống, cả nạc và mỡ
 
-\- Món nướng \& áp chảo: Má đào ướp mắc khén nướng than hoa, má đào nướng sa tế nồi chiên không dầu, má đào áp chảo sốt bơ tỏi tiêu đen.
+- Cơ sở: **100 g phần ăn được**, thịt vai lợn sống, cả nạc và mỡ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt nạc vai. Bản ghi gốc: Pork, fresh, shoulder, whole, separable lean and fat, raw.
+- Năng lượng: 236 kcal; protein: 17,18 g; chất béo: 17,99 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 302 mg; natri: 65 mg; canxi: 15 mg; sắt: 1,05 mg.
+- Vitamin C: 0,7 mg; vitamin A (RAE): 2 µg; vitamin B12: 0,74 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Món hấp \& luộc: Má đào hấp gừng hành rắc tiêu hạt (giữ trọn độ ngọt mộc giòn tan), má đào luộc chấm mắm tôm hoặc nước mắm gừng chua ngọt.
+Nguồn: [USDA FoodData Central — FDC 167843, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/167843/nutrients).
 
+---
 
+# THỊT NẠC THĂN LỢN (THĂN HEO)
 
-\## Thịt má đào lợn: Quy cách bảo quản
+## Thịt nạc thăn: Nhận diện và tên gọi
 
-\- Ngăn mát (0 - 4°C): Bọc kín dùng trong 24 - 48 giờ để giữ trọn độ giòn mềm tự nhiên.
+- Phần thịt nạc khá ít mỡ; dễ khô nếu nấu quá lâu.
 
-\- Cấp đông (-18°C): Hút chân không trữ đông trong 3 tháng; rã đông tự nhiên trong ngăn mát trước khi chế biến.
+## Thịt nạc thăn: Cách chọn
 
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
-\## Thịt má đào lợn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Thịt nạc thăn: Có thể làm những món gì
 
-\- Cung cấp khoảng 165 kcal/100g, giàu Collagen tự nhiên từ các đường gân tơ, Protein dễ tiêu và Vitamin nhóm B giúp tái tạo tế bào và đẹp da.
+- Thăn lợn áp chảo; thăn lợn xào; ruốc thịt.
 
-\- Tương kỵ: Tương tự thịt lợn, tránh ăn cùng lúc với thịt bò hoặc gan động vật khác trên cùng một bữa ăn vì làm giảm giá trị sinh học của protein.
+## Thịt nạc thăn: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\## Thịt má đào lợn: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+## Thịt nạc thăn: Bảo quản
 
-\- Sản phẩm thu hoạch theo ngày mổ tại các lò mổ công nghệ mát chuẩn MeatDeli, CP hoặc chuỗi cung ứng thịt sạch tại Hà Nội, TP. Hồ Chí Minh.
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Thịt nạc thăn: Lưu ý khi sử dụng
 
-\---
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Thịt nạc thăn: Dinh dưỡng — thăn lợn sống, chỉ phần nạc
 
-\# THỊT NẠC VAI / NẠC DĂM LỢN
+- Cơ sở: **100 g phần ăn được**, thăn lợn sống, chỉ phần nạc; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt nạc thăn. Bản ghi gốc: Pork, fresh, loin, tenderloin, separable lean only, raw.
+- Năng lượng: 109 kcal; protein: 20,95 g; chất béo: 2,17 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 399 mg; natri: 53 mg; canxi: 5 mg; sắt: 0,98 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 0 µg; vitamin B12: 0,51 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 168249, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/168249/nutrients).
 
+---
 
-\## Thịt nạc vai: Đặc điểm nhận diện \& Phân hạng quy cách
+# SƯỜN NON LỢN (SƯỜN CÁNH BUỒM)
 
-\- Nằm ở phần vai trên của con lợn, thớ thịt dày dặn, kết cấu chắc nịch.
+## Sườn non: Nhận diện và tên gọi
 
-\- Đặc trưng bởi những dải mỡ trắng mỏng li ti đan xen chằng chịt bên trong khối thịt nạc (được gọi là nạc dăm).
+- Miếng sườn gồm xương và thịt; tỷ lệ sụn, nạc và mỡ tùy cách pha lóc.
 
-\- Độ mềm vừa phải, khi chế biến thịt không bị khô cứng như nạc thăn và không ngấy mỡ như thịt ba chỉ.
+## Sườn non: Cách chọn
 
-\- Phân hạng: Hàng loại 1 khối nạc vuông vức, vân mỡ dắt rải đều 15 - 20%, thớ thịt đỏ hồng sẫm.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Sườn non: Có thể làm những món gì
 
-\## Thịt nạc vai: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Sườn kho; canh sườn; sườn nướng.
 
-\- Chọn khối thịt màu đỏ hồng sẫm tự nhiên, thớ mịn màng, vân mỡ dắt màu trắng phân bố đều; sờ tay thấy se khô, dính dẻo nhẹ.
+## Sườn non: Sơ chế và chế biến
 
-\- Tránh chọn miếng thịt có tụ máu bầm, hạch bạch huyết nhỏ như hạt đậu ở viền mỡ (phải lạng bỏ ngay vì hạch chứa độc tố và mầm bệnh).
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
+## Sườn non: Bảo quản
 
-\## Thịt nạc vai: Có thể làm những món gì \& Mẹo sơ chế
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Mẹo sơ chế: Rửa nước muối loãng, thấm khô; khi băm làm nhân chả giò nên băm tay hoặc xay thô 1 lần để giữ độ mọng ngọt, tránh xay nhuyễn thành giò sống.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\- Món băm xay làm nhân: Nhân nem rán (chả giò), nhân bánh chưng, nhân bánh bao, thịt viên xíu mại sốt cà chua, chả viên nướng bún chả Hà Nội.
+## Sườn non: Lưu ý khi sử dụng
 
-\- Món nướng: Thịt xiên nướng than hoa kiểu đường phố, nạc vai nướng riềng mẻ mật ong, nạc dăm nướng ngũ vị hương.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Món kho \& xào: Nạc vai kho tiêu đen nồi đất, nạc vai rim cháy cạnh mặn ngọt, nạc vai xào chua ngọt với dứa và ớt chuông.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Sườn non: Dinh dưỡng — phần thịt sườn lợn sống, cả nạc và mỡ, bỏ xương
 
+- Cơ sở: **100 g phần ăn được**, phần thịt sườn lợn sống, cả nạc và mỡ, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: spareribs, phần ăn được. Bản ghi gốc: Pork, fresh, spareribs, separable lean and fat, raw.
+- Năng lượng: 277 kcal; protein: 15,47 g; chất béo: 23,4 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 242 mg; natri: 81 mg; canxi: 15 mg; sắt: 0,91 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 0 µg; vitamin B12: 0,38 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Là sườn lợn tham khảo, không phải kết quả đo riêng mọi loại sườn non.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Thịt nạc vai: Quy cách bảo quản
+Nguồn: [USDA FoodData Central — FDC 167853, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/167853/nutrients).
 
-\- Ngăn mát (1 - 4°C): Bọc kín dùng trong 2 - 3 ngày.
+---
 
-\- Ngăn đông (-18°C): Chia nhỏ từng phần 300g - 500g bọc túi zip trữ đông trong 4 tháng.
+# CHÂN GIÒ LỢN (GIÒ TRƯỚC & GIÒ SAU)
 
+## Chân giò lợn: Nhận diện và tên gọi
 
+- Gồm phần thịt, da, gân và xương chân giò; có thể mua nguyên khúc hoặc rút xương.
 
-\## Thịt nạc vai: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Chân giò lợn: Cách chọn
 
-\- Cung cấp khoảng 190 kcal/100g, chứa 20g Protein tinh khiết, giàu Sắt heme, Photpho và Vitamin B12.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Tương kỵ: Tránh ăn cùng lúc với đậu nành sống chưa nấu chín kỹ do men kháng trypsin cản trở tiêu hóa protein.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Chân giò lợn: Có thể làm những món gì
 
+- Chân giò hầm; chân giò kho; chân giò luộc.
 
-\## Thịt nạc vai: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+## Chân giò lợn: Sơ chế và chế biến
 
-\- Phổ biến quanh năm; các trang trại công nghiệp hiện đại chuẩn VIETGAP tại Bình Dương, Đồng Nai, Bắc Giang.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
+## Chân giò lợn: Bảo quản
 
-\---
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Chân giò lợn: Lưu ý khi sử dụng
 
-\# THỊT NẠC THĂN LỢN (THĂN HEO)
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Chân giò lợn: Dinh dưỡng — chân giò lợn sống, phần ăn được
 
-\## Thịt nạc thăn: Đặc điểm nhận diện \& Phân hạng quy cách
+- Cơ sở: **100 g phần ăn được**, chân giò lợn sống, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: chân giò lợn; mã thực phẩm Việt Nam 7032.
+- Năng lượng: 230 kcal; protein: 15,7 g; lipid: 18,6 g.
+- Glucid theo bảng Việt Nam: 0 g; celluloza: 0 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 315 mg; natri: 47 mg; canxi: 24 mg; sắt: 2,1 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Là dải thịt nạc dài chạy dọc sống lưng con lợn, là khối cơ hầu như không vận động nên mềm nhất trên thân lợn. Thịt nạc 100% nguyên khối đặc, không có mỡ dắt hay màng gân bên trong thớ.
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 7032, trang PDF 336](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=336).
 
-\- Màu hồng nhạt sáng, thớ thịt dài, mịn và xếp song song đều đặn, vị ngọt thanh mộc mạc.
+---
 
-\- Phân hạng: Thăn chuột (thăn nõn nhỏ mềm nhất) và thăn ngoại nguyên dải dày mình.
+# THỊT THĂN NỘI BÒ (TENDERLOIN / PHI LÊ BÒ)
 
+## Thăn nội bò: Nhận diện và tên gọi
 
+- Phần thăn mềm, thường được cắt làm bít tết hoặc thái miếng.
 
-\## Thịt nạc thăn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Thăn nội bò: Cách chọn
 
-\- Chọn dải thăn tròn đều, đỏ hồng tươi tắn, bề mặt se khô tự nhiên, không có nước rỉ đọng dưới đáy khay. Nắn nhẹ thấy thớ thịt mềm mại nhưng có độ dẻo đàn hồi đanh chắc; mùi thơm tự nhiên của thịt tươi.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Tránh chọn miếng thăn màu đỏ rực bất thường hoặc mềm nhũn chảy nước lõng bõng do bị tiêm thuốc tạo nạc hoặc bơm nước tăng trọng.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thăn nội bò: Có thể làm những món gì
 
+- Bít tết thăn bò; bò lúc lắc; bò xào nấm.
 
-\## Thịt nạc thăn: Có thể làm những món gì \& Mẹo sơ chế
+## Thăn nội bò: Sơ chế và chế biến
 
-\- Mẹo sơ chế nấu không bị khô xác: Vì thịt thuần nạc không mỡ, khi xào phải thái mỏng ngang thớ, ướp cùng 1 thìa nhỏ dầu ăn và bột bắp để khóa ẩm; xào nhanh trên lửa lớn trong 2 phút rồi trút ra ngay.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
-\- Món làm khô \& rim: Ruốc thịt lợn (chà bông heo), thịt thăn rim mắm tỏi ớt, thăn lợn rim tiêu gừng.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\- Món chiên \& áp chảo: Thịt thăn tẩm bột chiên xù kiểu Nhật (Tonkatsu), thịt thăn chiên sốt chua ngọt giòn vỏ.
+## Thăn nội bò: Bảo quản
 
-\- Món xào \& canh: Thịt thăn thái mỏng xào cần tỏi/ớt chuông, thịt thăn băm nhỏ nấu canh rau ngót/canh cải cho trẻ nhỏ và người ốm.
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Thăn nội bò: Lưu ý khi sử dụng
 
-\## Thịt nạc thăn: Quy cách bảo quản
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Ngăn mát (0 - 4°C): Dùng trong vòng 1 - 2 ngày vì nạc thăn không mỡ rất nhanh bị khô se mặt.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Ngăn đông (-18°C): Bọc thật kín nhiều lớp màng bọc để chống cháy lạnh bề mặt (freezer burn), giữ trong 3 tháng.
+## Thăn nội bò: Dinh dưỡng — thăn nội bò sống, cả nạc và mỡ theo bản ghi
 
+- Cơ sở: **100 g phần ăn được**, thăn nội bò sống, cả nạc và mỡ theo bản ghi; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thăn nội bò. Bản ghi gốc: Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw.
+- Năng lượng: 247 kcal; protein: 19,61 g; chất béo: 18,16 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 302 mg; natri: 50 mg; canxi: 23 mg; sắt: 1,42 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 0 µg; vitamin B12: 1,01 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 169542, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/169542/nutrients).
 
-\## Thịt nạc thăn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+---
 
-\- Cung cấp khoảng 140 kcal/100g, lượng protein cực cao (khoảng 22g/100g) trong khi chất béo dưới 4g. Thực phẩm vàng cho người tập gym tăng cơ, người ăn kiêng Eat Clean và người hồi phục sau ốm.
+# BẮP HOA BÒ / BẮP RÙA BÒ
 
-\- Tương kỵ: Tránh ăn chung với ốc bươu hoặc quả mơ tây vì dễ gây rối loạn tiêu hóa.
+## Bắp hoa bò: Nhận diện và tên gọi
 
+- Thịt bắp có gân và mô liên kết; cần chọn cách nấu theo độ dày miếng thịt.
 
+## Bắp hoa bò: Cách chọn
 
-\## Thịt nạc thăn: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Sản lượng quanh năm tại tất cả các vùng chăn nuôi lợn sạch tiêu chuẩn.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Bắp hoa bò: Có thể làm những món gì
 
+- Bắp bò hầm; bò kho; bắp bò luộc.
 
-\---
+## Bắp hoa bò: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\# SƯỜN NON LỢN (SƯỜN CÁNH BUỒM)
+## Bắp hoa bò: Bảo quản
 
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\## Sườn non: Đặc điểm nhận diện \& Phân hạng quy cách
+## Bắp hoa bò: Lưu ý khi sử dụng
 
-\- Là phần xương sườn nhỏ, dẹt, nhiều sụn giòn nằm ở ngực dưới con lợn. Xương sườn nhỏ dẹt, bao quanh bởi lớp nạc dày xen chút mỡ mềm, đầu thanh sườn có cuống sụn trắng giòn rụm.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Khác với sườn già (xương to tròn, cứng, ít nạc, nhiều xương chỉ hợp ninh lấy nước).
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Phân hạng: Sườn cánh buồm nguyên tảng bản rộng, dải nạc dày, cuống sụn non chiếm 30%.
+## Bắp hoa bò: Dinh dưỡng — bắp bò sống, chỉ phần nạc, bỏ xương
 
+- Cơ sở: **100 g phần ăn được**, bắp bò sống, chỉ phần nạc, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: beef shank crosscuts. Bản ghi gốc: Beef, shank crosscuts, separable lean only, trimmed to 1/4" fat, choice, raw.
+- Năng lượng: 128 kcal; protein: 21,75 g; chất béo: 3,85 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: chưa có số liệu.
+- Kali: 387 mg; natri: 63 mg; canxi: 20 mg; sắt: 2,32 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 0 µg; vitamin B12: 3,33 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Dùng để tham khảo bắp bò; không phải số liệu đo riêng bắp hoa.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 169441, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/169441/nutrients).
 
-\## Sườn non: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+---
 
-\- Chọn dải sườn có xương nhỏ dẹt (xương dẹt chứng tỏ sườn non nhiều thịt, xương tròn to là lợn già). Thịt bám quanh thanh sườn có màu hồng tươi, phần sụn đầu sườn màu trắng trong, đàn hồi tốt, bề mặt se khô.
+# BA CHỈ BÒ (BA RỌI BÒ CUỘN)
 
-\- Tránh chọn dải sườn xương quá nhỏ xíu vì là lợn non bị xuất chuồng sớm do bệnh; tránh sườn thâm xỉn lạnh ngắt rã đông nhiều lần.
+## Ba chỉ bò: Nhận diện và tên gọi
 
+- Thịt có lớp nạc và mỡ xen kẽ, thường bán dạng lát mỏng.
 
+## Ba chỉ bò: Cách chọn
 
-\## Sườn non: Có thể làm những món gì \& Mẹo sơ chế
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Mẹo sơ chế róc xương: Chặt khúc 3 - 4cm, ngâm nước muối ấm 10 phút rồi chần nước sôi cùng vài lát gừng để ra hết bọt máu tanh trước khi sốt hoặc ninh canh.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
-\- Món xào \& rim sốt: Sườn xào chua ngọt truyền thống, sườn non rim mặn ngọt óng ánh, sườn rim me chua cay, sườn rim tiêu đen.
+## Ba chỉ bò: Có thể làm những món gì
 
-\- Món nướng: Sườn non nướng mật ong/nướng BBQ than hoa, sườn nướng muối ớt nồi chiên không dầu.
+- Ba chỉ bò nướng; ba chỉ bò xào; ba chỉ bò nhúng lẩu nấu chín.
 
-\- Món canh \& hầm: Canh sườn nấu chua (nấu sấu, me, cà chua), canh sườn hầm bí đỏ/khoai tây cà rốt, cháo sườn non Hà Nội.
+## Ba chỉ bò: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\## Sườn non: Quy cách bảo quản
+## Ba chỉ bò: Bảo quản
 
-\- Ngăn mát (2 - 5°C): Chặt khúc hoặc để nguyên dải, bọc kín dùng trong 2 ngày.
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Ngăn đông (-18°C): Đóng túi hút chân không bảo quản được từ 3 đến 5 tháng.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Ba chỉ bò: Lưu ý khi sử dụng
 
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\## Sườn non: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Cung cấp khoảng 210 kcal/100g, chứa hàm lượng Canxi, Phốt pho dồi dào từ tủy xương và sụn non, giàu Collagen và Protein.
+## Ba chỉ bò: Dinh dưỡng — dữ liệu cần bổ sung
 
-\- Tương kỵ: Tránh nấu chung sườn với giấm ăn nồng độ axit cao trong nồi kim loại gỉ sét; người bị sỏi thận canxi nên uống nhiều nước khi dùng nước hầm sườn.
+- Chưa có bản ghi dinh dưỡng khớp đủ loài hoặc phần thực phẩm trong các nguồn đã đối chiếu. Ba chỉ bò có tỷ lệ mỡ thay đổi lớn. Chưa xác định được bản ghi đúng phần navel / plate của sản phẩm; không thay bằng flank hoặc skirt steak.
+- Chưa gán số kcal, protein, chất béo, carbohydrate hoặc vi chất. Thiếu số liệu không có nghĩa là bằng 0.
+- Cần bổ sung nguồn phân tích đúng sản phẩm, nêu rõ trạng thái và 100 g phần ăn được; nếu có nhãn dinh dưỡng, dùng số liệu trên nhãn cho đúng hàng bán.
 
+Nguồn đối chiếu: [Viện Dinh dưỡng 2007](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf) và [USDA SR Legacy 2018](https://fdc.nal.usda.gov/download-datasets/).
 
+---
 
-\## Sườn non: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+# GÀ TA THẢ VƯỜN NGUYÊN CON
 
-\- Quanh năm; chuỗi trang trại chăn nuôi công nghệ khép kín 3F (Feed - Farm - Food) tại Việt Nam.
+## Gà ta thả vườn: Nhận diện và tên gọi
 
+- Gà nguyên con hoặc pha lóc; cách nuôi và xuất xứ cần dựa vào thông tin truy xuất.
 
+## Gà ta thả vườn: Cách chọn
 
-\---
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Gà ta thả vườn: Có thể làm những món gì
 
-\# CHÂN GIÒ LỢN (GIÒ TRƯỚC \& GIÒ SAU)
+- Gà luộc; gà kho gừng; gà nướng; cháo gà.
 
+## Gà ta thả vườn: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
-\## Chân giò lợn: Đặc điểm nhận diện \& Phân hạng quy cách
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\- Giò trước: Phần cơ vận động nhiều nên xương nhỏ, thịt nạc chắc gân, nhiều da giòn, ít mỡ.
+## Gà ta thả vườn: Bảo quản
 
-\- Giò sau: Kích thước to hơn, nhiều bắp thịt và nhiều mỡ hơn giò trước; hợp ninh lấy nước ngọt hoặc nấu cháo.
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Cấu tạo đặc trưng gồm lớp da dày giòn bao bọc quanh hệ thống gân dẻo dai và bắp nạc săn chắc.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\- Phân hạng: Móng giò (phần móng từ khớp dưới) và Bắp giò (phần thịt bắp nhiều nạc rút xương).
+## Gà ta thả vườn: Lưu ý khi sử dụng
 
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\## Chân giò lợn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Gà ta thả vườn: Dinh dưỡng — thịt gà sống, bỏ da và xương
 
-\- Chọn chân giò có móng nguyên vẹn không bong tróc, da trắng hồng tự nhiên, sạch lông, ấn vào thớ thịt săn đanh đàn hồi tốt.
+- Cơ sở: **100 g phần ăn được**, thịt gà sống, bỏ da và xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thịt gà nói chung. Bản ghi gốc: Chicken, broilers or fryers, meat only, raw.
+- Năng lượng: 119 kcal; protein: 21,39 g; chất béo: 3,08 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 229 mg; natri: 77 mg; canxi: 12 mg; sắt: 0,89 mg.
+- Vitamin C: 2,3 mg; vitamin A (RAE): 16 µg; vitamin B12: 0,37 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Không có số liệu riêng giống gà ta hoặc hình thức thả vườn.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Tránh chọn chân giò có màu trắng bệch bất thường do ngâm hóa chất tẩy trắng hoặc có mùi tanh hôi nhớt.
+Nguồn: [USDA FoodData Central — FDC 171052, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171052/nutrients).
 
+## Gà ta thả vườn: Dinh dưỡng — thịt gà sống, có da, bỏ xương
 
+- Cơ sở: **100 g phần ăn được**, thịt gà sống, có da, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thịt gà nói chung. Bản ghi gốc: Chicken, broilers or fryers, meat and skin, raw.
+- Năng lượng: 215 kcal; protein: 18,6 g; chất béo: 15,06 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 189 mg; natri: 70 mg; canxi: 11 mg; sắt: 0,9 mg.
+- Vitamin C: 1,6 mg; vitamin A (RAE): 41 µg; vitamin B12: 0,31 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Không có số liệu riêng giống gà ta hoặc hình thức thả vườn.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Chân giò lợn: Có thể làm những món gì \& Mẹo sơ chế
+Nguồn: [USDA FoodData Central — FDC 171447, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171447/nutrients).
 
-\- Mẹo thui da dậy mùi thơm: Dùng rơm khô hoặc đèn khò ga thui vàng đều lớp da ngoài cho thơm giòn và sạch chân lông, cạo sạch lớp muội đen rồi rửa lại nước ấm trước khi chặt miếng.
+---
 
-\- Món om \& giả cầy: Chân giò nấu giả cầy riềng mẻ mắm tôm ăn kèm bún, chân giò om măng khô/măng tươi.
+# ĐÙI GÀ (MÁ ĐÙI & TỎI GÀ)
 
-\- Món hầm bổ dưỡng: Chân giò hầm hạt sen thuốc bắc, canh chân giò hầm đu đủ xanh lợi sữa, bún bò giò heo xứ Huế.
+## Đùi gà: Nhận diện và tên gọi
 
-\- Món luộc \& nguội: Chân giò rút xương cuộn chỉ luộc chấm mắm tôm/nước mắm tỏi ớt, giò thủ (giò xào thịt chân giò mộc nhĩ).
+- Gồm phần đùi trên hoặc đùi dưới; sản phẩm có thể còn xương hoặc đã lọc xương.
 
+## Đùi gà: Cách chọn
 
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\## Chân giò lợn: Quy cách bảo quản
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
-\- Ngăn mát: Giữ trong 1 - 2 ngày trong hộp kín.
+## Đùi gà: Có thể làm những món gì
 
-\- Ngăn đông (-18°C): Làm sạch khò da, chặt miếng chia hộp bảo quản trong 4 tháng.
+- Đùi gà nướng; đùi gà kho; đùi gà hầm.
 
+## Đùi gà: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
-\## Chân giò lợn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\- Cung cấp khoảng 230 kcal/100g, cực giàu Collagen, Gelatin và khoáng chất tốt cho sụn khớp, hỗ trợ tăng tiết sữa cho phụ nữ sau sinh.
+## Đùi gà: Bảo quản
 
-\- CẢNH BÁO: Người bị bệnh gút cấp tính, cao huyết áp hoặc rối loạn mỡ máu không nên ăn quá nhiều bì và mỡ chân giò.
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Đùi gà: Lưu ý khi sử dụng
 
-\## Chân giò lợn: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Quanh năm; các vùng chăn nuôi quy mô lớn tại miền Bắc và miền Nam.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Đùi gà: Dinh dưỡng — thịt đùi gà sống, bỏ da và xương
 
+- Cơ sở: **100 g phần ăn được**, thịt đùi gà sống, bỏ da và xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Đùi gà. Bản ghi gốc: Chicken, broilers or fryers, dark meat, thigh, meat only, raw.
+- Năng lượng: 121 kcal; protein: 19,66 g; chất béo: 4,12 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 242 mg; natri: 95 mg; canxi: 7 mg; sắt: 0,81 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 7 µg; vitamin B12: 0,61 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\---
+Nguồn: [USDA FoodData Central — FDC 173627, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/173627/nutrients).
 
+## Đùi gà: Dinh dưỡng — thịt đùi gà sống, có da, bỏ xương
 
+- Cơ sở: **100 g phần ăn được**, thịt đùi gà sống, có da, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Đùi gà. Bản ghi gốc: Chicken, broilers or fryers, thigh, meat and skin, raw.
+- Năng lượng: 221 kcal; protein: 16,52 g; chất béo: 16,61 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0,25 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 204 mg; natri: 81 mg; canxi: 7 mg; sắt: 0,68 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 23 µg; vitamin B12: 0,62 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\# THỊT THĂN NỘI BÒ (TENDERLOIN / PHI LÊ BÒ)
+Nguồn: [USDA FoodData Central — FDC 172385, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/172385/nutrients).
 
+---
 
+# CÁNH GÀ (CÁNH GÀ GIỮA & ĐẦU CÁNH)
 
-\## Thăn nội bò: Đặc điểm nhận diện \& Phân hạng quy cách
+## Cánh gà: Nhận diện và tên gọi
 
-\- Dải cơ thon dài nằm sâu bên trong khoang bụng áp sát cột sống; là phần thịt mềm nhất, ít vận động nhất và đắt nhất của con bò. Thớ thịt mịn như nhung, vân thớ nhỏ xíu, màu đỏ tươi sáng óng ánh, hầu như không có mỡ và không gân. Khi cắn cảm giác mềm tan êm ái, mọng nước ngọt thanh.
+- Gồm các đốt cánh; có thể mua nguyên cánh hoặc từng phần.
 
-\- Phân hạng: Hàng loại 1 dải thăn tròn đều (đường kính 8 - 10cm), lọc sạch màng gân bạc, nạc đỏ tươi.
+## Cánh gà: Cách chọn
 
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
-\## Thăn nội bò: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Cánh gà: Có thể làm những món gì
 
-\- Miếng thăn màu đỏ tươi tự nhiên, bề mặt se khô ráo, không rỉ dịch đỏ; chạm nhẹ thấy dẻo dính tự nhiên, độ đàn hồi cực cao.
+- Cánh gà chiên; cánh gà nướng; cánh gà rim.
 
-\- Tránh chọn miếng thịt màu đỏ sẫm thâm đen, ấn vào ướt nhão chảy nước bốc mùi chua hôi.
+## Cánh gà: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\## Thăn nội bò: Có thể làm những món gì \& Mẹo sơ chế
+## Cánh gà: Bảo quản
 
-\- Mẹo chế biến chuẩn mềm mọng: Thớ cơ siêu mềm và không có mỡ gân; chỉ nấu nhiệt độ cao trong thời gian cực ngắn đến độ chín vừa (Medium/Medium-Rare) để giữ trọn nước ngọt; TUYỆT ĐỐI không hầm lâu vì thịt sẽ bị bở vụn mất ngon.
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Món bít tết (Steak): Bít tết thăn nội áp chảo bơ tỏi hương thảo sốt tiêu đen/sốt nấm truffle.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\- Món xào \& lúc lắc: Bò lúc lắc khoai tây sốt bơ tỏi, thăn bò xào măng tây/nấm đùi gà, thăn bò áp chảo sốt vang.
+## Cánh gà: Lưu ý khi sử dụng
 
-\- Món tái \& nhúng: Phở bò tái lăn thăn nội mềm tan, bò tái chanh cuộn rau thơm.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Cánh gà: Dinh dưỡng — thịt cánh gà sống, bỏ da và xương
 
-\## Thăn nội bò: Quy cách bảo quản
+- Cơ sở: **100 g phần ăn được**, thịt cánh gà sống, bỏ da và xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Cánh gà. Bản ghi gốc: Chicken, broilers or fryers, wing, meat only, raw.
+- Năng lượng: 126 kcal; protein: 21,97 g; chất béo: 3,54 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 194 mg; natri: 81 mg; canxi: 13 mg; sắt: 0,88 mg.
+- Vitamin C: 1,2 mg; vitamin A (RAE): 18 µg; vitamin B12: 0,38 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Ngăn mát (0 - 2°C): Hút chân không giữ được 3 - 5 ngày (thịt bò ủ lạnh nhẹ sẽ càng mềm ngon hơn).
+Nguồn: [USDA FoodData Central — FDC 173632, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/173632/nutrients).
 
-\- Cấp đông (-18°C): Bọc kín nhiều lớp màng bọc thực phẩm, bảo quản được trong 6 tháng.
+## Cánh gà: Dinh dưỡng — thịt cánh gà sống, có da, bỏ xương
 
+- Cơ sở: **100 g phần ăn được**, thịt cánh gà sống, có da, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Cánh gà. Bản ghi gốc: Chicken, broilers or fryers, wing, meat and skin, raw.
+- Năng lượng: 191 kcal; protein: 17,52 g; chất béo: 12,85 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 187 mg; natri: 84 mg; canxi: 11 mg; sắt: 0,46 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 9 µg; vitamin B12: 0,25 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 172390, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/172390/nutrients).
 
-\## Thăn nội bò: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+---
 
-\- Cung cấp khoảng 150 kcal/100g, chứa 26g Protein hoàn chỉnh, cực giàu Sắt Heme dễ hấp thu, Kẽm và Vitamin B12 giúp bổ máu và phục hồi cơ bắp vượt trội.
+# ỨC GÀ (LƯỜN GÀ / PHI LÊ GÀ)
 
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn thịt bò cùng lúc với lươn biển, đậu đen hoặc uống nước chè xanh đậm đặc (tanin trong trà kết tủa với sắt làm giảm hấp thu và gây táo bón nặng).
+## Ức gà: Nhận diện và tên gọi
 
+- Phần thịt ngực gà, thường ít mỡ hơn phần có da.
 
+## Ức gà: Cách chọn
 
-\## Thăn nội bò: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Sản xuất quanh năm; vùng nuôi bò thịt Ba Vì (Hà Nội), Bò vàng H'Mông (Hà Giang, Cao Bằng), Bò tơ Tây Ninh.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Ức gà: Có thể làm những món gì
 
+- Ức gà áp chảo; ức gà xé trộn salad sau khi nấu chín; súp gà.
 
-\---
+## Ức gà: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\# BẮP HOA BÒ / BẮP RÙA BÒ
+## Ức gà: Bảo quản
 
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\## Bắp hoa bò: Đặc điểm nhận diện \& Phân hạng quy cách
+## Ức gà: Lưu ý khi sử dụng
 
-\- Bắp hoa (chân trước) và Bắp rùa (chân sau) là phần lõi bắp thịt nhỏ nằm sâu bên trong bắp chân bò. Thớ thịt có các màng gân giòn đan xen chằng chịt tạo thành hình bông hoa hoặc vân mai rùa tuyệt đẹp khi cắt lát ngang.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Thịt có màu đỏ sẫm săn chắc, không có mỡ; khi ăn có độ giòn sần sật của gân hòa quyện với vị ngọt đậm sâu của thớ nạc.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Phân hạng: Bắp rùa (ngon nhất, giòn đậm) và bắp hoa tiêu chuẩn.
+## Ức gà: Dinh dưỡng — ức gà sống, bỏ da và xương
 
+- Cơ sở: **100 g phần ăn được**, ức gà sống, bỏ da và xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Ức gà. Bản ghi gốc: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw.
+- Năng lượng: 120 kcal; protein: 22,5 g; chất béo: 2,62 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 334 mg; natri: 45 mg; canxi: 5 mg; sắt: 0,37 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 9 µg; vitamin B12: 0,21 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 171077, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171077/nutrients).
 
-\## Bắp hoa bò: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Ức gà: Dinh dưỡng — ức gà sống, có da, bỏ xương
 
-\- Chọn củ bắp bò thon dài, ấn vào thấy đanh chắc tay, vân gân nổi rõ màu trắng trong dưới thớ thịt đỏ sẫm, thịt dẻo quánh dính tay nhẹ, thơm mùi bò cỏ tự nhiên.
+- Cơ sở: **100 g phần ăn được**, ức gà sống, có da, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Ức gà. Bản ghi gốc: Chicken, broilers or fryers, breast, meat and skin, raw.
+- Năng lượng: 172 kcal; protein: 20,85 g; chất béo: 9,25 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 220 mg; natri: 63 mg; canxi: 11 mg; sắt: 0,74 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 24 µg; vitamin B12: 0,34 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Tránh chọn bắp mềm nhão, có dịch nhớt vàng hoặc vân gân bị đục mủn.
+Nguồn: [USDA FoodData Central — FDC 171474, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171474/nutrients).
 
+---
 
+# THỊT VỊT (VỊT CỎ VÂN ĐÌNH / VỊT BẦU CÁNH TRẮNG)
 
-\## Bắp hoa bò: Có thể làm những món gì \& Mẹo sơ chế
+## Thịt vịt: Nhận diện và tên gọi
 
-\- Mẹo thái lát mỏng hoa văn: Luộc chín bắp bò rồi để thật nguội hoặc cất ngăn mát tủ lạnh 2 tiếng cho khối thịt săn đanh lại, dùng dao sắc thái lát mỏng sẽ nổi rõ vân hoa cẩm thạch không bị nát.
+- Có thể mua nguyên con hoặc từng phần; lớp da và mỡ tùy giống và cách pha lóc.
 
-\- Món ngâm \& gỏi: Bắp bò ngâm mắm chua ngọt ăn kèm kiệu muối, gỏi bắp bò bóp thấu hành tây rau thơm, nộm bắp bò bắp chuối.
+## Thịt vịt: Cách chọn
 
-\- Món nhúng \& luộc: Bắp hoa thái mỏng nhúng lẩu riêu cua bắp bò, bắp bò luộc cuộn chỉ chấm tương gừng/mắm nêm.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Món kho \& hầm: Bắp bò kho gừng sả đậm vị miền Trung, bắp bò hầm tiêu xanh nước dừa.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt vịt: Có thể làm những món gì
 
+- Vịt luộc; vịt kho gừng; vịt nấu chao.
 
-\## Bắp hoa bò: Quy cách bảo quản
+## Thịt vịt: Sơ chế và chế biến
 
-\- Ngăn mát: Dùng trong 2 ngày.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
-\- Bắp bò ngâm mắm: Sau khi ngâm 3 ngày có thể bảo quản trong ngăn mát tủ lạnh dùng giòn ngon suốt 1 tháng.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
+## Thịt vịt: Bảo quản
 
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\## Bắp hoa bò: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\- Cung cấp khoảng 130 kcal/100g, giàu Collagen tự nhiên từ gân bắp, Axit Amin chuỗi nhánh BCAA và Sắt.
+## Thịt vịt: Lưu ý khi sử dụng
 
-\- Tương kỵ: Tránh ăn cùng lúc với thịt lợn hoặc đậu nành vì làm cản trở tiêu hóa sinh đầy hơi.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Thịt vịt: Dinh dưỡng — thịt vịt sống, bỏ da và xương
 
-\## Bắp hoa bò: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+- Cơ sở: **100 g phần ăn được**, thịt vịt sống, bỏ da và xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt vịt. Bản ghi gốc: Duck, domesticated, meat only, raw.
+- Năng lượng: 135 kcal; protein: 18,28 g; chất béo: 5,95 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0,94 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 271 mg; natri: 74 mg; canxi: 11 mg; sắt: 2,4 mg.
+- Vitamin C: 5,8 mg; vitamin A (RAE): 24 µg; vitamin B12: 0,4 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Quanh năm; các vùng chăn nuôi bò thịt đồi núi như Gia Lai, Đắk Lắk, Ba Vì (Hà Nội).
+Nguồn: [USDA FoodData Central — FDC 172410, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/172410/nutrients).
 
+## Thịt vịt: Dinh dưỡng — thịt vịt sống, có da, bỏ xương
 
+- Cơ sở: **100 g phần ăn được**, thịt vịt sống, có da, bỏ xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt vịt. Bản ghi gốc: Duck, domesticated, meat and skin, raw.
+- Năng lượng: 404 kcal; protein: 11,49 g; chất béo: 39,34 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 209 mg; natri: 63 mg; canxi: 11 mg; sắt: 2,4 mg.
+- Vitamin C: 2,8 mg; vitamin A (RAE): 50 µg; vitamin B12: 0,25 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\---
+Nguồn: [USDA FoodData Central — FDC 172408, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/172408/nutrients).
 
+---
 
+# THỊT BÊ TƠ (BÊ THUI / BÊ NON)
 
-\# BA CHỈ BÒ (BA RỌI BÒ CUỘN)
+## Thịt bê tơ: Nhận diện và tên gọi
 
+- Thịt bê được bán theo phần cắt; lựa chọn phần thịt theo món và thông tin nhà cung cấp.
 
+## Thịt bê tơ: Cách chọn
 
-\## Ba chỉ bò: Đặc điểm nhận diện \& Phân hạng quy cách
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Nằm ở phần bụng của con bò, gồm các dải thịt nạc đỏ tươi và dải mỡ màu trắng kem xen kẽ song song đều đặn. Thường được bào lát mỏng bằng máy chuyên dụng (dày 1.5mm - 2mm) và cuộn tròn lại thành từng cuộn.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
-\- Khi nướng hoặc nhúng lẩu, mỡ bò chảy ra thơm ngậy béo bùi mà không bị dai cứng.
+## Thịt bê tơ: Có thể làm những món gì
 
-\- Phân hạng: Khay thịt cuộn tỷ lệ nạc mỡ 60:40 hoặc 50:50 đạt chuẩn nướng lẩu.
+- Bê xào sả; bê hấp; bê hầm.
 
+## Thịt bê tơ: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
-\## Ba chỉ bò: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\- Chọn khay thịt có mỡ màu trắng ngà hoặc vàng kem nhạt, thịt nạc đỏ tươi; lát cuộn nguyên vẹn, các dải nạc mỡ dính chặt khít vào nhau.
+## Thịt bê tơ: Bảo quản
 
-\- Tránh khay thịt có dải nạc và mỡ tách rời hoàn toàn (dễ là thịt bò ép dán bằng keo thực phẩm) hoặc lớp mỡ màu xám nhớt, nạc tái nhợt.
+- Thịt lợn, bò hoặc bê nguyên miếng sống thường giữ ở 4°C hoặc thấp hơn trong 3–5 ngày; nếu đã xay, dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Thịt bê tơ: Lưu ý khi sử dụng
 
-\## Ba chỉ bò: Có thể làm những món gì \& Mẹo sơ chế
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Mẹo rã đông \& nhúng: Không rã đông hoàn toàn đến mềm nhũn vì cuộn thịt sẽ bị nát; chỉ rã đông ở nhiệt độ phòng 5 - 10 phút rồi nhúng lẩu sôi bùng trong 10 - 15 giây là chín tới mềm ngọt.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Món nướng: Ba chỉ bò cuộn nấm kim châm nướng sốt sa tế, ba chỉ bò nướng BBQ sốt cay kiểu Hàn cuộn rau xà lách.
+## Thịt bê tơ: Dinh dưỡng — thịt bê nạc sống
 
-\- Món lẩu \& mì: Nhúng lẩu Thái chua cay, lẩu kim chi Hàn Quốc, lẩu nấm thiên nhiên, ăn kèm mì cay hoặc mì Ramen.
+- Cơ sở: **100 g phần ăn được**, thịt bê nạc sống; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thịt bê nạc; mã thực phẩm Việt Nam 7002.
+- Năng lượng: 85 kcal; protein: 20 g; lipid: 0,5 g.
+- Glucid theo bảng Việt Nam: 0 g; celluloza: 0 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 348 mg; natri: 80 mg; canxi: chưa có số liệu; sắt: 1,7 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Món xào \& cơm: Ba chỉ bò xào kim chi chua cay, cơm thịt bò xào hành tây sốt Gyudon kiểu Nhật.
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 7002, trang PDF 306](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=306).
 
+## Thịt bê tơ: Dinh dưỡng — thịt bê sống, cả mỡ và nạc
 
+- Cơ sở: **100 g phần ăn được**, thịt bê sống, cả mỡ và nạc; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thịt bê mỡ và nạc; mã thực phẩm Việt Nam 7001.
+- Năng lượng: 144 kcal; protein: 19 g; lipid: 7,5 g.
+- Glucid theo bảng Việt Nam: 0 g; celluloza: 0 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 329 mg; natri: 76 mg; canxi: chưa có số liệu; sắt: 1,7 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Ba chỉ bò: Quy cách bảo quản
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 7001, trang PDF 305](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=305).
 
-\- Ngăn đông đá (-18°C): Đóng khay hút chân không trữ đông giữ được từ 6 đến 8 tháng.
+---
 
+# THỊT DÊ (DÊ NÚI / DÊ RÉ)
 
+## Thịt dê: Nhận diện và tên gọi
 
-\## Ba chỉ bò: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Có phần nạc, sườn và thịt có xương; chọn quy cách phù hợp món ăn.
 
-\- Cung cấp khoảng 240 kcal/100g, giàu năng lượng, Protein, Axit Linoleic liên hợp (CLA) và Kẽm. Người mỡ máu cao nên kiểm soát lượng ăn.
+## Thịt dê: Cách chọn
 
-\- Tương kỵ: Tránh ăn cùng lúc với hải sản lạnh vì dễ gây rối loạn tiêu hóa.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt dê: Có thể làm những món gì
 
-\## Ba chỉ bò: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+- Dê hấp; dê nướng; dê hầm; lẩu dê nấu chín.
 
-\- Sản phẩm nhập khẩu chính ngạch (Bò Úc, Mỹ) hoặc bò chăn nuôi công nghiệp tại Việt Nam.
+## Thịt dê: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt lợn, bò, bê hoặc dê nguyên miếng: tối thiểu 63°C ở tâm và nghỉ ít nhất 3 phút sau nấu; thịt xay: tối thiểu 71°C.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\---
+## Thịt dê: Bảo quản
 
+- Giữ thịt dê sống ở 4°C hoặc thấp hơn, theo hạn dùng của nhà cung cấp và chế biến sớm.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\# GÀ TA THẢ VƯỜN NGUYÊN CON
+## Thịt dê: Lưu ý khi sử dụng
 
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\## Gà ta thả vườn: Đặc điểm nhận diện \& Phân hạng quy cách
+## Thịt dê: Dinh dưỡng — thịt dê nạc sống
 
-\- Thân hình thon gọn, săn chắc, ức nhỏ hẹp không phình to đẫy đà như gà công nghiệp. Da gà mỏng dính màu vàng tươi tự nhiên, chân nhỏ thẳng thon vảy mỏng vàng óng.
+- Cơ sở: **100 g phần ăn được**, thịt dê nạc sống; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thịt dê nạc; mã thực phẩm Việt Nam 7011.
+- Năng lượng: 122 kcal; protein: 20,7 g; lipid: 4,3 g.
+- Glucid theo bảng Việt Nam: 0 g; celluloza: 0 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 385 mg; natri: 82 mg; canxi: 11 mg; sắt: 2 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Trọng lượng xuất chuồng lý tưởng từ 1.4kg đến 2.0kg/con (gà mái tơ hoặc gà trống thiến). Thịt săn chắc, luộc lên da giòn sần sật, thớ thịt ngọt đậm thơm ngát.
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 7011, trang PDF 315](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=315).
 
-\- Phân hạng: Gà trống thiến cúng lễ (mào cờ đỏ tươi, lông óng mượt) và Gà mái tơ thả đồi.
+---
 
+# THỊT TRÂU (THĂN TRÂU / BẮP TRÂU)
 
+## Thịt trâu: Nhận diện và tên gọi
 
-\## Gà ta thả vườn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Thường bán dạng thịt nạc hoặc thịt bắp; độ mềm tùy phần cắt.
 
-\- Gà làm sẵn: Da mỏng mịn đàn hồi tốt, màu vàng nhạt tự nhiên (không vàng ươm đều tăm tắp khắp thân do nhuộm bột hóa chất); ấn vào ức hoặc đùi thấy thịt săn đanh chắc nịch, không bị nhão nước.
+## Thịt trâu: Cách chọn
 
-\- Tránh gà có mùi hôi lạ, da bầm tím tụ máu, hoặc dưới da có bọng nước lùng bùng do bơm nước tăng cân.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt trâu: Có thể làm những món gì
 
-\## Gà ta thả vườn: Có thể làm những món gì \& Mẹo sơ chế
+- Trâu xào rau muống; trâu hầm; trâu nướng.
 
-\- Mẹo luộc gà vàng óng không nứt da: Xát muối gừng rửa sạch; thả gà vào nồi nước lạnh ngập mình, thêm nhánh gừng và củ hành nướng. Đun sôi rồi hạ lửa liu riu 15 - 20 phút, tắt bếp ngâm gà trong nồi 10 phút rồi vớt ra ngâm thau nước đá lạnh; phết mỡ gà pha chút nước cốt nghệ lên da để da vàng bóng giòn đanh.
+## Thịt trâu: Sơ chế và chế biến
 
-\- Món luộc \& hấp: Gà luộc lá chanh truyền thống chấm muối tiêu chanh ớt, gà hấp muối hột sả, gà hấp mắm nhĩ da giòn.
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu thịt trâu chín kỹ theo quy trình phù hợp của nhà cung cấp; dữ liệu này chưa có ngưỡng nhiệt riêng được đối chiếu cho thịt trâu.
 
-\- Món gỏi \& cơm: Gỏi gà xé phay bắp cải hành tây rau răm, cơm gà Tam Kỳ/Hội An, miến gà nấm hương nước dùng thanh ngọt.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\- Món lẩu \& nướng: Lẩu gà lá é đặc sản Đà Lạt, lẩu gà lá giang chua thanh, gà nướng lu đất/nướng than hoa muối ớt.
+## Thịt trâu: Bảo quản
 
+- Giữ thịt trâu sống ở 4°C hoặc thấp hơn, theo hạn dùng của nhà cung cấp và chế biến sớm.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\## Gà ta thả vườn: Quy cách bảo quản
+## Thịt trâu: Lưu ý khi sử dụng
 
-\- Ngăn mát (0 - 4°C): Bọc màng bọc thực phẩm dùng trong 1 - 2 ngày.
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Ngăn đông (-18°C): Làm sạch, thấm khô bọc kín trữ đông được 4 - 6 tháng.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Thịt trâu: Dinh dưỡng — thịt trâu sống
 
+- Cơ sở: **100 g phần ăn được**, thịt trâu sống; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thịt trâu; mã thực phẩm Việt Nam 7023.
+- Năng lượng: 97 kcal; protein: 20,4 g; lipid: 1,4 g.
+- Glucid theo bảng Việt Nam: 0,9 g; celluloza: 0 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 297 mg; natri: 53 mg; canxi: 12 mg; sắt: 1,61 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Gà ta thả vườn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 7023, trang PDF 327](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=327).
 
-\- Cung cấp khoảng 180 kcal/100g thịt, chứa Protein chất lượng cao dễ hấp thu, Axit Amin Tryptophan, Vitamin A, B và Phốt pho.
+---
 
-\- CẢNH BÁO ĐẠI KỴ: TUYỆT ĐỐI KHÔNG ăn thịt gà cùng lúc với rau kinh giới (gây chóng mặt, phong ngứa mề đay); không ăn cùng tỏi sống, hành sống hoặc cá chép. Người có vết sẹo mổ nên kiêng ăn da gà để tránh ngứa ngáy lồi sẹo.
+# THỊT NGAN (NGAN DÉ / VỊT XIÊM NỘI)
 
+## Thịt ngan: Nhận diện và tên gọi
 
+- Ngan còn gọi là vịt xiêm ở một số nơi; có thể mua nguyên con hoặc pha lóc.
 
-\## Gà ta thả vườn: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+## Thịt ngan: Cách chọn
 
-\- Quanh năm, tiêu thụ mạnh nhất vào dịp Tết và mùa lễ hội.
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Chỉ dẫn địa lý trứ danh: Gà đồi Yên Thế (Bắc Giang), Gà Tiên Yên (Quảng Ninh), Gà Đông Tảo (Hưng Yên), Gà Lạc Thủy (Hòa Bình).
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt ngan: Có thể làm những món gì
 
+- Ngan luộc; ngan nấu măng; ngan xào.
 
-\---
+## Thịt ngan: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\# ĐÙI GÀ (MÁ ĐÙI \& TỎI GÀ)
+## Thịt ngan: Bảo quản
 
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\## Đùi gà: Đặc điểm nhận diện \& Phân hạng quy cách
+## Thịt ngan: Lưu ý khi sử dụng
 
-\- Gồm phần tỏi gà (cẳng chân dưới hình chiếc dùi trống) và má đùi (phần đùi trên liền hông nhiều thịt).
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\- Là nhóm cơ vận động liên tục nên thớ thịt sẫm màu (thịt đỏ), săn chắc, nhiều gân tơ giòn và lớp da béo giòn bao ngoài. Khi nấu chín, thịt đùi mọng nước đậm đà, vị béo ngọt tự nhiên, không bị khô bã.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Phân hạng: Tỏi gà đóng khay và Má đùi rút xương tiện lợi.
+## Thịt ngan: Dinh dưỡng — dữ liệu cần bổ sung
 
+- Chưa có bản ghi dinh dưỡng khớp đủ loài hoặc phần thực phẩm trong các nguồn đã đối chiếu. Ngan / vịt xiêm không phải ngỗng. Không lấy bản ghi goose hoặc vịt thường làm số liệu riêng của ngan.
+- Chưa gán số kcal, protein, chất béo, carbohydrate hoặc vi chất. Thiếu số liệu không có nghĩa là bằng 0.
+- Cần bổ sung nguồn phân tích đúng sản phẩm, nêu rõ trạng thái và 100 g phần ăn được; nếu có nhãn dinh dưỡng, dùng số liệu trên nhãn cho đúng hàng bán.
 
+Nguồn đối chiếu: [Viện Dinh dưỡng 2007](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf) và [USDA SR Legacy 2018](https://fdc.nal.usda.gov/download-datasets/).
 
-\## Đùi gà: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+---
 
-\- Chọn đùi kích thước vừa phải, cầm chắc tay, lớp da mỏng ôm sát cơ đùi; da màu vàng nhạt hoặc trắng ngà tự nhiên, nạc hồng tươi.
+# CHIM BỒ CÂU (BỒ CÂU RA RÀNG)
 
-\- Tránh chọn đùi gà to đùng phổng phao bất thường, da dày cộm nhão nhoét, khớp xương thâm tím hoặc thịt chảy nước lõng bõng vì là đùi gà công nghiệp đông lạnh xả đông nhiều lần.
+## Chim bồ câu: Nhận diện và tên gọi
 
+- Chim làm thực phẩm thường bán nguyên con đã sơ chế; cần có nguồn cung hợp pháp, rõ ràng.
 
+## Chim bồ câu: Cách chọn
 
-\## Đùi gà: Có thể làm những món gì \& Mẹo sơ chế
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
-\- Mẹo chiên da giòn không sống tủy: Dùng mũi dao khía 2 đường dọc sát xương ống để nhiệt thấm đều; chiên ngập dầu ở lửa vừa đến khi vàng giòn.
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
-\- Món chiên: Đùi gà chiên nước mắm tỏi ớt óng ánh, đùi gà tẩm bột chiên xù giòn rụm kiểu KFC, cơm gà xối mỡ giòn da.
+## Chim bồ câu: Có thể làm những món gì
 
-\- Món nướng: Đùi gà nướng mật ong/tiêu đen, đùi gà nướng sốt cay Hàn Quốc phô mai đút lò.
+- Cháo bồ câu; bồ câu hầm hạt sen; bồ câu quay.
 
-\- Món kho \& rim: Má đùi gà kho gừng sả ớt, má đùi gà rim nấm đông cô, cari gà khoai lang nước cốt dừa.
+## Chim bồ câu: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Nấu gia cầm đạt ít nhất 74°C ở phần thịt dày nhất; đo bằng nhiệt kế thực phẩm, tránh chạm xương.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\## Đùi gà: Quy cách bảo quản
+## Chim bồ câu: Bảo quản
 
-\- Ngăn mát: Bảo quản hộp kín từ 1 - 2 ngày.
+- Gia cầm sống bảo quản ở 4°C hoặc thấp hơn và thường dùng trong 1–2 ngày.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Ngăn đông (-18°C): Đóng túi zip hút chân không bảo quản được từ 4 đến 6 tháng.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Chim bồ câu: Lưu ý khi sử dụng
 
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\## Đùi gà: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Cung cấp khoảng 210 kcal/100g thịt có da, giàu Sắt, Kẽm và Vitamin B6 hơn phần ức gà. Người muốn giảm cân có thể lột bỏ da gà khi ăn để cắt giảm calo.
+## Chim bồ câu: Dinh dưỡng — thịt bồ câu sống, bỏ da và xương
 
-\- Tương kỵ: Tương tự thịt gà, tránh nấu chung với rau kinh giới.
+- Cơ sở: **100 g phần ăn được**, thịt bồ câu sống, bỏ da và xương; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Chim bồ câu. Bản ghi gốc: Squab, (pigeon), meat only, raw.
+- Năng lượng: 142 kcal; protein: 17,5 g; chất béo: 7,5 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: chưa có số liệu.
+- Kali: 237 mg; natri: 51 mg; canxi: 13 mg; sắt: 4,51 mg.
+- Vitamin C: 7,2 mg; vitamin A (RAE): 28 µg; vitamin B12: 0,47 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 171079, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171079/nutrients).
 
+---
 
-\## Đùi gà: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+# THỊT THỎ
 
-\- Sản lượng quanh năm tại các cơ sở chăn nuôi gia cầm quy mô lớn.
+## Thịt thỏ: Nhận diện và tên gọi
 
+- Thường bán nguyên con hoặc cắt phần; thịt tương đối ít mỡ.
 
+## Thịt thỏ: Cách chọn
 
-\---
+- Mua thịt được giữ lạnh, bao gói nguyên vẹn và có nguồn cung rõ ràng; kiểm tra hạn dùng.
+- Loại bỏ thịt có dấu hiệu hỏng. Màu sắc hoặc mùi bình thường không bảo đảm thịt không có vi sinh vật gây bệnh.
 
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food).
 
+## Thịt thỏ: Có thể làm những món gì
 
-\# CÁNH GÀ (CÁNH GÀ GIỮA \& ĐẦU CÁNH)
+- Thỏ xào sả; thỏ nướng; thỏ hầm.
 
+## Thịt thỏ: Sơ chế và chế biến
 
+- Với thịt đã được sơ chế để bán, không rửa dưới vòi nước nhằm khử khuẩn; tránh bắn nước thịt sống ra bếp.
+- Tách dao, thớt và dụng cụ cho thịt sống với thực phẩm ăn ngay. Rã đông trong ngăn mát, không để trên bàn bếp.
+- Thịt thỏ cần đạt ít nhất 71°C ở tâm phần thịt dày nhất; kiểm tra bằng nhiệt kế thực phẩm.
 
-\## Cánh gà: Đặc điểm nhận diện \& Phân hạng quy cách
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures); [USDA – rã đông thực phẩm](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods).
 
-\- Gồm 3 khúc: Đầu cánh (khúc tỏi nhỏ sát thân), Khúc giữa cánh (phần ngon nhất, 2 xương nhỏ kẹp giữa lớp thịt mọng da giòn) và Chóp cánh.
+## Thịt thỏ: Bảo quản
 
-\- Tỷ lệ da và sụn cao nhất trên thân gà, thịt nạc mềm mọng nước bao quanh bởi lớp da béo ngậy.
+- Giữ thịt thỏ sống ở 4°C hoặc thấp hơn, theo hạn dùng của nhà cung cấp và chế biến sớm.
+- Nếu chưa dùng kịp, chia phần và cấp đông ở -18°C hoặc thấp hơn. Thịt đã nấu chín thường dùng trong 3–4 ngày khi được bảo quản lạnh đúng cách.
 
-\- Phân hạng: Khúc giữa cánh gà (Chicken mid-joint wing - dòng cao cấp nhất) và Cánh gà nguyên chiếc.
+Nguồn cho hướng dẫn này: [FoodSafety.gov – thời gian bảo quản lạnh](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
+## Thịt thỏ: Lưu ý khi sử dụng
 
+- Không dùng chanh, rượu hoặc chần sơ làm bằng chứng thịt đã an toàn. Kiểm tra độ chín bằng nhiệt kế phù hợp.
+- Tên vùng nuôi, chữ 'sạch' hoặc 'thả vườn' không thay thế thông tin truy xuất và điều kiện bảo quản.
 
-\## Cánh gà: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn cho hướng dẫn này: [USDA – sơ chế thịt và phòng nhiễm chéo](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/washing-food-does-it-promote-food); [FoodSafety.gov – nhiệt độ tâm thực phẩm khi nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Chọn cánh có màu da sáng tự nhiên, se khô ráo, khớp nối xương dẻo dai nguyên vẹn, sờ thấy đanh chắc thịt.
+## Thịt thỏ: Dinh dưỡng — thịt thỏ nuôi sống, phần ăn được
 
-\- Tránh cánh gà có vết tụ máu đỏ bầm ở khớp xương, da xỉn vàng xám hoặc chảy nhớt nhầy bốc mùi hôi lạ.
+- Cơ sở: **100 g phần ăn được**, thịt thỏ nuôi sống, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt thỏ. Bản ghi gốc: Game meat, rabbit, domesticated, composite of cuts, raw.
+- Năng lượng: 136 kcal; protein: 20,05 g; chất béo: 5,55 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: chưa có số liệu.
+- Kali: 330 mg; natri: 41 mg; canxi: 13 mg; sắt: 1,57 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 0 µg; vitamin B12: 7,16 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 172521, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/172521/nutrients).
 
+---
 
-\## Cánh gà: Có thể làm những món gì \& Mẹo sơ chế
+# TRỨNG GÀ (CHICKEN EGG)
 
-\- Mẹo sơ chế: Khử mùi tanh bằng gừng giã nát và rượu trắng trong 5 phút rồi rửa sạch, dùng tăm nhọn xăm nhẹ lên da để ngấm đẫm sốt.
+## Trứng gà: Nhận diện và tên gọi
 
-\- Món chiên áo sốt: Cánh gà chiên nước mắm tỏi ớt, cánh gà sốt me chua ngọt, cánh gà chiên bơ tỏi rắc mè.
+- Mục này là trứng gà nguyên quả, phần lòng trắng và lòng đỏ ăn được; số liệu không gồm vỏ.
 
-\- Món nướng: Khúc giữa cánh gà nướng mật ong nồi chiên không dầu, cánh gà nướng sa tế/muối ớt than hoa.
+## Trứng gà: Cách chọn
 
-\- Món rim: Cánh gà rim coca lên màu cánh gián, cánh gà ram mặn ngọt đậm đà ăn cơm.
+- Mua trứng có nguồn cung rõ ràng; không dùng trứng nứt hoặc bao bì bẩn hỏng. Trứng bán ở quầy lạnh cần tiếp tục được giữ lạnh.
 
+Nguồn: [FDA — an toàn trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
+## Trứng gà: Có thể làm những món gì
 
-\## Cánh gà: Quy cách bảo quản
+- Trứng luộc; trứng rán; trứng hấp; bánh dùng trứng.
 
-\- Ngăn mát (0 - 4°C): Bảo quản 1 - 2 ngày.
+## Trứng gà: Sơ chế và chế biến
 
-\- Ngăn đông (-18°C): Đóng túi hút chân không bảo quản tốt trong 5 tháng.
+- Nấu đến khi lòng đỏ và lòng trắng đông chắc. Món có trứng trộn như trứng hấp hoặc casserole cần đạt ít nhất 71°C ở phần giữa.
+- Món cần trứng sống hoặc chưa chín nên dùng trứng đã thanh trùng phù hợp.
 
+Nguồn: [FDA — nấu trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety); [FoodSafety.gov — nhiệt độ nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Trứng gà: Bảo quản
 
-\## Cánh gà: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Với trứng nguyên vỏ tươi được giữ lạnh đúng cách, bảng tham khảo nêu 3–5 tuần ở không quá 4°C; vẫn theo hạn trên bao bì.
+- Trứng luộc chín giữ lạnh tối đa 1 tuần; không để thực phẩm dễ hỏng ngoài lạnh quá 2 giờ, hoặc 1 giờ khi trên 32°C.
 
-\- Cung cấp khoảng 220 kcal/100g, chứa hàm lượng Collagen tự nhiên cực cao ở lớp da và sụn đầu cánh.
+Nguồn: [FoodSafety.gov — bảo quản trứng](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts); [FDA — trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
-\- Lưu ý: Da cánh gà chứa lượng chất béo bão hòa tương đối cao, người có mỡ máu cao nên hạn chế dùng các món chiên ngập dầu.
+## Trứng gà: Lưu ý khi sử dụng
 
+- Trứng sống có thể mang Salmonella; vỏ nguyên hoặc vẻ ngoài bình thường không chứng minh an toàn. Người dị ứng trứng cần tránh cả món có thành phần trứng.
 
+Nguồn: [FDA — trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety); [FDA — dị ứng](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
 
-\## Cánh gà: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+## Trứng gà: Dinh dưỡng — trứng gà tươi sống, cả lòng đỏ và trắng, bỏ vỏ
 
-\- Nguồn cung ổn định quanh năm từ các chuỗi gia cầm công nghiệp.
+- Cơ sở: **100 g phần ăn được**, trứng gà tươi sống, cả lòng đỏ và trắng, bỏ vỏ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Trứng gà. Bản ghi gốc: Egg, whole, raw, fresh.
+- Năng lượng: 143 kcal; protein: 12,56 g; chất béo: 9,51 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0,72 g; chất xơ tổng: 0 g; đường tổng: 0,37 g.
+- Kali: 138 mg; natri: 142 mg; canxi: 56 mg; sắt: 1,75 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 160 µg; vitamin B12: 0,89 µg.
+- Chất béo bão hòa: 3,126 g; cholesterol: 372 mg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 171287, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171287/nutrients).
 
+---
 
-\---
+# TRỨNG VỊT (DUCK EGG)
 
+## Trứng vịt: Nhận diện và tên gọi
 
+- Trứng vịt tươi khác trứng muối và trứng vịt lộn; không áp dụng số liệu trứng tươi cho hai sản phẩm đó.
 
-\# ỨC GÀ (LƯỜN GÀ / PHI LÊ GÀ)
+## Trứng vịt: Cách chọn
 
+- Mua trứng có nguồn cung rõ ràng; không dùng trứng nứt hoặc bao bì bẩn hỏng. Trứng bán ở quầy lạnh cần tiếp tục được giữ lạnh.
 
+Nguồn: [FDA — an toàn trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
-\## Ức gà: Đặc điểm nhận diện \& Phân hạng quy cách
+## Trứng vịt: Có thể làm những món gì
 
-\- Nằm ở phần ngực phía trước con gà, là khối cơ nạc nguyên chất màu trắng hồng nhạt. Hoàn toàn không có mỡ dắt, không xương, không da (khi đã lột phi lê); thớ thịt dài, mịn.
+- Trứng luộc; trứng chiên; trứng hấp; món kho trứng.
 
-\- Khi nấu chín, thịt có màu trắng tinh, vị ngọt bùi thanh đạm; nếu nấu quá lửa rất dễ bị khô xác và bở.
+## Trứng vịt: Sơ chế và chế biến
 
-\- Phân hạng: Ức gà phi lê lột da không xương (loại 1) và Ức gà nguyên xương có da.
+- Nấu đến khi lòng đỏ và lòng trắng đông chắc. Món có trứng trộn như trứng hấp hoặc casserole cần đạt ít nhất 71°C ở phần giữa.
+- Món cần trứng sống hoặc chưa chín nên dùng trứng đã thanh trùng phù hợp.
 
+Nguồn: [FDA — nấu trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety); [FoodSafety.gov — nhiệt độ nấu](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
+## Trứng vịt: Bảo quản
 
-\## Ức gà: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Với trứng nguyên vỏ tươi được giữ lạnh đúng cách, bảng tham khảo nêu 3–5 tuần ở không quá 4°C; vẫn theo hạn trên bao bì.
+- Trứng luộc chín giữ lạnh tối đa 1 tuần; không để thực phẩm dễ hỏng ngoài lạnh quá 2 giờ, hoặc 1 giờ khi trên 32°C.
 
-\- Chọn miếng ức có màu hồng nhạt tươi sáng, thớ thịt săn đanh ráo nước, ấn vào đàn hồi tốt không để lại vết lõm.
+Nguồn: [FoodSafety.gov — bảo quản trứng](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts); [FDA — trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
-\- Tránh chọn ức gà có các vệt trắng dày chạy dọc thớ thịt (vệt mỡ dị tật cơ do gà tăng trọng nhanh) hoặc miếng ức màu trắng bệch nhợt nhạt chảy nước lõng bõng.
+## Trứng vịt: Lưu ý khi sử dụng
 
+- Trứng sống có thể mang Salmonella; vỏ nguyên hoặc vẻ ngoài bình thường không chứng minh an toàn. Người dị ứng trứng cần tránh cả món có thành phần trứng.
 
+Nguồn: [FDA — trứng](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety); [FDA — dị ứng](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
 
-\## Ức gà: Có thể làm những món gì \& Mẹo sơ chế
+## Trứng vịt: Dinh dưỡng — trứng vịt tươi sống, cả lòng đỏ và trắng, bỏ vỏ
 
-\- Mẹo làm ức gà mềm mọng không khô xác: Ngâm miếng ức gà trong nước muối loãng 5% khoảng 15 - 20 phút (phương pháp Brining) trước khi nấu để khóa nước; áp chảo trên lửa vừa mỗi mặt 4 - 5 phút.
+- Cơ sở: **100 g phần ăn được**, trứng vịt tươi sống, cả lòng đỏ và trắng, bỏ vỏ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Trứng vịt. Bản ghi gốc: Egg, duck, whole, fresh, raw.
+- Năng lượng: 185 kcal; protein: 12,81 g; chất béo: 13,77 g.
+- Carbohydrate tổng (tính bằng hiệu số): 1,45 g; chất xơ tổng: 0 g; đường tổng: 0,93 g.
+- Kali: 222 mg; natri: 146 mg; canxi: 64 mg; sắt: 3,85 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 194 µg; vitamin B12: 5,4 µg.
+- Chất béo bão hòa: 3,681 g; cholesterol: 884 mg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Món áp chảo \& nướng Eat Clean: Ức gà áp chảo sốt chanh leo/sốt tiêu đen mọng nước, ức gà nướng hương thảo sốt mù tạt mật ong.
+Nguồn: [USDA FoodData Central — FDC 172189, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/172189/nutrients).
 
-\- Món salad \& gỏi: Salad ức gà xé phay sốt mè rang, nộm ức gà bắp cải tím hành tây, ức gà xé trộn gỏi ngó sen tôm thịt.
+---
 
-\- Món xay \& xào: Chả viên ức gà nấm hương rau củ, xúc xích ức gà tự làm tại nhà, ức gà xào lúc lắc ớt chuông hành tây.
+# THỊT BÒ XAY (BÒ BĂM / GROUND BEEF)
 
+## Thịt bò xay: Nhận diện và tên gọi
 
+- Thịt bò xay có nhiều tỷ lệ nạc / mỡ; cần đọc nhãn. Không dùng số liệu bò xay 90/10 cho mọi loại bò băm.
 
-\## Ức gà: Quy cách bảo quản
+## Thịt bò xay: Cách chọn
 
-\- Ngăn mát (1 - 4°C): Để hộp kín dùng trong 2 ngày.
+- Mua thịt xay được giữ lạnh, có ngày đóng gói và hạn dùng; kiểm tra tỷ lệ nạc / mỡ trên nhãn. Màu sắc không đủ bảo đảm an toàn.
 
-\- Ngăn đông (-18°C): Chia từng miếng phi lê vào túi zip riêng biệt trữ đông dùng trong 4 tháng.
+## Thịt bò xay: Có thể làm những món gì
 
+- Bò viên; sốt bò băm; burger; bò xay xào.
 
+## Thịt bò xay: Sơ chế và chế biến
 
-\## Ức gà: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Tách thịt sống khỏi món ăn sẵn; nấu thịt bò xay đến ít nhất 71°C ở giữa, kiểm tra bằng nhiệt kế. Mức 63°C cho miếng bò nguyên không áp dụng cho bò xay.
 
-\- Mệnh danh là vua thực phẩm thể hình: cung cấp khoảng 165 kcal/100g, chứa tới 31g Protein tinh khiết trong khi chất béo chỉ khoảng 3.6g; giàu Niacin (B3), Phốt pho và Selen hỗ trợ tăng cơ giảm mỡ tối ưu.
+Nguồn: [FoodSafety.gov — thịt xay](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
-\- Tương kỵ: Tương tự thịt gà, tránh dùng cùng rau kinh giới.
+## Thịt bò xay: Bảo quản
 
+- Bò xay sống: giữ không quá 4°C và dùng trong 1–2 ngày; nếu chưa dùng thì cấp đông. Món đã nấu giữ lạnh thường dùng trong 3–4 ngày.
 
+Nguồn: [FoodSafety.gov — thịt xay](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
 
-\## Ức gà: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
+## Thịt bò xay: Lưu ý khi sử dụng
 
-\- Sản lượng quanh năm tại tất cả các hệ thống thực phẩm gia cầm sạch.
+- Nhiều vị trí trong thịt xay có thể nhiễm vi sinh vật, nên cần nấu chín toàn bộ. Tính dinh dưỡng theo tỷ lệ nạc / mỡ và lượng dầu, sốt thêm thực tế.
 
+## Thịt bò xay: Dinh dưỡng — thịt bò xay sống, 90% nạc và 10% mỡ
 
+- Cơ sở: **100 g phần ăn được**, thịt bò xay sống, 90% nạc và 10% mỡ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt bò xay. Bản ghi gốc: Beef, ground, 90% lean meat / 10% fat, raw.
+- Năng lượng: 176 kcal; protein: 20 g; chất béo: 10 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 321 mg; natri: 66 mg; canxi: 12 mg; sắt: 2,24 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 4 µg; vitamin B12: 2,21 µg.
+- Chất béo bão hòa: 3,927 g; cholesterol: 65 mg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\---
+Nguồn: [USDA FoodData Central — FDC 174030, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/174030/nutrients).
 
+## Thịt bò xay: Dinh dưỡng — thịt bò xay sống, 95% nạc và 5% mỡ
 
+- Cơ sở: **100 g phần ăn được**, thịt bò xay sống, 95% nạc và 5% mỡ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Thịt bò xay. Bản ghi gốc: Beef, ground, 95% lean meat / 5% fat, raw.
+- Năng lượng: 137 kcal; protein: 21,41 g; chất béo: 5 g.
+- Carbohydrate tổng (tính bằng hiệu số): 0 g; chất xơ tổng: 0 g; đường tổng: 0 g.
+- Kali: 346 mg; natri: 66 mg; canxi: 9 mg; sắt: 2,38 mg.
+- Vitamin C: 0 mg; vitamin A (RAE): 4 µg; vitamin B12: 2,24 µg.
+- Chất béo bão hòa: 2,182 g; cholesterol: 62 mg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\# THỊT VỊT (VỊT CỎ VÂN ĐÌNH / VỊT BẦU CÁNH TRẮNG)
-
-
-
-\## Thịt vịt: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Vịt cỏ Vân Đình: Xương nhỏ, thịt nạc săn chắc, thơm ngọt, lớp mỡ mỏng dính, trọng lượng từ 1.3kg đến 1.8kg/con.
-
-\- Vịt bầu cánh trắng: Thân to dày mình, nhiều thịt ức và thịt đùi, trọng lượng từ 2.0kg đến 2.6kg/con.
-
-\- Thịt vịt có màu đỏ sẫm đặc trưng, thớ thịt dày dặn, da mềm béo ngậy, vị ngọt đượm đậm đà hơn thịt gà.
-
-\- Phân hạng: Vịt cỏ thả đồng (thịt thơm nạc săn) và Vịt bầu thâm canh (dày mình béo ngậy).
-
-
-
-\## Thịt vịt: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Vịt sống: Chọn vịt đủ ngày tuổi mọc đủ lông cánh đan chéo đầu vào nhau (vịt khóa cánh), ức tròn đầy, phao câu nở nang, mỏ cứng cáp màu vàng sáng (mỏ mềm xèo là vịt non nhiều lông măng và thịt nhão).
-
-\- Vịt làm sẵn: Da mỏng màu vàng nhạt tự nhiên, ấn tay vào ức đùi thấy cơ thịt săn chắc đàn hồi; lỗ chân lông sạch sẽ không có chân lông đen chìm bên dưới.
-
-\- Tránh chọn vịt béo núc ních bất thường do bơm nước hoặc vịt có mùi hôi tanh ươn thối.
-
-
-
-\## Thịt vịt: Có thể làm những món gì \& Mẹo sơ chế
-
-\- MẸO KHỬ SẠCH MÙI HÔI TANH ĐẶC TRƯNG CỦA VỊT: Cắt bỏ hoàn toàn cục phao câu (nơi chứa tuyến nhờn hôi hám); dùng muối hạt, gừng đập dập và rượu trắng chà xát thật kỹ cả trong lẫn ngoài con vịt trong 5 phút rồi rửa sạch lại bằng nước lạnh.
-
-\- Món om \& lẩu: Vịt om sấu miền Bắc chua thanh mát, vịt nấu chao ăn kèm rau muống/bông súng miền Tây, lẩu vịt nấu măng cay.
-
-\- Món nướng \& quay: Vịt nướng lu đất than hoa chấm xì dầu tỏi ớt, vịt quay mắc mật Lạng Sơn da giòn rụm.
-
-\- Món luộc \& canh bún: Vịt luộc chấm nước mắm gừng sả, bún măng vịt, gỏi vịt bắp chuối rau răm giải ngấy.
-
-
-
-\## Thịt vịt: Quy cách bảo quản
-
-\- Ngăn mát (0 - 4°C): Bọc kín dùng trong 1 - 2 ngày.
-
-\- Ngăn đông (-18°C): Làm sạch, thấm khô bọc kín nhiều lớp màng bảo quản trong 4 - 6 tháng.
-
-
-
-\## Thịt vịt: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp khoảng 200 - 240 kcal/100g, giàu Sắt, Kẽm, Vitamin A, B1, B2 và Axit béo không bão hòa đơn. Thịt vịt có tính hàn, dưỡng âm bổ ngũ tạng.
-
-\- CẢNH BÁO ĐẠI KỴ: TUYỆT ĐỐI KHÔNG ăn thịt vịt cùng lúc với thịt ba ba (gây tiêu chảy cấp và trúng độc), quả mận hoặc tỏi sống. Người thể trạng tỳ vị hư hàn, lạnh bụng đi ngoài phân lỏng nên nấu cùng nhiều gừng sả để cân bằng nhiệt tính.
-
-
-
-\## Thịt vịt: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Mùa rộ: Mùa hè thu sau vụ gặt lúa (vịt chạy đồng ăn thóc rơi béo múp ngọt thịt).
-
-\- Chỉ dẫn địa lý trứ danh: Vịt cỏ Vân Đình (Ứng Hòa, Hà Nội), Vịt bầu Quỳ (Nghệ An), Vịt Cổ Lũng (Bá Thước, Thanh Hóa).
-
-
-
-\---
-
-
-
-\# THỊT BÊ TƠ (BÊ THUI / BÊ NON)
-
-
-
-\## Thịt bê tơ: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Là thịt của con bò non (thường dưới 1 tuổi), thớ thịt nhỏ mịn màng hơn nhiều so với thịt bò già. Lớp da bê mỏng mềm có độ dẻo giòn tự nhiên (thường để nguyên da khi pha thịt); thịt có màu hồng nhạt hoặc đỏ sáng.
-
-\- Mùi thịt thơm dịu thoang thoảng mùi sữa non, vị ngọt thanh khiết, mọng nước và mềm mướt không dai.
-
-\- Phân hạng: Bê thui rơm nguyên con (da vàng rơm giòn dẻo, thịt tái hồng) và Bê tươi pha khối nguyên da.
-
-
-
-\## Thịt bê tơ: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn miếng bê có cả phần nạc dính liền lớp da mỏng màu vàng rơm (da đã thui sơ) hoặc trắng ngà, bề mặt se khô, dẻo dính đàn hồi tốt. Da bê mềm mỏng, bấm móng tay thấy lún êm.
-
-\- Tránh chọn bê già da dày cứng cộm hoặc thịt tái xám nhạt màu rỉ nước nhớt.
-
-
-
-\## Thịt bê tơ: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo chế biến giữ độ ngọt mộc: Thịt mềm tan và da dẻo giòn; chỉ nấu vừa chín tới, không nấu nhừ quá mức làm da bị nhũn bở mất độ giòn sần sật.
-
-\- Món hấp \& cuốn: Bê tái chanh bóp vừng cuộn bánh tráng chuối chát khế chua chấm tương gừng, bê hấp sả gừng rắc tiêu hạt, bê thui Cầu Mống chấm mắm nêm đặc sản.
-
-\- Món xào \& nướng: Bê xào sả ớt cay nồng, bê xào lăn nước cốt dừa, bê tơ nướng tảng chấm chao, bê xào cần tỏi.
-
-\- Món gỏi: Gỏi bê bóp thấu bắp chuối rau răm giải ngấy.
-
-
-
-\## Thịt bê tơ: Quy cách bảo quản
-
-\- Ngăn mát (0 - 4°C): Bọc kín dùng trong 1 - 2 ngày để không làm da bị dai cứng.
-
-\- Ngăn đông (-18°C): Hút chân không trữ đông trong 4 tháng.
-
-
-
-\## Thịt bê tơ: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp khoảng 170 kcal/100g, chứa lượng Kẽm, Sắt sinh học cao, ít chất béo bão hòa hơn thịt bò già, rất lành tính cho hệ tiêu hóa của người già và trẻ nhỏ.
-
-\- Tương kỵ: Tránh dùng chung với trà xanh đặc hoặc đậu đen vì cản trở hấp thu sắt.
-
-
-
-\## Thịt bê tơ: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Sản lượng quanh năm; vùng chăn nuôi nổi tiếng: Bê tơ Củ Chi (TP. Hồ Chí Minh), Bê thui Cầu Mống (Điện Bàn, Quảng Nam), Bê non Mộc Châu (Sơn La).
-
-
-
-\---
-
-
-
-\# THỊT DÊ (DÊ NÚI / DÊ RÉ)
-
-
-
-\## Thịt dê: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Dê ré/dê núi có thớ thịt chắc nịch, màu đỏ tươi hơi ngả tím nhẹ, lớp mỡ mỏng màu trắng ngà.
-
-\- Mùi thịt có mùi gây nồng đặc trưng do các tuyến mồ hôi và axit béo chuỗi nhánh (như axit 4-methyloctanoic) tạo nên; dê ré thả núi đá vận động nhiều nên thịt rất ngọt, săn chắc, ít mỡ và da cực kỳ giòn.
-
-\- Khi nấu chín, thịt dai giòn đậm vị, nước ngọt sâu và lưu hương thơm nồng nàn.
-
-\- Phân hạng: Dê ré (dê non nặng 15 - 20kg thịt ngọt mềm nhất) và Dê núi đá trưởng thành.
-
-
-
-\## Thịt dê: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn thịt có màu đỏ tươi sáng bóng, thớ săn đanh ráo nước, sờ vào thấy dẻo quánh dính tay, da mỏng dính liền nạc. Ngửi gần có mùi gây the đặc trưng của dê (mùi gây tự nhiên chứ không phải ôi thiu).
-
-\- Tránh mua thịt đỏ thẫm thâm đen, chảy nhớt vàng hoặc thịt lợn sề tẩm ướp tiết dê để giả làm dê núi.
-
-
-
-\## Thịt dê: Có thể làm những món gì \& Mẹo sơ chế
-
-\- MẸO KHỬ MÙI GÂY NỒNG CỦA DÊ: Chần thịt dê qua nồi nước sôi có thả bã trà xanh hoặc vài nhánh củ cải trắng thái lát; hoặc ngâm thịt trong rượu trắng pha gừng giã nát 15 phút rồi rửa sạch. Bắt buộc kết hợp cùng các gia vị khử mùi mạnh: gừng, sả, riềng, lá tía tô, hoa hồi, quế chi và tương bần/chao.
-
-\- Món lẩu \& om: Lẩu dê thuốc bắc củ sen, lẩu dê nấu chao ăn kèm mì trứng và rau cải, dê hầm sả ớt.
-
-\- Món nướng: Dê nướng tảng chấm muối ớt xanh, sườn dê nướng mọi/nướng ngũ vị than hoa, đùi dê đút lò.
-
-\- Món xào \& tái: Dê tái chanh chấm tương gừng ăn kèm lá sung, dê xào lăn nước cốt dừa bột cà ri, dê xào sả ớt.
-
-
-
-\## Thịt dê: Quy cách bảo quản
-
-\- Ngăn mát (1 - 4°C): Bọc kín bảo quản 1 - 2 ngày.
-
-\- Ngăn đông (-18°C): Hút chân không trữ đông trong 4 - 6 tháng; phải bọc kín tuyệt đối để mùi gây không ám sang thực phẩm khác.
-
-
-
-\## Thịt dê: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp khoảng 143 kcal/100g, chứa hàm lượng Protein cao, ít cholesterol hơn thịt bò và lợn, giàu Vitamin B12, Carnitine và Sắt. Thịt dê có tính đại nhiệt, trợ dương, ấm tỳ vị.
-
-\- CẢNH BÁO ĐẠI KỴ HÀNG ĐẦU:
-
-&#x20; + TUYỆT ĐỐI KHÔNG uống nước chè (trà xanh) sau khi ăn thịt dê (axit tannic trong trà gặp protein thịt dê tạo thành tannalbin gây táo bón nặng và tích tụ độc tố ruột).
-
-&#x20; + KHÔNG ăn cùng lúc với dưa hấu (dưa hấu đại hàn xung khắc với thịt dê đại nhiệt làm tổn hại trướng khí, sinh tiêu chảy); không ăn cùng giấm ăn. Người đang bị sốt cao, viêm họng, lở loét miệng không được ăn thịt dê.
-
-
-
-\## Thịt dê: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Sản lượng quanh năm; tiêu thụ mạnh nhất vào mùa lạnh.
-
-\- Chỉ dẫn địa lý trứ danh: Dê núi đá Hoa Lư (Ninh Bình) - ăn lá cây thuốc trên núi đá vôi; Dê ré Mộc Châu (Sơn La); Dê Phan Rang (Ninh Thuận).
-
-
-
-\---
-
-
-
-\# THỊT TRÂU (THĂN TRÂU / BẮP TRÂU)
-
-
-
-\## Thịt trâu: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Thịt có màu đỏ sẫm hoặc đỏ sậm ngả tím (tối màu hơn rõ rệt so với màu đỏ tươi của thịt bò). Thớ thịt to, thô và dài sợi; giữa các thớ hầu như không có vân mỡ dắt; mỡ trâu có màu trắng tuyết (khác mỡ bò màu vàng kem).
-
-\- Khi nấu chín, thịt trâu có vị ngọt đậm đà, thớ thịt săn chắc, hơi dai dẻo hơn thịt bò nếu chế biến không đúng cách.
-
-\- Phân hạng: Thăn nội trâu mềm ngọt và Bắp hoa trâu giòn sần sật.
-
-
-
-\## Thịt trâu: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn tảng thịt màu đỏ sẫm tự nhiên đồng đều, mặt cắt se khô ráo hoàn toàn, không có dịch nhớt. Nắn thớ thịt thấy đanh cứng chắc nịch, đàn hồi tốt; ngửi có mùi nồng đặc trưng của trâu chứ không chua.
-
-\- Tránh chọn miếng thịt mềm nhão, có ánh sắc cầu vồng bất thường hoặc mỡ trâu ngả màu vàng ố vì là trâu bệnh hoặc thịt ươn lưu kho.
-
-
-
-\## Thịt trâu: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo làm thịt trâu mềm ngọt không dai: Thái mỏng ngang thớ thịt thô; khi xào phải xào lửa cực lớn đảo nhanh tay; khi kho hoặc hầm cần đun nhỏ lửa đượm thời gian dài.
-
-\- Món khô: Thịt trâu gác bếp Tây Bắc tẩm ướp hạt dổi mắc khén xé sợi chấm chẩm chéo.
-
-\- Món xào: Thịt trâu xào rau muống tỏi ớt, trâu xào lá lốt giòn ngọt, trâu xào cần tây hành tây.
-
-\- Món nhúng \& nướng: Trâu nhúng mẻ chua thanh dịu vị, trâu nướng tảng than hoa chấm muối ớt, trâu nướng ống nứa.
-
-\- Món kho: Trâu kho gừng sả tiêu ớt đậm đà ăn cơm mùa lạnh.
-
-
-
-\## Thịt trâu: Quy cách bảo quản
-
-\- Ngăn mát (0 - 4°C): Bọc màng bọc dùng trong 2 ngày.
-
-\- Ngăn đông (-18°C): Cấp đông khối thịt kín khí trong 6 tháng.
-
-\- Thịt trâu gác bếp: Để ngăn đá tủ lạnh bảo quản được suốt 6 - 8 tháng mà không mốc.
-
-
-
-\## Thịt trâu: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp khoảng 130 kcal/100g, chứa hàm lượng Đạm cao ngang thịt bò nhưng tỷ lệ chất béo và cholesterol lại thấp hơn đáng kể; cực giàu Sắt. Thịt trâu có tính hàn, mát hơn thịt bò.
-
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn thịt trâu cùng lúc với củ kiệu hoặc gừng sống quá nhiều vì dễ sinh nhiệt trướng bụng; người tỳ vị hư hàn, phụ nữ mới sinh hoặc người bị bệnh gút cấp tính cần hạn chế ăn.
-
-
-
-\## Thịt trâu: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Quanh năm; trâu thả đồi tự nhiên nổi tiếng nhất tại các tỉnh vùng cao Tây Bắc: Sơn La, Điện Biên, Lai Châu, Hà Giang.
-
-
-
-\---
-
-
-
-\# THỊT NGAN (NGAN DÉ / VỊT XIÊM NỘI)
-
-
-
-\## Thịt ngan: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Ngan dé có thân hình thon dài, ức dày đầy thịt, cơ bắp săn chắc, mào đỏ sẫm quanh mắt. Thớ thịt ngan dày dặn, màu đỏ sậm cánh gián, thịt nạc chiếm tỷ lệ rất cao, lớp mỡ dưới da mỏng hơn nhiều so với thịt vịt.
-
-\- Khi nấu chín, thịt ngan ăn ngọt đậm đà, thớ nạc mềm mọng nhưng không bở, da giòn sần sật, ít mỡ ngấy và mùi thơm thanh dịu hơn vịt.
-
-\- Phân hạng: Ngan dé ré (nặng 2.2kg - 3.0kg thịt ngọt nạc) và Ngan trâu nuôi công nghiệp.
-
-
-
-\## Thịt ngan: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Ngan sống: Chọn con trưởng thành đã mọc đủ lông cánh đan chéo (khóa cánh), ức nở tròn nang, đầu mào đỏ au, cầm nặng trịch đầm tay.
-
-\- Ngan làm sẵn: Ức nở nang nhiều nạc, da mỏng mịn màu vàng ngà tự nhiên; ấn tay vào đùi và ức thấy thịt săn đanh chắc nịch, không phập phồng bọng nước.
-
-\- Tránh chọn ngan già xương to cứng hoặc ngan non mỏ mềm xèo vì thịt sẽ nhão, nhiều lông măng li ti nhổ không sạch.
-
-
-
-\## Thịt ngan: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo sơ chế: Làm sạch chân lông, xát muối hạt và chanh khử tanh; lọc lấy phần thịt ức dày để làm món cháy tỏi hoặc nướng, phần cổ cánh xương dùng nấu canh măng tiết.
-
-\- Món cháy tỏi \& nướng: Ngan cháy tỏi Hà Nội giòn rụm thơm nức mũi, ngan nướng mắc khén than hoa, ngan nướng sốt tiêu đen.
-
-\- Món canh \& bún: Bún ngan măng tiết truyền thống, canh măng ngan nấu khoai sọ, miến ngan xào lòng mề mộc nhĩ.
-
-\- Món luộc \& hấp: Ngan luộc chấm mắm tôm chanh ớt hoặc nước mắm gừng sả, gỏi ngan xé phay bắp cải thanh mát.
-
-
-
-\## Thịt ngan: Quy cách bảo quản
-
-\- Ngăn mát: Giữ trong 1 - 2 ngày trong hộp kín.
-
-\- Ngăn đông (-18°C): Làm sạch, thấm khô bọc túi zip bảo quản được trong 5 tháng.
-
-
-
-\## Thịt ngan: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp khoảng 190 kcal/100g thịt, chứa hàm lượng Protein cao, Vitamin A, B, Photpho, Sắt và Axit béo không no. Thịt ngan có tính hàn thanh nhiệt, giải độc rất tốt trong mùa nóng.
-
-\- Tương kỵ: Tránh ăn cùng lúc với thịt chó hoặc quả hồng giòn; người đang cảm lạnh sốt rét nên hạn chế ăn thịt ngan luộc.
-
-
-
-\## Thịt ngan: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Quanh năm; các vùng nuôi truyền thống tại Bắc Ninh, Hà Nam, Vĩnh Phúc, Thái Bình.
-
-
-
-\---
-
-
-
-\# CHIM BỒ CÂU (BỒ CÂU RA RÀNG)
-
-
-
-\## Chim bồ câu: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Bồ câu ra ràng: Là chim non mới nở được khoảng 15 - 20 ngày tuổi, vừa mới nhú lông măng và chưa biết bay, chỉ ăn sữa diều của chim bố mẹ.
-
-\- Kích thước nhỏ gọn, trọng lượng từ 300g đến 500g/con. Toàn bộ khung xương, mỏ và chân mềm như sụn; thịt nạc đỏ hồng mịn màng, lớp da mỏng béo ngậy.
-
-\- Khi nấu chín, thịt mềm tan êm ái, xương nhai giòn bùi, nước hầm ngọt lịm đậm đà tự nhiên.
-
-\- Phân hạng: Bồ câu ra ràng chuẩn (chưa biết bay, xương sụn mềm) và Bồ câu già đã bay chuyền (xương cứng).
-
-
-
-\## Chim bồ câu: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn con có phần ức nở tròn đầy thịt, ấn vào thấy mềm dẻo đàn hồi; giở cánh lên thấy thịt dưới nách dày dặn mập mạp. Mỏ mềm, da vùng diều sạch sẽ không bị phình cát, chân mềm dẻo.
-
-\- Tránh chọn chim quá non (dưới 10 ngày tuổi) vì thịt còn nhão lõng bõng nước, hoặc chim già biết bay vì thịt sẽ dai cứng, ninh rất lâu mềm.
-
-
-
-\## Chim bồ câu: Có thể làm những món gì \& Mẹo sơ chế
-
-\- MẸO SƠ CHẾ KHÔNG LÀM MẤT TIẾT BỔ: Bồ câu thường được vặt lông khô hoặc nhúng nước ấm (không nhúng nước quá sôi làm rách da), mổ moi khéo léo để giữ lại tim gan và lượng tiết bổ dưỡng bên trong bụng; không rửa lại bằng quá nhiều nước lã sau khi mổ moi.
-
-\- Món hầm bồi bổ: Bồ câu hầm hạt sen táo đỏ kỳ tử, bồ câu tiềm thuốc bắc ngải cứu cho bà bầu và người mới ốm dậy.
-
-\- Món cháo: Cháo chim bồ câu đỗ xanh hạt sen béo bùi cho trẻ nhỏ ăn dặm và người già.
-
-\- Món quay \& chiên: Bồ câu quay nước dừa da giòn óng ánh, bồ câu nướng mọi than hoa, chim câu băm nhỏ xào hành răm xúc bánh đa.
-
-
-
-\## Chim bồ câu: Quy cách bảo quản
-
-\- Ngăn mát (0 - 4°C): Dùng trong vòng 24 giờ để giữ độ tươi ngọt tối đa.
-
-\- Ngăn đông (-18°C): Làm sạch mổ moi, thấm khô bọc kín trữ đông trong 3 tháng.
-
-
-
-\## Chim bồ câu: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Mệnh danh là "thượng phẩm bồi bổ": cung cấp khoảng 142 kcal/100g, chứa tới 22% Protein, cực giàu Sắt, Canxi, Vitamin A, B, E và các Axit Amin thiết yếu. Dân gian ví "1 con bồ câu bằng 9 con gà" về khả năng phục hồi thể lực và bổ máu.
-
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn thịt bồ câu cùng lúc với gan lợn, thịt lợn hoặc nấm đầu khỉ; người có cơ thể đang bốc hỏa, sốt phát ban hoặc huyết áp quá cao không nên ăn các món bồ câu hầm thuốc bắc đậm đặc.
-
-
-
-\## Chim bồ câu: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Sản lượng quanh năm tại các trang trại nuôi chim bồ câu Pháp lai bồ câu ta tại Bắc Giang, Hải Dương, Đồng Nai.
-
-
-
-\---
-
-
-
-\# THỊT THỎ
-
-
-
-\## Thịt thỏ: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Thớ thịt nhỏ mịn, màu trắng hồng nhạt tựa như ức gà nhưng săn chắc và mọng nước hơn. Thịt hầu như không có mỡ dắt bên trong thớ cơ; lớp mỡ dưới da rất mỏng và tập trung chủ yếu ở phần bụng, thận.
-
-\- Thịt có mùi thơm dịu thanh khiết, vị ngọt đậm đà, không ngấy mỡ.
-
-\- Phân hạng: Thỏ thịt tiêu chuẩn đạt trọng lượng sạch 1.2kg - 1.8kg (thỏ non 5 - 6 tháng tuổi).
-
-
-
-\## Thịt thỏ: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn thỏ có trọng lượng sau làm sạch từ 1.2kg đến 1.8kg, lúc này thịt mềm ngọt và thơm nhất. Da trắng hồng tự nhiên, các khối cơ đùi và lưng săn đanh chắc nịch, không bị bầm dập tụ máu.
-
-\- Tránh chọn thỏ thịt tái nhợt chảy nước, có mùi hôi hắc nồng hoặc thỏ quá già (trên 2.5kg) vì thịt sẽ dai xơ và da dày cứng.
-
-
-
-\## Thịt thỏ: Có thể làm những món gì \& Mẹo sơ chế
-
-\- MẸO KHỬ MÙI TUYẾN XẠ CỦA THỎ: Cắt bỏ hoàn toàn 2 tuyến xạ (hai hạt hôi màu trắng nằm ở hai bên xương đuôi và bẹn thỏ); bóp thịt với rượu trắng pha gừng rồi rửa sạch để ráo.
-
-\- Món xào \& cà ri: Thỏ xào lăn nước cốt dừa bột cà ri ăn kèm bánh mì, thỏ xào sả ớt lá lốt, cari thỏ khoai tây.
-
-\- Món nướng: Thỏ nướng muối ớt than hoa, thỏ nướng mù tạt mật ong da giòn.
-
-\- Món hầm \& rượu vang: Thỏ nấu rượu vang đỏ kiểu Pháp (Civet de Lapin), thỏ hầm tiêu xanh nước dừa.
-
-
-
-\## Thịt thỏ: Quy cách bảo quản
-
-\- Ngăn mát (1 - 4°C): Bọc kín bảo quản 1 - 2 ngày.
-
-\- Ngăn đông (-18°C): Cắt khúc chia phần bọc kín khí trữ đông trong 4 tháng.
-
-
-
-\## Thịt thỏ: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Mệnh danh là loại thịt ăn kiêng tốt nhất thế giới: cung cấp chỉ 136 kcal/100g, chứa tới 21g Protein trong khi chất béo dưới 4g, lượng Cholesterol và Natri thấp nhất trong các loại thịt đỏ/trắng. Rất phù hợp cho bệnh nhân tim mạch, huyết áp cao và người giảm mỡ máu.
-
-\- CẢNH BÁO TƯƠNG KỴ: TUYỆT ĐỐI KHÔNG ăn thịt thỏ cùng lúc với trứng gà (theo y học cổ truyền cả hai đều có tính chất kích thích đường ruột, ăn cùng dễ gây viêm ruột, tiêu chảy); không ăn cùng gừng sống hoặc củ cải trắng.
-
-
-
-\## Thịt thỏ: Mùa vụ thu hoạch \& Vùng nuôi trứ danh
-
-\- Sản lượng quanh năm; các trại chăn nuôi thỏ New Zealand giống thuần tại Hà Tây (cũ), Ninh Bình, Lâm Đồng.
-
+Nguồn: [USDA FoodData Central — FDC 171790, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171790/nutrients).

@@ -9,9 +9,9 @@ pandas
 numpy
 pillow
 transformers
-google-generativeai
 chromadb
 sentence-transformers
 pypdf
 docx2txt
 ollama
+scikit-learn==1.8.0

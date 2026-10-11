@@ -17,3 +17,10 @@ models/*.gguf
 
 chat_history.db
 chroma_db/
+.venv*/
+
+# Generated evaluation results; keep locally without adding each run to Git.
+RAG/evaluation_runs/
+PricePrediction/evaluation_price/
+PricePrediction/evaluation_price_audit/
+PricePrediction/price_source_trial/

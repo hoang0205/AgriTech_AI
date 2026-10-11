@@ -1,1456 +1,1772 @@
-\# CẨM NANG NÔNG SẢN: TRÁI CÂY VIỆT NAM (CHUẨN HÓA DỮ LIỆU RAG)
+# CẨM NANG NÔNG SẢN: TRÁI CÂY VIỆT NAM (CHUẨN HÓA DỮ LIỆU RAG)
 
+---
 
+# XOÀI CÁT HÒA LỘC
 
-\---
+## Xoài Cát Hòa Lộc: Nhận diện và tên gọi
 
+- Xoài có thịt quả mềm khi chín; tên giống và xuất xứ cần thông tin truy xuất.
 
+## Xoài Cát Hòa Lộc: Cách chọn
 
-\# XOÀI CÁT HÒA LỘC
+- Chọn quả không dập sâu; độ mềm và mùi thơm giúp cân nhắc thời điểm dùng, không xác nhận cách xử lý sau thu hoạch.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Xoài Cát Hòa Lộc: Có thể làm những món gì
 
-\## Xoài Cát Hòa Lộc: Đặc điểm nhận diện \& Phân hạng quy cách
+- Xoài chín ăn tươi; sinh tố xoài; xôi xoài; salad xoài.
 
-\- Dạng quả thuôn dài, mình tròn, eo rốn rõ, đỉnh quả nhọn. Vỏ khi chín có màu vàng tươi sáng đều, phủ một lớp phấn mỏng mịn bên ngoài. Thịt quả màu vàng ươm, dày cơm, hạt rất mỏng, kết cấu mịn màng không xơ, vị ngọt lịm sâu và thơm nồng.
+## Xoài Cát Hòa Lộc: Sơ chế và chế biến
 
-\- Tiêu chuẩn phân hạng: Hàng loại 1 (VIP) đạt trọng lượng từ 450g đến 700g/quả, dáng cân đối, vỏ láng mịn không tì vết. Hàng loại 2 trọng lượng từ 350g đến dưới 450g/quả, có thể có vết rám gió nhẹ ngoài vỏ nhưng ruột không bị ảnh hưởng.
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Xoài Cát Hòa Lộc: Bảo quản
 
-\## Xoài Cát Hòa Lộc: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Chọn quả có phần cuống tươi xanh, căng tròn, bấm nhẹ thấy còn tưa nhựa ướt. Da bóng mịn tự nhiên, có thể lấm tấm vài đốm nâu đen nhỏ li ti (mắt cuốc) báo hiệu xoài già chín ngọt.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh quả vỏ vàng ruộm bắt mắt nhưng cuống teo thâm đen hoặc ấn vào mềm nhũn chảy nước vì là xoài chín ép hóa chất hoặc thối ruột bên trong.
+## Xoài Cát Hòa Lộc: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Xoài Cát Hòa Lộc: Có thể làm những món gì \& Mẹo sơ chế
+## Xoài Cát Hòa Lộc: Dinh dưỡng — quả tươi, phần ăn được
 
-\- Mẹo sơ chế: Rửa sạch mủ ở cuống dưới vòi nước chảy trước khi gọt để mủ xoài không dính vào thịt quả gây đắng và ngứa rát môi. Dùng dao khía má xoài theo đường caro để tạo hình múi hoa đẹp mắt.
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: xoài chín; mã thực phẩm Việt Nam 5055.
+- Năng lượng: 62 kcal; protein: 0,6 g; lipid: 0,3 g.
+- Glucid theo bảng Việt Nam: 14,1 g; celluloza: 1,8 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 114 mg; natri: chưa có số liệu; canxi: 10 mg; sắt: 0,4 mg; vitamin C: 30 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Món tráng miệng \& đồ uống: Ăn tươi trực tiếp ướp lạnh, sinh tố xoài cốt dừa, thạch xoài cốt dừa, kem xoài sữa chua, bingsu xoài, bánh mousse xoài.
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5055, trang PDF 285](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=285).
 
-\- Món ăn kèm: Xôi xoài nước cốt dừa dẻo bùi kiểu Thái, gỏi tôm thịt xoài xanh (nếu dùng quả già ương).
+---
 
+# SẦU RIÊNG RI6
 
+## Sầu riêng Ri6: Nhận diện và tên gọi
 
-\## Xoài Cát Hòa Lộc: Quy cách bảo quản
+- Quả có gai, cơm mềm và mùi đặc trưng; chất lượng tùy độ chín và từng quả.
 
-\- Nhiệt độ thường (25 - 28°C): Đặt nơi khô thoáng, không bọc kín nilon; xoài tự chín trong 2 - 4 ngày.
+## Sầu riêng Ri6: Cách chọn
 
-\- Ngăn mát tủ lạnh (4 - 8°C): Chỉ bọc giấy báo cất tủ khi quả đã chín tới; dùng tốt nhất trong 3 - 5 ngày.
+- Chọn quả hoặc múi không mốc, chảy dịch hay có mùi lên men bất thường; múi tách sẵn cần được giữ lạnh.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Cấp đông (-18°C): Gọt vỏ, cắt miếng vuông đựng trong hộp kín; bảo quản được 3 tháng để xay sinh tố.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Sầu riêng Ri6: Có thể làm những món gì
 
+- Sầu riêng ăn tươi; kem sầu riêng; bánh crepe sầu riêng.
 
-\## Xoài Cát Hòa Lộc: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Sầu riêng Ri6: Sơ chế và chế biến
 
-\- Cung cấp 60 kcal/100g thịt quả, dồi dào vitamin A, vitamin C và chất xơ.
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\- Người bị tiểu đường hoặc thừa cân chỉ nên ăn tối đa 1/2 quả mỗi ngày và nên ăn sau bữa chính 1 tiếng.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn xoài cùng lúc với hải sản (tôm, cua) vì dễ gây khó tiêu, dị ứng; tránh ăn xoài lúc đói hoặc ăn chung với đồ cay nóng, rượu bia vì làm tăng nhiệt độc trong cơ thể.
+## Sầu riêng Ri6: Bảo quản
 
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Xoài Cát Hòa Lộc: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Sầu riêng Ri6: Lưu ý khi sử dụng
 
-\- Chính vụ: Rộ từ tháng 3 đến tháng 5 dương lịch hàng năm.
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Vùng trồng chỉ dẫn địa lý: Huyện Cái Bè, tỉnh Tiền Giang; ngoài ra còn trồng tại Đồng Tháp và Cần Thơ.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Sầu riêng Ri6: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: sầu riêng; mã thực phẩm Việt Nam 5048.
+- Năng lượng: 132 kcal; protein: 2,5 g; lipid: 1,6 g.
+- Glucid theo bảng Việt Nam: 26,9 g; celluloza: 1,4 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 601 mg; natri: chưa có số liệu; canxi: 20 mg; sắt: 0,9 mg; vitamin C: 37 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\---
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5048, trang PDF 278](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=278).
 
+---
 
+# BƠ 034
 
-\# SẦU RIÊNG RI6
+## Bơ 034: Nhận diện và tên gọi
 
+- Giống bơ thường có dáng dài; phần thịt mềm khi chín, dùng sau khi bỏ vỏ và hạt.
 
+## Bơ 034: Cách chọn
 
-\## Sầu riêng Ri6: Đặc điểm nhận diện \& Phân hạng quy cách
+- Chọn quả không dập sâu; quả vừa mềm phù hợp ăn sớm, quả còn cứng cần theo dõi độ chín.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Dáng quả hình thoi thon dài, đáy hẹp, rãnh múi phân chia rõ rệt từ cuống đến đáy quả. Vỏ xanh vàng tươi, gai to nhọn hình nón, khoảng cách gai thưa. Cơm sầu riêng màu vàng ươm, múi khô ráo không dính tay, tỷ lệ hạt lép đạt 70 - 80%, vị ngọt béo đậm đà.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tiêu chuẩn phân hạng: Hàng loại 1 (VIP) từ 2.0kg đến 4.5kg/quả, đủ từ 4 đến 5 hộc múi căng tròn đều, không méo lệch. Hàng loại 2 (hàng dạt/heo) dưới 1.8kg hoặc quả méo chỉ có 2 - 3 hộc cơm.
+## Bơ 034: Có thể làm những món gì
 
+- Sinh tố bơ; salad bơ; bơ nghiền phết bánh mì.
 
+## Bơ 034: Sơ chế và chế biến
 
-\## Sầu riêng Ri6: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\- Cuống sầu riêng cứng cáp, còn tươi xanh, cạo nhẹ lớp vỏ thấy ướt nhựa tự nhiên; cuống teo héo là quả cũ tồn kho. Dùng cán dao gõ vào thân múi nghe tiếng "bộp bộp" đục chắc là cơm dày róc vỏ. Đáy quả hơi nứt nhẹ tự nhiên theo rãnh múi.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh quả dính vôi trắng lem luốc trên gai hoặc cuống vì bị nhúng thuốc ép chín; tránh quả gõ nghe tiếng "boong boong" đanh tai vì cơm bị sượng non.
+## Bơ 034: Bảo quản
 
+- Nếu quả chưa chín, để nơi thoáng ở nhiệt độ phòng; khi chín có thể chuyển ngăn mát để dùng sớm.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Sầu riêng Ri6: Có thể làm những món gì \& Mẹo sơ chế
+## Bơ 034: Lưu ý khi sử dụng
 
-\- Mẹo khui sầu riêng: Dùng mũi dao nhọn ấn sâu vào đường rãnh chỉ ở đáy quả, bẩy nhẹ theo từng múi là quả tự bung toác thành từng múi nguyên vẹn.
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Món tráng miệng \& bánh ngọt: Ăn tươi trực tiếp, kem sầu riêng béo ngậy, chè Thái sầu riêng, bánh crepe sầu riêng ngập kem, bánh pía, sinh tố bơ sầu riêng.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món mặn độc đáo: Canh sườn hầm sầu riêng (dùng cơm sầu già vừa tới ninh bùi ngậy), gà nướng sốt sầu riêng.
+## Bơ 034: Dinh dưỡng — thịt quả bơ tươi
 
+- Cơ sở: **100 g phần ăn được**, thịt quả bơ tươi; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: bơ thuộc nhóm giống thương mại. Bản ghi gốc: Avocados, raw, all commercial varieties.
+- Năng lượng: 160 kcal; protein: 2 g; chất béo: 14,66 g.
+- Carbohydrate tổng (tính bằng hiệu số): 8,53 g; chất xơ tổng: 6,7 g; đường tổng: 0,66 g.
+- Kali: 485 mg; natri: 7 mg; canxi: 12 mg; sắt: 0,55 mg.
+- Vitamin C: 10 mg; vitamin A (RAE): 7 µg; vitamin B12: 0 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Chưa có số liệu đo riêng giống bơ 034.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [USDA FoodData Central — FDC 171705, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171705/nutrients).
 
-\## Sầu riêng Ri6: Quy cách bảo quản
+---
 
-\- Khi chưa nứt: Để nơi thoáng mát tự nhiên (25 - 28°C) từ 1 - 3 ngày để quả tự chín thơm.
+# DƯA HẤU ĐỎ KHÔNG HẠT
 
-\- Sau khi tách múi: Đựng trong hộp nhựa kín nắp để ngăn mát tủ lạnh (4 - 6°C), ăn trong 2 - 3 ngày.
+## Dưa hấu không hạt: Nhận diện và tên gọi
 
-\- Cấp đông (-18°C): Hút chân không từng múi sầu riêng, trữ đông được 6 tháng mà không mất mùi vị.
+- Thịt quả nhiều nước; loại bán là không hạt vẫn có thể có hạt lép mềm.
 
+## Dưa hấu không hạt: Cách chọn
 
+- Chọn quả không nứt hoặc rỉ dịch; dưa bổ sẵn cần giữ lạnh.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\## Sầu riêng Ri6: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Cung cấp 147 kcal/100g, giàu vitamin B, kali, sắt và chất béo thực vật lành mạnh.
+## Dưa hấu không hạt: Có thể làm những món gì
 
-\- CẢNH BÁO ĐẠI KỴ: TUYỆT ĐỐI KHÔNG ăn sầu riêng cùng lúc với rượu, bia hoặc nước ngọt có gas vì hợp chất lưu huỳnh trong sầu riêng ức chế men aldehyde dehydrogenase, làm tăng độc tính cồn gây ngộ độc, tăng huyết áp đột ngột và đột quỵ. Kỵ ăn cùng lúc với thịt bò, thịt dê hoặc quả vải vì tính nhiệt quá cao gây bốc hỏa.
+- Dưa hấu ăn tươi; nước ép dưa hấu; salad dưa hấu.
 
+## Dưa hấu không hạt: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Sầu riêng Ri6: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Miền Tây (Bến Tre, Vĩnh Long, Tiền Giang): Chính vụ rộ từ tháng 4 đến tháng 7 dương lịch.
+## Dưa hấu không hạt: Bảo quản
 
-\- Tây Nguyên (Đắk Lắk, Lâm Đồng): Chính vụ từ tháng 7 đến tháng 11 dương lịch.
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Dưa hấu không hạt: Lưu ý khi sử dụng
 
-\---
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Dưa hấu không hạt: Dinh dưỡng — quả tươi, phần ăn được
 
-\# BƠ 034
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: dưa hấu; mã thực phẩm Việt Nam 5011.
+- Năng lượng: 16 kcal; protein: 1,2 g; lipid: 0,2 g.
+- Glucid theo bảng Việt Nam: 2,3 g; celluloza: 0,5 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 187 mg; natri: chưa có số liệu; canxi: chưa có số liệu; sắt: 1 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5011, trang PDF 241](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=241).
 
+---
 
-\## Bơ 034: Đặc điểm nhận diện \& Phân hạng quy cách
+# DƯA LƯỚI / DƯA HOÀNG KIM
 
-\- Dáng quả thuôn dài ngoằn ngoèo đặc trưng (dài từ 20cm đến 35cm), tựa như quả bầu nậm. Vỏ màu xanh bóng láng, có các đốm vàng cám li ti; khi chín vỏ vẫn giữ màu xanh. Thịt bơ màu vàng óng như mỡ gà, lớp sáp dẻo quánh, hạt rất nhỏ hoặc tiêu biến hoàn toàn, vị béo ngậy sâu.
+## Dưa lưới: Nhận diện và tên gọi
 
-\- Tiêu chuẩn phân hạng: Loại 1 dài từ 25cm trở lên, trọng lượng 400g - 650g/quả, thân thẳng hoặc lượn nhẹ đều đặn. Loại 2 dưới 300g/quả, quả quá cong queo hoặc kích thước ngắn.
+- Nhóm gồm dưa lưới và dưa hoàng kim; màu vỏ, ruột và mùi thay đổi theo giống.
 
+## Dưa lưới: Cách chọn
 
+- Chọn quả không nứt thối; kiểm tra phần cuống, tránh quả nhũn hoặc rỉ dịch.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\## Bơ 034: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Chọn quả có chiều dài vừa phải, cầm chắc tay, vỏ màu xanh thẫm có chấm vàng cám li ti. Nắn nhẹ từ cuống xuống thân thấy toàn thân quả mềm êm tay đồng đều là đã chín tới.
+## Dưa lưới: Có thể làm những món gì
 
-\- Tránh chọn quả vỏ xanh nõn chuối bóng láng vì là bơ non hái sớm, khi chín sẽ bị nhăn nheo, thối đầu, sượng đắng.
+- Dưa ăn tươi; sinh tố dưa; salad dưa.
 
+## Dưa lưới: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Bơ 034: Có thể làm những món gì \& Mẹo sơ chế
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Mẹo sơ chế: Lăn nhẹ quả bơ trên mặt phẳng, dùng dao cắt khoanh tròn rồi bóc vỏ lụa từ ngoài vào trong như lột vỏ chuối; thịt bơ sáp đặc sẽ láng mịn nguyên khối.
+## Dưa lưới: Bảo quản
 
-\- Món ngọt: Bơ dầm sữa đặc đường đá, sinh tố bơ mãng cầu, kem bơ Đà Lạt dừa nạo xôi vò, bơ xay sữa hạt.
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Món mặn \& Healthy: Salad bơ ức gà sốt mè rang, bánh mì nướng bơ trứng ốp la (Avocado Toast), sốt Guacamole chấm snack.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Dưa lưới: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\## Bơ 034: Quy cách bảo quản
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Chờ chín: Xếp quả vào rổ hướng cuống lên trên, để nơi thoáng gió (2 - 4 ngày); có thể phủ khăn ẩm lên cuống để bơ chín đều từ cuống xuống đáy.
+## Dưa lưới: Dinh dưỡng — thịt quả dưa cantaloupe tươi
 
-\- Khi bơ đã chín: Để ngăn mát tủ lạnh (5 - 8°C) dùng trong 2 - 3 ngày để giữ độ dẻo.
+- Cơ sở: **100 g phần ăn được**, thịt quả dưa cantaloupe tươi; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: dưa cantaloupe. Bản ghi gốc: Melons, cantaloupe, raw.
+- Năng lượng: 34 kcal; protein: 0,84 g; chất béo: 0,19 g.
+- Carbohydrate tổng (tính bằng hiệu số): 8,16 g; chất xơ tổng: 0,9 g; đường tổng: 7,86 g.
+- Kali: 267 mg; natri: 16 mg; canxi: 9 mg; sắt: 0,21 mg.
+- Vitamin C: 36,7 mg; vitamin A (RAE): 169 µg; vitamin B12: 0 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Chỉ đối chiếu dưa lưới nhóm cantaloupe, không bao quát mọi giống dưa lưới.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Trữ đông: Cắt khúc, phết một lớp nước cốt chanh mỏng lên bề mặt để chống thâm oxy hóa rồi cho vào túi zip hút chân không.
+Nguồn: [USDA FoodData Central — FDC 169092, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/169092/nutrients).
 
+---
 
+# TÁO ENVY / FUJI (TÁO NHẬP KHẨU)
 
-\## Bơ 034: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Táo Envy / Fuji: Nhận diện và tên gọi
 
-\- Cung cấp 160 kcal/100g, giàu chất béo không bão hòa đơn tốt cho tim mạch, vitamin E, Lutein và Folate. Rất tốt cho trẻ ăn dặm và phụ nữ mang thai.
+- Hai tên giống táo khác nhau; màu vỏ và độ giòn không đủ xác định nguồn gốc.
 
-\- Lưu ý tương kỵ: Tránh ăn bơ cùng lúc với đồ uống đá quá lạnh vì chất béo thực vật đông lại gây khó tiêu, đầy bụng.
+## Táo Envy / Fuji: Cách chọn
 
+- Chọn quả chắc, không mốc hoặc dập sâu; đối chiếu giống và xuất xứ trên nhãn.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Bơ 034: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Táo Envy / Fuji: Có thể làm những món gì
 
-\- Chính vụ: Thu hoạch rộ từ tháng 9 đến tháng 11 dương lịch. Vụ nghịch vào khoảng tháng 3 đến tháng 5.
+- Táo ăn tươi; bánh táo; táo nướng; salad táo.
 
-\- Vùng trồng trứ danh: Vùng đất đỏ bazan Bảo Lộc, Di Linh (tỉnh Lâm Đồng) và Đắk Nông.
+## Táo Envy / Fuji: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\---
+## Táo Envy / Fuji: Bảo quản
 
+- Bảo quản ngăn mát để giữ chất lượng; dâu tây cần tránh đè nén và loại bỏ quả mốc.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# DƯA HẤU ĐỎ KHÔNG HẠT
+## Táo Envy / Fuji: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Dưa hấu không hạt: Đặc điểm nhận diện \& Phân hạng quy cách
+## Táo Envy / Fuji: Dinh dưỡng — táo Fuji tươi, có vỏ
 
-\- Dáng quả hình tròn xoe hoặc bầu dục ngắn, vỏ ngoài màu xanh sáng điểm các đường vân sọc xanh đen rõ nét. Ruột dưa màu đỏ tươi đều khắp quả, hầu như không có hạt đen, chỉ có lác đác vài hạt mầm lép màu trắng ăn được. Cơm dưa cát mịn, giòn tan, mọng nước, vị ngọt thanh mát lịm.
+- Cơ sở: **100 g phần ăn được**, táo Fuji tươi, có vỏ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: táo Fuji. Bản ghi gốc: Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program).
+- Năng lượng: 63 kcal; protein: 0,2 g; chất béo: 0,18 g.
+- Carbohydrate tổng (tính bằng hiệu số): 15,22 g; chất xơ tổng: 2,1 g; đường tổng: 11,68 g.
+- Kali: 109 mg; natri: 1 mg; canxi: 7 mg; sắt: 0,1 mg.
+- Vitamin C: chưa có số liệu; vitamin A (RAE): 2 µg; vitamin B12: chưa có số liệu.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Bản ghi riêng Fuji; không mặc định là số liệu của táo Envy.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Tiêu chuẩn phân hạng: Hàng loại 1 (VIP) quả tròn đều từ 3.0kg đến 5.0kg, không trầy xước méo mó. Hàng loại 2 từ 1.8kg đến dưới 3.0kg hoặc quả hơi méo đầu.
+Nguồn: [USDA FoodData Central — FDC 167793, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/167793/nutrients).
 
+## Táo Envy / Fuji: Dinh dưỡng — táo tươi nói chung, có vỏ
 
+- Cơ sở: **100 g phần ăn được**, táo tươi nói chung, có vỏ; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: táo thuộc nhóm tổng hợp. Bản ghi gốc: Apples, raw, with skin (Includes foods for USDA's Food Distribution Program).
+- Năng lượng: 52 kcal; protein: 0,26 g; chất béo: 0,17 g.
+- Carbohydrate tổng (tính bằng hiệu số): 13,81 g; chất xơ tổng: 2,4 g; đường tổng: 10,39 g.
+- Kali: 107 mg; natri: 1 mg; canxi: 6 mg; sắt: 0,12 mg.
+- Vitamin C: 4,6 mg; vitamin A (RAE): 3 µg; vitamin B12: 0 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Tham khảo nhóm táo, không phải bản ghi riêng giống Envy.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Dưa hấu không hạt: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn: [USDA FoodData Central — FDC 171688, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/171688/nutrients).
 
-\- Nhìn rốn dưa ở đáy quả thu nhỏ lại thành một đốm chấm nhỏ xíu và hơi lõm sâu là dưa ngọt đậm. Cuống dưa nhỏ, héo tóp và xoăn tít lại chứng tỏ dưa già chín cây. Đáy dưa có mảng da màu vàng kem đậm do tiếp đất đủ ngày tuổi. Vỗ nhẹ bàn tay vào quả nghe tiếng "bịch bịch" trầm đục, chắc nịch.
+---
 
-\- Tránh quả cuống to xanh mướt (dưa non), rốn to bè (vỏ dày nhạt ruột) hoặc vỗ nghe tiếng "bốp bốp" rỗng toác vì ruột bị xốp bở ủng nước.
+# TÁO XANH NINH THUẬN (TÁO TA)
 
+## Táo xanh Ninh Thuận: Nhận diện và tên gọi
 
+- Táo ta khác nhóm táo Envy/Fuji; quả giòn và có hạt cứng bên trong.
 
-\## Dưa hấu không hạt: Có thể làm những món gì \& Mẹo sơ chế
+## Táo xanh Ninh Thuận: Cách chọn
 
-\- Mẹo sơ chế: Rửa sạch vỏ trước khi bổ. Cùi trắng sát vỏ dưa chứa nhiều citrulline, không nên vứt bỏ mà có thể gọt lấy cùi làm nộm hoặc xào thịt.
+- Chọn quả chắc, không dập nhũn hoặc có dấu hiệu sâu hỏng.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Món tráng miệng \& giải khát: Cắt miếng ướp lạnh ăn trực tiếp, nước ép dưa hấu bạc hà, sinh tố dưa hấu chuối sữa chua, thạch dưa hấu dẻo, kem que dưa hấu tự làm.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món ăn mặn \& gỏi: Salad dưa hấu phô mai Feta lá bạc hà, gỏi cùi dưa hấu bóp tôm thịt, dưa hấu chấm muối tôm Tây Ninh.
+## Táo xanh Ninh Thuận: Có thể làm những món gì
 
-\- CẢNH BÁO CHẾ BIẾN: Tuyệt đối KHÔNG dùng ruột dưa hấu để nấu canh thịt mặn, nấu canh cá hoặc xào nóng vì cấu trúc dưa 92% là nước, nấu chín sẽ bị nát nhũn, ra nước đục và chua hỏng vị món ăn.
+- Táo ta ăn tươi; táo ta sấy; mứt táo ta.
 
+## Táo xanh Ninh Thuận: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Dưa hấu không hạt: Quy cách bảo quản
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Quả nguyên vẹn: Để nơi khô ráo thoáng mát (22 - 26°C), giữ được từ 10 đến 15 ngày.
+## Táo xanh Ninh Thuận: Bảo quản
 
-\- Sau khi bổ dưa: Dùng màng bọc thực phẩm bọc kín toàn bộ bề mặt cắt, để ngăn mát tủ lạnh (4 - 8°C) dùng trong vòng 2 - 3 ngày.
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Táo xanh Ninh Thuận: Lưu ý khi sử dụng
 
-\## Dưa hấu không hạt: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Cung cấp khoảng 30 kcal/100g, chứa tới 92% là nước, cực giàu chất chống oxy hóa Lycopene, Citrulline và Vitamin A giúp thanh nhiệt, hạ huyết áp và giảm đau cơ bắp.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn dưa hấu cùng lúc với chuối tiêu (cả hai đều giàu kali, dễ gây tăng kali huyết cho người suy thận); không ăn cùng lúc với thịt dê hoặc thịt cừu (dưa hấu tính đại hàn, thịt dê đại nhiệt, xung đột gây trướng bụng, rối loạn tiêu hóa). Tránh ăn dưa hấu lạnh ngay khi vừa đi nắng về.
+## Táo xanh Ninh Thuận: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: táo ta; mã thực phẩm Việt Nam 5050.
+- Năng lượng: 38 kcal; protein: 0,8 g; lipid: 0,2 g.
+- Glucid theo bảng Việt Nam: 8,3 g; celluloza: 0,7 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 250 mg; natri: chưa có số liệu; canxi: 44 mg; sắt: 0,2 mg; vitamin C: 24 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5050, trang PDF 280](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=280).
 
-\## Dưa hấu không hạt: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+---
 
-\- Thu hoạch: Cho trái thu hoạch quanh năm suốt 4 mùa nhờ luân canh rải vụ.
+# ỔI LÊ ĐÀI LOAN & ỔI NỮ HOÀNG
 
-\- Vùng trồng nổi tiếng: Long An, Tiền Giang, Quảng Ngãi, Bình Định và các tỉnh ven biển miền Trung.
+## Ổi: Nhận diện và tên gọi
 
+- Có nhiều giống ổi với độ giòn, số hạt và màu ruột khác nhau.
 
+## Ổi: Cách chọn
 
-\---
+- Chọn quả nguyên vẹn, độ chín theo sở thích; tránh vùng mềm thối hoặc mốc.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Ổi: Có thể làm những món gì
 
-\# DƯA LƯỚI / DƯA HOÀNG KIM
+- Ổi ăn tươi; nước ép ổi; salad ổi.
 
+## Ổi: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Dưa lưới: Đặc điểm nhận diện \& Phân hạng quy cách
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Dáng quả hình tròn đều hoặc oval dài, vỏ ngoài phủ một lớp vân lưới màu xám trắng nổi gồ ghề dày đặc đan xen trên nền vỏ xanh xám hoặc vàng rơm. Thịt quả màu cam đậm (dưa ruột cam) hoặc xanh ngọc bích (dưa ruột xanh), thịt dày mọng nước, giòn tan hoặc mềm dẻo, thơm nồng nàn.
+## Ổi: Bảo quản
 
-\- Tiêu chuẩn phân hạng: Hàng loại 1 (VIP) từ 1.5kg đến 2.5kg/quả, vân lưới nổi dày khít 100% thân quả, độ ngọt đạt từ 12 - 14 Brix. Hàng loại 2 dưới 1.2kg, lưới thưa hoặc đứt đoạn.
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Ổi: Lưu ý khi sử dụng
 
-\## Dưa lưới: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Chọn quả có vân lưới nổi cộm rõ rệt khi vuốt tay qua. Phần cuống hơi nứt nhẹ quanh gốc hoặc rụng cuống tự nhiên để lại vết lõm tròn khô ráo là dưa chín già. Ngửi rốn quả tỏa mùi thơm ngọt ngào tự nhiên.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh quả vỏ trơn nhẵn ít vân (dưa non bị nhạt), đầu cuống thâm nhũn chảy nước hoặc ấn vào mềm nhũn vỏ vì dưa đã lên men chua.
+## Ổi: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: ổi; mã thực phẩm Việt Nam 5040.
+- Năng lượng: 38 kcal; protein: 0,6 g; lipid: 1 g.
+- Glucid theo bảng Việt Nam: 6,8 g; celluloza: 6 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 291 mg; natri: chưa có số liệu; canxi: 10 mg; sắt: 1,3 mg; vitamin C: 62 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5040, trang PDF 270](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=270).
 
-\## Dưa lưới: Có thể làm những món gì \& Mẹo sơ chế
+---
 
-\- Mẹo sơ chế: Bổ đôi quả theo chiều dọc, dùng thìa nạo bỏ sạch hạt và lớp màng nhầy ở ruột. Cắt thành từng múi cau rồi lạng bỏ lớp vỏ mỏng ngoài cùng.
+# CAM SÀNH & CAM XOÀN
 
-\- Món tráng miệng \& đồ uống: Ăn tươi ướp lạnh, bingsu dưa lưới sốt sữa tươi, nước ép dưa lưới cần tây detox, kem dưa lưới thanh mát.
+## Cam: Nhận diện và tên gọi
 
-\- Món khai vị kiểu Âu: Dưa lưới cuộn thịt heo muối Iberico / Prosciutto (món khai vị mặn ngọt thượng hạng).
+- Cam sành và cam xoàn là các tên giống trong nhóm này; màu vỏ không tự xác định độ ngọt.
 
+## Cam: Cách chọn
 
+- Chọn quả không mốc hoặc mềm thối; lớp vỏ và trọng lượng chỉ giúp đánh giá cảm quan.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\## Dưa lưới: Quy cách bảo quản
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Nhiệt độ thường: Nếu dưa còn cuống xanh, để nhiệt độ phòng 1 - 2 ngày cho dưa "xuống cuống" sẽ ngọt đậm đà hơn.
+## Cam: Có thể làm những món gì
 
-\- Ngăn mát tủ lạnh (4 - 8°C): Khi dưa chín tới, gọt vỏ cắt miếng bỏ hộp kín trữ trong 3 - 5 ngày.
+- Cam ăn múi; nước cam; salad cam.
 
+## Cam: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Dưa lưới: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Cung cấp 34 kcal/100g, dồi dào Beta-carotene (tiền vitamin A), Vitamin C, Kali và Lutein giúp sáng mắt, đẹp da và hạ huyết áp.
+## Cam: Bảo quản
 
-\- Lưu ý: Dưa lưới có tính hàn; người tỳ vị hư nhược, viêm ruột mãn tính không nên ăn quá nhiều lúc đói.
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Cam: Lưu ý khi sử dụng
 
-\## Dưa lưới: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Mùa vụ: Thu hoạch quanh năm nhờ mô hình nông nghiệp công nghệ cao nhà màng.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Vùng trồng công nghệ cao: TP. Hồ Chí Minh (Củ Chi), Bình Dương, Lâm Đồng và Tây Ninh.
+## Cam: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: cam; mã thực phẩm Việt Nam 5002.
+- Năng lượng: 38 kcal; protein: 0,9 g; lipid: 0,1 g.
+- Glucid theo bảng Việt Nam: 8,3 g; celluloza: 1,4 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 108 mg; natri: chưa có số liệu; canxi: 34 mg; sắt: 0,4 mg; vitamin C: 40 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5002, trang PDF 232](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=232).
 
-\---
+---
 
+# QUÝT HỒNG LAI VUNG & QUÝT ĐƯỜNG
 
+## Quýt: Nhận diện và tên gọi
 
-\# TÁO ENVY / FUJI (TÁO NHẬP KHẨU)
+- Quýt có nhiều giống, thường tách múi sau khi bóc vỏ.
 
+## Quýt: Cách chọn
 
+- Chọn quả không rỉ dịch hoặc mốc; kiểm tra cả vùng quanh cuống.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\## Táo Envy / Fuji: Đặc điểm nhận diện \& Phân hạng quy cách
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Dáng quả tròn trịa cân đối, cầm chắc nặng và đầm tay. Vỏ táo Envy màu đỏ ruby sẫm vân sọc vàng; vỏ táo Fuji màu đỏ hồng nhạt phớt vàng. Thịt quả màu vàng kem, thớ thịt dày đặc róc nước, cắn giòn đanh xốp rụm, vị ngọt đậm tự nhiên và thơm mát.
+## Quýt: Có thể làm những món gì
 
-\- Tiêu chuẩn phân hạng (Size thùng): Size lớn (Size 24 - 30, khoảng 350g - 400g/quả), Size vừa (Size 70 - 80, khoảng 200g - 250g/quả).
+- Quýt ăn múi; nước quýt; salad quýt.
 
+## Quýt: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Táo Envy / Fuji: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Chọn quả vỏ sần nhẹ tự nhiên, màu đỏ phủ đều thân quả, cuống xanh nâu tươi bám chắc. Gõ nhẹ ngón tay nghe tiếng vang đanh chắc là táo giòn mọng.
+## Quýt: Bảo quản
 
-\- Tránh chọn quả có lớp vỏ ngoài bóng nhẫy sáp nhờn rít, đáy cuống có đốm mốc trắng, hoặc gõ nghe tiếng bồm bộp vì thịt đã bị xốp bột mất nước.
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Quýt: Lưu ý khi sử dụng
 
-\## Táo Envy / Fuji: Có thể làm những món gì \& Mẹo sơ chế
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Mẹo sơ chế: Ngâm nước muối loãng 10 phút, dùng khăn chà sạch lớp vỏ để ăn cả vỏ nhằm giữ trọn chất chống oxy hóa. Sau khi cắt miếng, ngâm vào bát nước có pha vài giọt nước cốt chanh để thịt táo không bị thâm oxy hóa.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món tráng miệng \& nước uống: Ăn tươi trực tiếp, nước ép táo cần tây cải xoăn, salad táo hạt óc chó sốt mayonnaise, bánh nướng táo quế kiểu Mỹ (Apple Pie).
+## Quýt: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: quýt; mã thực phẩm Việt Nam 5046.
+- Năng lượng: 26 kcal; protein: 0,9 g; lipid: chưa có số liệu.
+- Glucid theo bảng Việt Nam: 5,5 g; celluloza: 4,1 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: chưa có số liệu; natri: chưa có số liệu; canxi: 124 mg; sắt: 0,3 mg; vitamin C: 43 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5046, trang PDF 276](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=276).
 
-\## Táo Envy / Fuji: Quy cách bảo quản
+---
 
-\- Ngăn mát tủ lạnh (0 - 4°C): Độ ẩm 90%, giữ táo giòn ngọt suốt 3 - 4 tuần.
+# CHUỐI TIÊU HỒNG & CHUỐI XIÊM (CHUỐI SỨ)
 
-\- Tránh để táo sát cạnh chuối hoặc bơ chín vì khí ethylene từ các quả này sẽ làm táo nhanh bị mềm xốp.
+## Chuối: Nhận diện và tên gọi
 
+- Chuối tiêu và chuối xiêm có độ dẻo, mùi và cách dùng khác nhau.
 
+## Chuối: Cách chọn
 
-\## Táo Envy / Fuji: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Chọn nải có độ chín phù hợp thời điểm ăn; vỏ có đốm chín không đồng nghĩa với phần thịt bị thối.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Cung cấp 52 kcal/100g, giàu chất xơ Pectin, Quercetin và Kali tốt cho đường ruột và hệ tim mạch.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- CẢNH BÁO TƯƠNG KỴ: Tuyệt đối không cắn nát hoặc nuốt nhiều hạt táo vì nhân hạt táo chứa Amygdalin giải phóng xyanua khi nhai vỡ. Tránh ăn táo cùng lúc với củ cải trắng vì hợp chất phản ứng ức chế tuyến giáp.
+## Chuối: Có thể làm những món gì
 
+- Chuối chín ăn tươi; bánh chuối; chè chuối; sinh tố chuối.
 
+## Chuối: Sơ chế và chế biến
 
-\## Táo Envy / Fuji: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\- New Zealand: Thu hoạch chính vụ từ tháng 2 đến tháng 8.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Mỹ \& Pháp: Thu hoạch từ tháng 9 đến tháng 3 năm sau.
+## Chuối: Bảo quản
 
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\---
+## Chuối: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# TÁO XANH NINH THUẬN (TÁO TA)
+## Chuối: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: chuối tiêu; mã thực phẩm Việt Nam 5007.
+- Năng lượng: 97 kcal; protein: 1,5 g; lipid: 0,2 g.
+- Glucid theo bảng Việt Nam: 22,2 g; celluloza: 0,8 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 329 mg; natri: 19 mg; canxi: chưa có số liệu; sắt: 0,6 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5007, trang PDF 237](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=237).
 
-\## Táo xanh Ninh Thuận: Đặc điểm nhận diện \& Phân hạng quy cách
+---
 
-\- Quả hình bầu dục hoặc tròn nhỏ cỡ bóng bàn, trọng lượng từ 40g đến 70g/quả (khoảng 15 - 25 quả/kg). Vỏ mỏng nhẵn bóng, màu xanh ngọc tươi; khi già chín ngả nhẹ sang vàng chanh. Thịt táo màu trắng ngà, giòn xốp ráo nước, vị chua ngọt thanh mát dễ chịu.
+# ĐU ĐỦ RUỘT ĐỎ
 
-\- Tiêu chuẩn phân hạng: Hàng loại 1 quả to tròn, vỏ láng bóng không vết chích ruồi vàng, đóng hộp hoặc túi lưới sạch. Hàng loại 2 quả nhỏ xíu, da có vết trầy xước.
+## Đu đủ: Nhận diện và tên gọi
 
+- Thịt quả chín mềm; đu đủ xanh và chín được dùng cho những món khác nhau.
 
+## Đu đủ: Cách chọn
 
-\## Táo xanh Ninh Thuận: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Chọn quả không dập sâu; phân biệt quả xanh dùng nấu với quả chín dùng ăn tươi.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Chọn quả vỏ căng bóng, núm cuống còn xanh tươi dính chặt, rốn quả lõm nhẹ ngả vàng phớt là táo già ngọt.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh chọn quả da xanh đen sẫm (táo non bị chát), quả mềm nhăn nheo hoặc có đốm đen nhỏ ở cuống vì ruột bên trong đã bị giòi ruồi vàng đục phá.
+## Đu đủ: Có thể làm những món gì
 
+- Đu đủ chín ăn tươi; sinh tố đu đủ; canh đu đủ xanh nấu chín.
 
+## Đu đủ: Sơ chế và chế biến
 
-\## Táo xanh Ninh Thuận: Có thể làm những món gì \& Mẹo sơ chế
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\- Mẹo sơ chế: Ngâm nước muối loãng rửa sạch cả vỏ; khía múi cam ăn trực tiếp kèm muối chấm.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món ăn vặt \& đồ uống: Táo xanh lắc muối ớt tôm, nước ép táo xanh ổi cần tây giảm cân, ngâm rượu táo mèo/táo ta thanh nhiệt, táo sấy dẻo chua ngọt.
+## Đu đủ: Bảo quản
 
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Táo xanh Ninh Thuận: Quy cách bảo quản
+## Đu đủ: Lưu ý khi sử dụng
 
-\- Nhiệt độ thường: Rửa sạch để ráo rải nơi thoáng mát (25 - 28°C) dùng trong 2 - 3 ngày.
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Ngăn mát tủ lạnh (4 - 8°C): Đựng túi zip đục lỗ giữ giòn mọng từ 5 - 7 ngày.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Đu đủ: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: đu đủ chín; mã thực phẩm Việt Nam 5017.
+- Năng lượng: 36 kcal; protein: 1 g; lipid: 0,1 g.
+- Glucid theo bảng Việt Nam: 7,6 g; celluloza: 0,6 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 221 mg; natri: chưa có số liệu; canxi: 40 mg; sắt: 2,6 mg; vitamin C: 54 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Táo xanh Ninh Thuận: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5017, trang PDF 247](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=247).
 
-\- Cung cấp 40 kcal/100g, chứa hàm lượng Vitamin C cực cao (gấp nhiều lần cam quýt), tăng cường miễn dịch tự nhiên.
+---
 
-\- Lưu ý: Người viêm loét dạ dày không nên ăn nhiều táo xanh lúc bụng đói vì tính axit hữu cơ kích thích tăng tiết dịch vị.
+# VẢI THIỀU LỤC NGẠN
 
+## Vải thiều: Nhận diện và tên gọi
 
+- Quả có vỏ sần, phần cùi bao quanh hạt; bỏ vỏ và hạt trước khi ăn.
 
-\## Táo xanh Ninh Thuận: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Vải thiều: Cách chọn
 
-\- Thu hoạch: Cho quả quanh năm nhưng rộ nhất từ tháng 11 đến tháng 3 năm sau.
+- Chọn quả không rỉ dịch, mốc hoặc có mùi lên men; bóc kiểm tra quả nghi hỏng.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Vùng trồng trứ danh: Vùng đất nắng gió Phan Rang - Tháp Chàm và huyện Ninh Phước, tỉnh Ninh Thuận.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Vải thiều: Có thể làm những món gì
 
+- Vải ăn tươi; thạch vải; chè vải.
 
-\---
+## Vải thiều: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# ỔI LÊ ĐÀI LOAN \& ỔI NỮ HOÀNG
+## Vải thiều: Bảo quản
 
+- Mua lượng vừa dùng; hỏi người bán cách giữ lạnh phù hợp với giống và độ chín, tránh đóng kín quả còn ướt.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Ổi: Đặc điểm nhận diện \& Phân hạng quy cách
+## Vải thiều: Lưu ý khi sử dụng
 
-\- Ổi lê Đài Loan: Quả dáng thuôn như quả lê, phình to ở đáy. Trọng lượng 300g - 600g/quả. Cùi dày giòn rụm, màu trắng tinh, ít hạt.
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Ổi Nữ hoàng: Dáng cầu tròn, có 2 gân gờ nổi dọc thân. Trọng lượng 350g - 500g/quả. Thịt dày màu trắng sữa, gần như không hạt, vị ngọt đậm thơm ngát.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Phân hạng: Hàng loại 1 quả to tròn mẩy, da sáng bóng láng, rốn phẳng giãn rộng, không vết sâu bọ.
+## Vải thiều: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: vải; mã thực phẩm Việt Nam 5052.
+- Năng lượng: 45 kcal; protein: 0,7 g; lipid: 0,4 g.
+- Glucid theo bảng Việt Nam: 9,6 g; celluloza: 1,1 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 171 mg; natri: chưa có số liệu; canxi: chưa có số liệu; sắt: 0,5 mg; vitamin C: 36 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5052, trang PDF 282](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=282).
 
-\## Ổi: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+---
 
-\- Chọn quả cầm chắc tay, vỏ màu xanh ngọc sáng ngả nhẹ sang ánh vàng chanh. Rốn ổi nở phẳng rộng là ổi già chín giòn ngọt.
+# NHÃN LỒNG HƯNG YÊN / NHÃN IDO
 
-\- Tránh quả vỏ trơn bóng láng mà nhẹ bấc (ổi non bị chát cùi mỏng) hoặc quả mềm nhũn da vàng sậm vì đã quá chín nhão thịt.
+## Nhãn lồng: Nhận diện và tên gọi
 
+- Nhãn có vỏ mỏng màu nâu, cùi bao quanh hạt cứng màu sẫm.
 
+## Nhãn lồng: Cách chọn
 
-\## Ổi: Có thể làm những món gì \& Mẹo sơ chế
+- Chọn quả không nứt hỏng, mốc hoặc có mùi lên men.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Mẹo sơ chế: Rửa sạch ăn cả vỏ để lấy trọn lượng Vitamin C. Nếu răng yếu hoặc bụng dạ kém, nên dùng dao lọc bỏ phần hạt cứng ở giữa.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món ăn vặt \& tráng miệng: Ổi thái miếng chấm muối xí muội / muối ớt, ổi lắc xí muội bò khô, gỏi ổi tai heo tôm thịt giòn rụm.
+## Nhãn lồng: Có thể làm những món gì
 
-\- Đồ uống: Nước ép ổi hồng/ổi lê nguyên chất giải nhiệt đẹp da, trà ổi hồng macchiato.
+- Nhãn ăn tươi; chè nhãn hạt sen; nhãn sấy.
 
+## Nhãn lồng: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Ổi: Quy cách bảo quản
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Ngăn mát tủ lạnh (5 - 8°C): Bọc từng quả bằng màng bọc thực phẩm hoặc túi zip kín khí, bảo quản tươi giòn từ 7 - 10 ngày.
+## Nhãn lồng: Bảo quản
 
-\- Nhiệt độ thường: Để nơi thoáng mát dùng trong 2 - 3 ngày.
+- Mua lượng vừa dùng; hỏi người bán cách giữ lạnh phù hợp với giống và độ chín, tránh đóng kín quả còn ướt.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Nhãn lồng: Lưu ý khi sử dụng
 
-\## Ổi: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Cung cấp khoảng 68 kcal/100g, chứa hàm lượng Vitamin C cực kỳ khổng lồ (gấp 4 lần quả cam), giàu chất xơ hòa tan giúp hạ đường huyết và ngừa táo bón.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- CẢNH BÁO: Người bị đau dạ dày tuyệt đối không nuốt hạt ổi nguyên vẹn vì hạt cứng khó tiêu gây cọ xát tổn thương niêm mạc dạ dày hoặc viêm ruột thừa.
+## Nhãn lồng: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: nhãn; mã thực phẩm Việt Nam 5035.
+- Năng lượng: 48 kcal; protein: 0,9 g; lipid: 0,1 g.
+- Glucid theo bảng Việt Nam: 10,9 g; celluloza: 1 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 257 mg; natri: 26 mg; canxi: 21 mg; sắt: 0,4 mg; vitamin C: 58 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5035, trang PDF 265](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=265).
 
-\## Ổi: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+---
 
-\- Mùa vụ: Cho quả quanh năm.
+# CHÔM CHÔM NHÃN
 
-\- Vùng trồng tập trung: Bến Tre, Tiền Giang, Đồng Nai và vùng ngoại thành Hà Nội, Hải Dương.
+## Chôm chôm nhãn: Nhận diện và tên gọi
 
+- Vỏ có gai mềm; phần cùi bao quanh hạt, độ róc hạt tùy giống.
 
+## Chôm chôm nhãn: Cách chọn
 
-\---
+- Chọn quả nguyên vỏ, không rỉ dịch hay mốc; không đánh giá chất lượng chỉ từ màu gai.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Chôm chôm nhãn: Có thể làm những món gì
 
-\# CAM SÀNH \& CAM XOÀN
+- Chôm chôm ăn tươi; salad trái cây; thạch chôm chôm.
 
+## Chôm chôm nhãn: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\## Cam: Đặc điểm nhận diện \& Phân hạng quy cách
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Cam sành: Quả cầu dẹt hai đầu, vỏ dày sần sùi gồ ghề màu xanh đậm. Tép cam màu vàng cam đậm mọng nước, vị chua ngọt đậm đà, hương tinh dầu nồng.
+## Chôm chôm nhãn: Bảo quản
 
-\- Cam xoàn: Quả tròn đều, vỏ mỏng dính bóng láng. Đáy quả có vết sẹo xoáy tròn lõm rõ rệt (vết đồng tiền). Tép cam vàng tươi, vị ngọt thanh mát lịm hầu như không chua.
+- Mua lượng vừa dùng; hỏi người bán cách giữ lạnh phù hợp với giống và độ chín, tránh đóng kín quả còn ướt.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Phân hạng: Hàng loại 1 (VIP) quả tròn cân đối, cầm nặng trịch tay (cam sành 3 - 4 quả/kg, cam xoàn 4 - 5 quả/kg).
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Chôm chôm nhãn: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\## Cam: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Cam sành: Chọn quả đáy ửng vàng, cuống lõm sâu, vỏ sần vừa phải dẻo tay, cầm nặng trịch. Tránh quả cuống lồi nhọn vỏ dày cứng cộm vì là cam non ít nước chua gắt.
+## Chôm chôm nhãn: Dinh dưỡng — quả tươi, phần ăn được
 
-\- Cam xoàn: Chọn quả có đồng tiền ở đáy càng xoáy sâu càng ngọt. Vỏ mỏng căng bóng ngả vàng chanh.
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: chôm chôm; mã thực phẩm Việt Nam 5004.
+- Năng lượng: 72 kcal; protein: 1,5 g; lipid: 0 g.
+- Glucid theo bảng Việt Nam: 16,4 g; celluloza: 1,3 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: chưa có số liệu; natri: chưa có số liệu; canxi: 28 mg; sắt: 0,5 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5004, trang PDF 234](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=234).
 
+---
 
-\## Cam: Có thể làm những món gì \& Mẹo sơ chế
+# THANH LONG RUỘT ĐỎ
 
-\- Mẹo vắt nước cam không bị đắng: Dùng dao gọt bỏ lớp vỏ xanh bên ngoài trước khi vắt (để tránh tinh dầu vỏ bắn vào nước), hoặc rửa sạch vỏ rồi vắt nhẹ tay không ép sát kiềm dầu. Nước cam vắt nên uống trong vòng 1 tiếng.
+## Thanh long ruột đỏ: Nhận diện và tên gọi
 
-\- Món đồ uống \& tráng miệng: Nước cam tươi mật ong hạt chia, trà cam quế ấm bụng mùa đông, thạch cam dẻo cho bé.
+- Quả có vỏ hồng và phần ruột đỏ có nhiều hạt nhỏ.
 
-\- Món mặn: Vịt sốt cam kiểu Pháp, sườn non sốt cam chua ngọt óng ánh.
+## Thanh long ruột đỏ: Cách chọn
 
+- Chọn quả không nứt thối; phần ruột đã cắt cần được che đậy và giữ lạnh.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Cam: Quy cách bảo quản
+## Thanh long ruột đỏ: Có thể làm những món gì
 
-\- Nhiệt độ thường: Xếp nơi thoáng mát (25 - 28°C) giữ được 5 - 7 ngày.
+- Thanh long ăn tươi; sinh tố thanh long; thạch thanh long.
 
-\- Ngăn mát tủ lạnh (4 - 8°C): Đựng túi nilon đục lỗ cất ngăn rau củ, giữ tươi ngon suốt 2 - 3 tuần.
+## Thanh long ruột đỏ: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Cam: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Thanh long ruột đỏ: Bảo quản
 
-\- Cung cấp khoảng 45 - 47 kcal/100g, dồi dào Vitamin C, Folate, Kali và chất chống oxy hóa.
+- Mua lượng vừa dùng; hỏi người bán cách giữ lạnh phù hợp với giống và độ chín, tránh đóng kín quả còn ướt.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- CẢNH BÁO ĐẠI KỴ: TUYỆT ĐỐI KHÔNG uống nước cam cùng lúc hoặc ngay sau khi uống sữa bò vì Axit Tartaric trong cam làm kết tủa protein trong sữa gây đau bụng, tiêu chảy và khó tiêu. Tránh uống nước cam trước khi ngủ hoặc khi bụng rỗng.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Thanh long ruột đỏ: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\## Cam: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Cam sành: Vĩnh Long (Tam Bình, Trà Ôn), Tuyên Quang (Hàm Yên), Hà Giang. Thu hoạch rộ từ tháng 9 đến tháng 2 năm sau.
+## Thanh long ruột đỏ: Dinh dưỡng — quả tươi, phần ăn được
 
-\- Cam xoàn: Tiền Giang (Cái Bè), Đồng Tháp, Bến Tre. Rộ từ tháng 8 đến tháng 11.
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: thanh long; mã thực phẩm Việt Nam 5044.
+- Năng lượng: 40 kcal; protein: 1,3 g; lipid: chưa có số liệu.
+- Glucid theo bảng Việt Nam: 8,7 g; celluloza: 1,8 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: chưa có số liệu; natri: chưa có số liệu; canxi: 11 mg; sắt: 0,6 mg; vitamin C: 10 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5044, trang PDF 274](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=274).
 
+---
 
-\---
+# MĂNG CỤT (LÁI THIÊU / BẾN TRE)
 
+## Măng cụt: Nhận diện và tên gọi
 
+- Vỏ dày màu tím khi chín, bên trong chia múi trắng.
 
-\# QUÝT HỒNG LAI VUNG \& QUÝT ĐƯỜNG
+## Măng cụt: Cách chọn
 
+- Chọn quả không nứt, rỉ dịch hoặc mốc; kiểm tra phần ruột khi tách.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Quýt: Đặc điểm nhận diện \& Phân hạng quy cách
+## Măng cụt: Có thể làm những món gì
 
-\- Quýt hồng Lai Vung: Dáng tròn dẹt nhẹ, vỏ cực mỏng màu vàng cam ánh đỏ hồng rực rỡ. Múi mọng nước màu đỏ cam, ngọt lịm pha chua nhẹ thanh thoát.
+- Măng cụt ăn tươi; salad trái cây; sinh tố măng cụt.
 
-\- Quýt đường: Dáng quả tròn xoe nhỏ hơn, vỏ xanh vàng bóng láng. Múi mọng đẫm nước, vị ngọt đậm đà sắc nước đặc trưng.
+## Măng cụt: Sơ chế và chế biến
 
-\- Phân hạng: Quýt loại 1 (VIP) đồng đều từ 4 - 6 quả/kg (quýt hồng) và 6 - 8 quả/kg (quýt đường), vỏ bóng láng không sứt sẹo.
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Măng cụt: Bảo quản
 
-\## Quýt: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Mua lượng vừa dùng; hỏi người bán cách giữ lạnh phù hợp với giống và độ chín, tránh đóng kín quả còn ướt.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Chọn quả cuống còn tươi xanh dính chặt vào đầu quả, bóp nhẹ thấy vỏ rời xốp đàn hồi tự nhiên chứng tỏ quýt mọng nước.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh quả vỏ xỉn màu khô ráp, cuống thâm rụng rời hoặc quả da cứng ngắc nhẹ bẫng vì là quả non bị xốp bấc khô kiệt nước.
+## Măng cụt: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Quýt: Có thể làm những món gì \& Mẹo sơ chế
+## Măng cụt: Dinh dưỡng — thịt quả măng cụt tươi, bỏ vỏ và hạt
 
-\- Mẹo bóc quýt: Bóc vỏ từ phần rốn đáy quả ngược lên cuống để múi không bị nát. Giữ lại phần vỏ quýt đem rửa sạch phơi khô làm "trần bì" đun nước uống.
+- Cơ sở: **100 g phần ăn được**, thịt quả măng cụt tươi, bỏ vỏ và hạt; chưa cộng dầu, đường, muối hoặc sốt.
+- Năng lượng: 71 kcal; protein: 0,6 g; chất béo: 0,2 g.
+- Carbohydrate tổng: 17,5 g; carbohydrate khả dụng tính bằng hiệu số: 16,1 g; chất xơ tổng: 1,4 g. Đường tổng chưa có số riêng trong mục đã đối chiếu.
+- Kali: 100 mg; natri: 1 mg; canxi: 6 mg; sắt: 0,1 mg; vitamin C: 3 mg; folate: 20 µg.
+- Thực phẩm: Garcinia mangostana, mã Nhật Bản 07133. Phần bỏ đi 70% theo mẫu nguồn, không phải tỷ lệ cố định cho mọi quả.
+- Không dùng bản ghi măng cụt đóng hộp siro cho quả tươi.
+- Ô thiếu số liệu không có nghĩa là bằng 0; số liệu của thực phẩm sống không phải hướng dẫn ăn sống.
 
-\- Món tráng miệng \& nước: Bóc múi ăn trực tiếp, nước ép quýt mật ong, trà quýt giải cảm, salad quýt tôm thịt hạt điều.
+Nguồn: [MEXT Nhật Bản — Bảng thành phần thực phẩm, bản bổ sung 2023, mã 07133](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07133_7).
 
+---
 
+# MẬN HẬU BẮC HÀ / SƠN LA
 
-\## Quýt: Quy cách bảo quản
+## Mận hậu: Nhận diện và tên gọi
 
-\- Nhiệt độ thường: Xếp nơi thoáng mát gió nhẹ giữ được 5 - 7 ngày.
+- Quả có hạt cứng ở giữa; màu vỏ và độ chua ngọt thay đổi theo độ chín.
 
-\- Ngăn mát tủ lạnh (4 - 8°C): Đựng hộp kín có lót giấy hút ẩm, giữ tươi ngon suốt 2 tuần.
+## Mận hậu: Cách chọn
 
+- Chọn quả không dập hoặc thối; độ mềm và màu thay đổi theo giống, độ chín.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Quýt: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Mận hậu: Có thể làm những món gì
 
-\- Cung cấp khoảng 50 kcal/100g, chứa nhiều Vitamin C, Carotene, Kali và Flavonoid chống oxy hóa. Vỏ quýt chứa tinh dầu Limonene giúp tiêu đờm trị ho.
+- Mận ăn tươi; mứt mận; sốt mận.
 
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn quýt cùng lúc với củ cải trắng và sữa bò tươi; người đang dùng thuốc kháng sinh không uống chung với nước quýt vì axit làm giảm tác dụng thuốc.
+## Mận hậu: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Quýt: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Mận hậu: Bảo quản
 
-\- Quýt hồng Lai Vung: Đặc sản duy nhất tại huyện Lai Vung (Đồng Tháp), thu hoạch rộ vào dịp Tết Nguyên Đán.
+- Nếu quả chưa chín, để nơi thoáng ở nhiệt độ phòng; khi chín có thể chuyển ngăn mát để dùng sớm.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Quýt đường: Cần Thơ, Hậu Giang, Vĩnh Long. Thu hoạch quanh năm.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Mận hậu: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\---
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Mận hậu: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: mận; mã thực phẩm Việt Nam 5027.
+- Năng lượng: 20 kcal; protein: 0,6 g; lipid: 0,2 g.
+- Glucid theo bảng Việt Nam: 3,9 g; celluloza: 0,7 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 157 mg; natri: chưa có số liệu; canxi: 28 mg; sắt: 0,4 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\# CHUỐI TIÊU HỒNG \& CHUỐI XIÊM (CHUỐI SỨ)
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5027, trang PDF 257](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=257).
 
+---
 
+# NA DAI (MÃNG CẦU TA ĐỒNG BÀNH)
 
-\## Chuối: Đặc điểm nhận diện \& Phân hạng quy cách
+## Na dai: Nhận diện và tên gọi
 
-\- Chuối tiêu hồng: Dáng cong lưỡi liềm, ruột vàng ngà dẻo mịn, ngọt đậm sâu, khi chín già lấm tấm đốm nâu trứng cuốc tự nhiên.
+- Na còn gọi là mãng cầu ta; thịt chia múi có nhiều hạt cứng.
 
-\- Chuối Xiêm (Chuối sứ): Quả ngắn mập mạp, 3 - 4 cạnh gờ tròn, ruột trắng ngà dẻo đanh, vị ngọt thanh hậu hơi chua nhẹ.
+## Na dai: Cách chọn
 
-\- Phân hạng: Nải chuối loại 1 tròn đều, quả khít khao, quả mập đẫy đà, không trầy thâm vỏ.
+- Chọn quả không dập thối; quả mềm cần dùng sớm và kiểm tra từng múi.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Na dai: Có thể làm những món gì
 
-\## Chuối: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Na chín ăn tươi; sinh tố na đã bỏ hạt.
 
-\- Chọn nải chuối chín lác đác không đều màu (vừa vàng vừa có quả xanh le lói) để chín tự nhiên ăn dần. Ngon nhất là chuối tiêu bắt đầu lốm đốm chấm trứng cuốc.
+## Na dai: Sơ chế và chế biến
 
-\- Tránh nải chuối quả vàng rực 100% nhưng cuống xanh lét hoặc mềm nhũn vì bị nhúng thuốc ép chín cưỡng bức.
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Tách bỏ toàn bộ hạt cứng trước khi ăn hoặc xay sinh tố; không nghiền hạt cùng thịt quả.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Na dai: Bảo quản
 
-\## Chuối: Có thể làm những món gì \& Mẹo sơ chế
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Chuối tiêu: Ăn trực tiếp khi chín trứng cuốc, sinh tố chuối bơ đậu phộng, bánh chuối nướng yến mạch cho người tập gym, kem chuối nước cốt dừa dầm đậu phộng rang.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Chuối xiêm: Chuối luộc nước muối dẻo bùi, chuối nếp nướng mỡ hành chan nước cốt dừa, chè chuối chưng bột báng, chuối sấy dẻo bánh tráng.
+## Na dai: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Chuối: Quy cách bảo quản
+## Na dai: Dinh dưỡng — quả tươi, phần ăn được
 
-\- Treo nải chuối nơi thoáng mát (22 - 26°C), dùng màng bọc quấn kín từng gốc cuống để hãm khí ethylene giúp chuối chậm thâm vỏ thêm 3 - 5 ngày.
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: na; mã thực phẩm Việt Nam 5034.
+- Năng lượng: 66 kcal; protein: 1,6 g; lipid: 0,3 g.
+- Glucid theo bảng Việt Nam: 14,2 g; celluloza: 0,8 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 260 mg; natri: 22 mg; canxi: 35 mg; sắt: 0,6 mg; vitamin C: 36 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- TUYỆT ĐỐI KHÔNG cất chuối tiêu còn xanh hoặc vừa chín vào ngăn mát tủ lạnh vì vỏ sẽ thâm đen sì ngay lập tức và thịt bị nhũn hỏng.
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5034, trang PDF 264](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=264).
 
+---
 
+# DÂU TÂY ĐÀ LẠT / MỘC CHÂU
 
-\## Chuối: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Dâu tây: Nhận diện và tên gọi
 
-\- Cung cấp khoảng 89 kcal/100g, giàu Kali, Magie, Vitamin B6 và Tryptophan giúp thư giãn cơ bắp và dễ ngủ.
+- Quả mềm, dễ dập; màu và kích thước thay đổi theo giống.
 
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn chuối cùng lúc với dưa hấu, khoai tây hoặc khoai lang (dễ gây đầy bụng, trướng hơi và sạm nám da mặt). Tránh ăn chuối tiêu khi bụng đói cồn cào vì lượng magie cao ảnh hưởng nhịp tim.
+## Dâu tây: Cách chọn
 
+- Chọn quả không mốc, rỉ dịch hoặc dập nát; kiểm tra cả quả ở đáy hộp.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Chuối: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Dâu tây: Có thể làm những món gì
 
-\- Thu hoạch: Quanh năm suốt 4 mùa.
+- Dâu ăn tươi; sinh tố dâu; mứt dâu; sữa chua dâu.
 
-\- Vùng trồng lớn: Khoái Châu (Hưng Yên), Hà Nam (chuối tiêu); Bến Tre, Tiền Giang, Cà Mau (chuối xiêm).
+## Dâu tây: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\---
+## Dâu tây: Bảo quản
 
+- Bảo quản ngăn mát để giữ chất lượng; dâu tây cần tránh đè nén và loại bỏ quả mốc.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# ĐU ĐỦ RUỘT ĐỎ
+## Dâu tây: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Đu đủ: Đặc điểm nhận diện \& Phân hạng quy cách
+## Dâu tây: Dinh dưỡng — quả tươi, phần ăn được
 
-\- Dạng quả thuôn dài, trọng lượng từ 0.8kg đến 2.0kg/quả. Khi chín vỏ ngả vàng cam lấm tấm theo rãnh dọc thân. Ruột dày màu đỏ cam rực rỡ mọng nước, ít hạt, vị ngọt lịm thơm mát.
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: dâu tây; mã thực phẩm Việt Nam 5009.
+- Năng lượng: 43 kcal; protein: 1,8 g; lipid: 0,4 g.
+- Glucid theo bảng Việt Nam: 8,1 g; celluloza: 4 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 292 mg; natri: 37 mg; canxi: 22 mg; sắt: 0,7 mg; vitamin C: 60 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Phân hạng: Hàng loại 1 quả thon dài chắc nịch, da láng mịn chín đều từ cuống xuống rốn, không vết dập nát.
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5009, trang PDF 239](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=239).
 
+---
 
+# CHANH DÂY (CHANH LEO)
 
-\## Đu đủ: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Chanh dây: Nhận diện và tên gọi
 
-\- Chọn quả cuống còn dính nhựa trắng dẻo, có các vệt vàng chạy dọc thân, ấn nhẹ tay thấy lún êm đàn hồi.
+- Chanh dây còn gọi là chanh leo; phần ruột thơm, chua, có nhiều hạt nhỏ.
 
-\- Tránh quả vỏ vàng ruộm bóng láng nhưng cuống khô héo hoặc ấn vào mềm nhũn lỏng bỏng nước vì là đu đủ giấm thuốc hoặc ủng ruột.
+## Chanh dây: Cách chọn
 
+- Chọn quả không mốc hoặc rỉ dịch; vỏ nhăn không tự chứng minh ruột đã hỏng.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Đu đủ: Có thể làm những món gì \& Mẹo sơ chế
+## Chanh dây: Có thể làm những món gì
 
-\- Mẹo sơ chế: Khi gọt đu đủ chín, nạo sạch lớp màng trắng bọc khoang hạt bên trong để không bị vị đắng nhạt.
+- Nước chanh dây; sốt chanh dây; bánh mousse chanh dây.
 
-\- Món tráng miệng \& sinh tố: Cắt miếng ướp lạnh, sinh tố đu đủ sữa tươi, chè đu đủ tiềm nấm tuyết táo đỏ dưỡng nhan.
+## Chanh dây: Sơ chế và chế biến
 
-\- Món mặn (dùng đu đủ xanh/ương): Canh giò heo hầm đu đủ lợi sữa, gỏi đu đủ tai heo tôm thịt chua ngọt (Som Tum), nộm đu đủ bò khô.
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Chanh dây: Bảo quản
 
-\## Đu đủ: Quy cách bảo quản
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
-\- Chờ chín: Để nơi thoáng râm mát (25 - 28°C) cho đến khi vỏ ngả vàng hoàn toàn.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Khi đã chín: Bọc màng bọc thực phẩm cất ngăn mát tủ lạnh (4 - 8°C) dùng trong 2 - 3 ngày.
+## Chanh dây: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Đu đủ: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Chanh dây: Dinh dưỡng — ruột chanh dây tím tươi, có hạt ăn được
 
-\- Cung cấp 43 kcal/100g, chứa enzyme Papain tiêu hóa đạm cực mạnh, giàu Vitamin A, C và Carotenoid.
+- Cơ sở: **100 g phần ăn được**, ruột chanh dây tím tươi, có hạt ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: Chanh dây. Bản ghi gốc: Passion-fruit, (granadilla), purple, raw.
+- Năng lượng: 97 kcal; protein: 2,2 g; chất béo: 0,7 g.
+- Carbohydrate tổng (tính bằng hiệu số): 23,38 g; chất xơ tổng: 10,4 g; đường tổng: 11,2 g.
+- Kali: 348 mg; natri: 28 mg; canxi: 12 mg; sắt: 1,6 mg.
+- Vitamin C: 30 mg; vitamin A (RAE): 64 µg; vitamin B12: 0 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- CẢNH BÁO QUAN TRỌNG: Phụ nữ mang thai (nhất là 3 tháng đầu) TUYỆT ĐỐI KHÔNG ăn đu đủ xanh hoặc đu đủ ương vì nhựa mủ đu đủ xanh chứa papain và oxytocin kích thích co bóp tử cung gây nguy cơ sảy thai.
+Nguồn: [USDA FoodData Central — FDC 169108, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/169108/nutrients).
 
+---
 
+# DỪA XIÊM XANH BẾN TRE
 
-\## Đu đủ: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Dừa xiêm: Nhận diện và tên gọi
 
-\- Thu hoạch: Quanh năm, rộ nhất vào mùa hè thu.
+- Dừa dùng lấy nước và cơm; dạng nguyên quả khác với nước dừa đóng chai.
 
-\- Vùng trồng tập trung: Đồng bằng sông Cửu Long và các tỉnh Đông Nam Bộ.
+## Dừa xiêm: Cách chọn
 
+- Chọn quả không nứt hoặc rò nước; hàng đã gọt vỏ hoặc mở sẵn cần điều kiện bảo quản phù hợp.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\---
+## Dừa xiêm: Có thể làm những món gì
 
+- Nước dừa; thạch dừa; cơm dừa; món kho dùng nước dừa.
 
+## Dừa xiêm: Sơ chế và chế biến
 
-\# VẢI THIỀU LỤC NGẠN
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Dừa xiêm: Bảo quản
 
-\## Vải thiều: Đặc điểm nhận diện \& Phân hạng quy cách
+- Nước và cơm dừa sau khi mở quả cần cho vào dụng cụ sạch, đậy kín và bảo quản lạnh.
+- Nước dừa đóng chai cần theo hạn dùng và hướng dẫn sau mở nắp của nhà sản xuất.
 
-\- Quả hình cầu tròn nhỏ, đường kính 3cm - 3.5cm (khoảng 40 - 50 quả/kg). Vỏ mỏng, khi chín đỏ tươi rói, bề mặt gai nhẵn mịn phẳng lì. Cùi vải dày trắng trong mọng nước, giòn dai, hạt nhỏ xíu hoặc lép kiệt hoàn toàn, vị ngọt sắc lịm thơm ngát.
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Phân hạng: Vải thiều chuẩn có cuống ngắn, chùm quả đều chằn chặn không lẫn quả sâu đầu.
+## Dừa xiêm: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Vải thiều: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Dừa xiêm: Dinh dưỡng — nước dừa tự nhiên, chưa thêm đường
 
-\- Chọn chùm vải cuống xanh dẻo, vỏ đỏ tươi đồng đều, gai nhẵn bóng. Tách thử cùi thấy trắng tinh, ráo nước, cuống hạt không bị thâm đốm.
+- Cơ sở: **100 g phần ăn được**, nước dừa tự nhiên, chưa thêm đường; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: nước dừa. Bản ghi gốc: Nuts, coconut water (liquid from coconuts).
+- Năng lượng: 19 kcal; protein: 0,72 g; chất béo: 0,2 g.
+- Carbohydrate tổng (tính bằng hiệu số): 3,71 g; chất xơ tổng: 1,1 g; đường tổng: 2,61 g.
+- Kali: 250 mg; natri: 105 mg; canxi: 24 mg; sắt: 0,29 mg.
+- Vitamin C: 2,4 mg; vitamin A (RAE): 0 µg; vitamin B12: 0 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. 100 g là khối lượng nước dừa, không phải một quả hoặc tự quy đổi thành 100 ml.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\- Tránh quả gai nhọn hoắt (vải lai chua), vỏ thâm nâu xỉn màu, cuống có đốm đen mốc sâu đầu hoặc mùi men rượu.
+Nguồn: [USDA FoodData Central — FDC 170174, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/170174/nutrients).
 
+## Dừa xiêm: Dinh dưỡng — cùi dừa tươi
 
+- Cơ sở: **100 g phần ăn được**, cùi dừa tươi; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: cùi dừa. Bản ghi gốc: Nuts, coconut meat, raw.
+- Năng lượng: 354 kcal; protein: 3,33 g; chất béo: 33,49 g.
+- Carbohydrate tổng (tính bằng hiệu số): 15,23 g; chất xơ tổng: 9 g; đường tổng: 6,23 g.
+- Kali: 356 mg; natri: 20 mg; canxi: 14 mg; sắt: 2,43 mg.
+- Vitamin C: 3,3 mg; vitamin A (RAE): 0 µg; vitamin B12: 0 µg.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Cùi dừa tham khảo, không phải số liệu riêng cùi non của dừa xiêm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Vải thiều: Có thể làm những món gì \& Mẹo sơ chế
+Nguồn: [USDA FoodData Central — FDC 170169, SR Legacy 2018](https://fdc.nal.usda.gov/food-details/170169/nutrients).
 
-\- Mẹo bóc hạt không dập cùi: Dùng mũi kéo bấm nhẹ quanh núm cuống, xoay nhẹ mũi kéo là hạt vải tự tách rời khỏi cùi.
+---
 
-\- Món tráng miệng \& đồ uống: Ăn tươi trực tiếp ướp đá, trà vải dưa hấu kem cheese, chè vải hạt sen long nhãn, kem vải tươi.
+# DỨA (KHÓM / THƠM) MD2 & CẦU ĐÚC
 
-\- Chế biến lưu trữ: Ngâm cùi vải đường phèn đóng hũ, sấy khô làm long vải ăn quanh năm.
+## Dứa: Nhận diện và tên gọi
 
+- Dứa còn gọi là khóm hoặc thơm; gồm nhiều giống với độ chua ngọt khác nhau.
 
+## Dứa: Cách chọn
 
-\## Vải thiều: Quy cách bảo quản
+- Chọn quả không thối ở đáy, không mốc hoặc có mùi lên men; không chỉ dựa vào màu vỏ.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Ngăn mát tủ lạnh (3 - 5°C): Cắt sát cuống quả (không bứt giật), rửa sạch để ráo, lót giấy báo vào hộp kín đậy lại giữ tươi ngon suốt 2 tuần.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Cấp đông (-18°C): Bóc vỏ tách hạt, xếp cùi vải vào hộp kín trữ đông quanh năm.
+## Dứa: Có thể làm những món gì
 
+- Dứa ăn tươi; nước ép dứa; canh chua dứa; dứa xào.
 
+## Dứa: Sơ chế và chế biến
 
-\## Vải thiều: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\- Cung cấp 66 kcal/100g, giàu Vitamin C, Axit Folic, Đồng và Oligonol chống oxy hóa.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- CẢNH BÁO TƯƠNG KỴ: Vải có tính nhiệt cao và hàm lượng đường cực lớn. Không nên ăn quá 10 - 15 quả/lần để tránh bị nóng trong, nhiệt miệng, nổi mụn và say vải (hạ đường huyết phản ứng). Không ăn vải cùng lúc với dưa chuột vì men trong dưa làm phân hủy vitamin C.
+## Dứa: Bảo quản
 
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Vải thiều: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Dứa: Lưu ý khi sử dụng
 
-\- Mùa vụ ngắn: Chỉ rộ trong khoảng 1 tháng từ tháng 6 đến tháng 7 dương lịch.
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Chỉ dẫn địa lý: Huyện Lục Ngạn, tỉnh Bắc Giang và huyện Thanh Hà, tỉnh Hải Dương.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Dứa: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: dứa; mã thực phẩm Việt Nam 5015.
+- Năng lượng: 38 kcal; protein: 0,5 g; lipid: 0,1 g.
+- Glucid theo bảng Việt Nam: 8,8 g; celluloza: 0,4 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 115 mg; natri: chưa có số liệu; canxi: 32 mg; sắt: 0,3 mg; vitamin C: 26 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\---
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5015, trang PDF 245](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=245).
 
+---
 
+# HỒNG GIÒN ĐÀ LẠT / SƠN LA
 
-\# NHÃN LỒNG HƯNG YÊN / NHÃN IDO
+## Hồng giòn: Nhận diện và tên gọi
 
+- Hồng có nhiều giống và cách xử lý độ chát; cần chọn sản phẩm được bán để ăn giòn.
 
+## Hồng giòn: Cách chọn
 
-\## Nhãn lồng: Đặc điểm nhận diện \& Phân hạng quy cách
+- Hỏi rõ giống và tình trạng xử lý độ chát; chọn quả chắc, không dập hỏng.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Quả tròn đều, vỏ màu vàng nâu sáng hoặc vàng cát sậm, hơi sần nhẹ. Cùi nhãn rất dày, trắng ngà trong suốt, ráo nước, hai mép cùi xếp lồng khít lên nhau, hạt nhỏ xíu đen nhánh. Vị ngọt lịm đậm đà tựa nước đường phèn, giòn sần sật và thơm ngát.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Phân hạng: Hàng loại 1 (VIP) chùm quả đều, cuống dẻo, cùi dày ráo róc hạt.
+## Hồng giòn: Có thể làm những món gì
 
+- Hồng giòn ăn tươi; salad hồng; hồng sấy.
 
+## Hồng giòn: Sơ chế và chế biến
 
-\## Nhãn lồng: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Bỏ vỏ hoặc hạt cứng không ăn được theo từng loại; không để trẻ nhỏ ăn nguyên hạt cứng.
 
-\- Chọn chùm nhãn cuống còn xanh tươi bám chắc, vỏ khô ráo màu vàng nâu sáng. Tách thử quả cùi giòn róc hạt, không dính nước ướt tay, mùi thơm dịu ngọt.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh chùm cuống thâm héo, quả mềm ủng hoặc vỏ có lớp phấn trắng lạ nồng mùi khét do xông lưu huỳnh quá liều.
+## Hồng giòn: Bảo quản
 
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Nhãn lồng: Có thể làm những món gì \& Mẹo sơ chế
+## Hồng giòn: Lưu ý khi sử dụng
 
-\- Mẹo bóc cùi: Dùng ngón tay bóp nhẹ đầu quả cho vỏ nứt ra, dùng dao tỉa lạng nhẹ đầu cùi để lấy hạt ra mà không rách múi cùi.
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
-\- Món tráng miệng: Chè hạt sen long nhãn Hưng Yên (món chè cung đình thanh mát), trà long nhãn táo đỏ kỳ tử, sinh tố nhãn cốt dừa.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Chế biến khô: Sấy dẻo làm long nhãn khô nấu chè và làm thuốc Đông y.
+## Hồng giòn: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: hồng giòn; mã thực phẩm Việt Nam 5021.
+- Năng lượng: 38 kcal; protein: 0,9 g; lipid: chưa có số liệu.
+- Glucid theo bảng Việt Nam: 8,6 g; celluloza: 2,5 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 217 mg; natri: chưa có số liệu; canxi: 10 mg; sắt: 0,2 mg; vitamin C: 16 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5021, trang PDF 251](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=251).
 
-\## Nhãn lồng: Quy cách bảo quản
+---
 
-\- Nhiệt độ thường: Treo nơi thoáng mát (25 - 28°C) dùng trong 2 - 3 ngày.
+# MÃNG CẦU XIÊM (MÃNG CẦU GAI)
 
-\- Ngăn mát tủ lạnh (5 - 8°C): Dùng kéo cắt tỉa cuống dài 0.5cm, lau khô cất hộp kín giữ tươi giòn từ 7 - 10 ngày.
+## Mãng cầu xiêm: Nhận diện và tên gọi
 
+- Mãng cầu xiêm khác mãng cầu ta; thịt mềm khi chín, có hạt cứng cần bỏ.
 
+## Mãng cầu xiêm: Cách chọn
 
-\## Nhãn lồng: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Chọn quả không mốc, dập sâu hoặc rỉ dịch; quả chín mềm cần dùng sớm.
+- Chọn phần ăn được còn nguyên vẹn, không thối, mốc hoặc chảy dịch bất thường.
+- Tên giống và xuất xứ cần đối chiếu nhãn hoặc nhà cung cấp; màu sắc, kích cỡ không phải phép thử dư lượng hóa chất.
 
-\- Cung cấp 60 kcal/100g, chứa Vitamin C, Riboflavin, Kali và Sắt giúp bổ huyết, an thần, trị mất ngủ.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Lưu ý: Nhãn chứa hàm lượng đường cao, người tiểu đường hoặc phụ nữ mang thai 3 tháng đầu không nên ăn nhiều vì tính nhiệt dễ gây trướng bụng động thai.
+## Mãng cầu xiêm: Có thể làm những món gì
 
+- Mãng cầu xiêm ăn tươi; sinh tố mãng cầu; kem mãng cầu.
 
+## Mãng cầu xiêm: Sơ chế và chế biến
 
-\## Nhãn lồng: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+- Rửa dưới vòi nước sạch trước khi cắt, gọt hoặc chế biến; giữ tay, dao và thớt sạch.
+- Rửa làm giảm chất bẩn và vi sinh vật trên bề mặt, không bảo đảm loại bỏ hết. Không dùng xà phòng hay chất tẩy rửa gia dụng.
+- Tách bỏ toàn bộ hạt cứng trước khi ăn hoặc xay sinh tố; không nghiền hạt cùng thịt quả.
 
-\- Nhãn lồng Hưng Yên: Chính vụ từ tháng 7 đến tháng 8.
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Nhãn Ido: Các tỉnh miền Tây (Tiền Giang, Đồng Tháp), thu hoạch rải rác quanh năm.
+## Mãng cầu xiêm: Bảo quản
 
+- Để quả nguyên vẹn ở nơi thoáng mát, tránh nắng; mua lượng vừa dùng và theo dõi độ chín.
+- Phần đã gọt, cắt hoặc tách múi cần đậy kín và bảo quản lạnh ở 4°C hoặc thấp hơn; dùng sớm.
 
+Nguồn cho hướng dẫn này: [UC Davis – bảo quản rau quả tại nhà](https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf); [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\---
+## Mãng cầu xiêm: Lưu ý khi sử dụng
 
+- Giữ rau quả ăn ngay tách biệt với thịt, cá sống và nước từ thực phẩm sống.
+- Các món gợi ý là cách sử dụng thực phẩm, không phải hướng dẫn chữa bệnh hay khẩu phần điều trị.
 
+Nguồn cho hướng dẫn này: [FDA – chọn, rửa và bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# CHÔM CHÔM NHÃN
+## Mãng cầu xiêm: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: mãng cầu xiêm; mã thực phẩm Việt Nam 5025.
+- Năng lượng: 53 kcal; protein: 1,8 g; lipid: 0,6 g.
+- Glucid theo bảng Việt Nam: 10,1 g; celluloza: 1,9 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 382 mg; natri: chưa có số liệu; canxi: 38 mg; sắt: 0,7 mg; vitamin C: 19 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng. Số liệu nhóm quả đối chiếu, không phải phân tích riêng giống hoặc vùng trồng trong tên sản phẩm.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5025, trang PDF 255](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=255).
 
-\## Chôm chôm nhãn: Đặc điểm nhận diện \& Phân hạng quy cách
+---
 
-\- Quả hình cầu nhỏ (40 - 50 quả/kg), vỏ mỏng, khi chín chuyển từ vàng ngả sang vàng cam hoặc đỏ vàng. Râu (lông) ngắn, thưa và hơi xoăn. Cùi dày, màu trắng đục, ráo nước, giòn sần sật, tróc hạt hoàn toàn không dính vỏ lụa, vị ngọt đậm đà sắc nước.
+# BƯỞI (POMELO)
 
-\- Phân hạng: Chôm chôm nhãn loại 1 râu xanh vàng tươi, vỏ màu cam vàng ửng đỏ, tróc hạt 100%.
+## Bưởi: Nhận diện và tên gọi
 
+- Bưởi khác grapefruit; số liệu mục này dành cho múi bưởi ăn được, không gồm vỏ và hạt.
 
+## Bưởi: Cách chọn
 
-\## Chôm chôm nhãn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
-\- Chọn chùm có râu màu xanh tươi tắn, vỏ vàng cam hoặc hơi phớt đỏ, quả đầm chắc tay.
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh chọn quả có râu thâm đen khô héo, vỏ đỏ bầm thẫm chảy nước nhớt vì quả đã bị ủng thối; tránh quả vỏ xanh lét vì là chôm non nhiều nước bị chua.
+## Bưởi: Có thể làm những món gì
 
+- Ăn tươi; salad bưởi; nước bưởi; gỏi bưởi.
 
+## Bưởi: Sơ chế và chế biến
 
-\## Chôm chôm nhãn: Có thể làm những món gì \& Mẹo sơ chế
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
-\- Mẹo bóc vỏ: Dùng móng tay bấm nhẹ vào đường ngấn ở giữa quả, xoay nhẹ hai nửa vỏ là cùi nhãn bung ra khô ráo.
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món ăn: Bóc vỏ ăn trực tiếp tươi giòn, chè chôm chôm bọc hạt sen nước cốt dừa, gỏi gà xé phay chôm chôm chua ngọt giòn rụm.
+## Bưởi: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Chôm chôm nhãn: Quy cách bảo quản
+## Bưởi: Lưu ý khi sử dụng
 
-\- Nhiệt độ thường: Rải nơi thoáng mát dùng trong 2 - 3 ngày (râu chôm chôm rất nhanh héo).
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\- Ngăn mát tủ lạnh: Cắt tỉa bớt râu và cuống, rửa sạch để ráo bọc túi zip kín (8 - 10°C) giữ giòn ngọt từ 5 - 7 ngày.
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Bưởi: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: bưởi; mã thực phẩm Việt Nam 5001.
+- Năng lượng: 30 kcal; protein: 0,2 g; lipid: 0 g.
+- Glucid theo bảng Việt Nam: 7,3 g; celluloza: 0,7 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 159 mg; natri: chưa có số liệu; canxi: 23 mg; sắt: 0,5 mg; vitamin C: 95 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Chôm chôm nhãn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5001, trang PDF 231](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=231).
 
-\- Cung cấp 75 kcal/100g, dồi dào Vitamin C, Phốt pho, Đồng và Canxi giúp bổ sung năng lượng và chắc khỏe xương.
+---
 
-\- Lưu ý: Không nuốt hạt; người bị nóng trong, tiểu đường hoặc thừa cân cần kiểm soát số lượng ăn.
+# CHANH (LIME / LEMON)
 
+## Chanh: Nhận diện và tên gọi
 
+- Tên chanh có thể chỉ nhiều loại; bảng Việt Nam được dùng để tham khảo nhóm chanh. Nước cốt khác quả ăn được nguyên phần.
 
-\## Chôm chôm nhãn: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Chanh: Cách chọn
 
-\- Chính vụ: Rộ từ tháng 5 đến tháng 8 dương lịch.
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
-\- Vùng trồng nổi tiếng: Chợ Lách (Bến Tre), Long Khánh (Đồng Nai) và Vĩnh Long.
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Chanh: Có thể làm những món gì
 
+- Pha nước chanh; nước chấm; gia vị món nấu; sốt salad.
 
-\---
+## Chanh: Sơ chế và chế biến
 
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# THANH LONG RUỘT ĐỎ
+## Chanh: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Thanh long ruột đỏ: Đặc điểm nhận diện \& Phân hạng quy cách
+## Chanh: Lưu ý khi sử dụng
 
-\- Dáng quả bầu dục hơi tròn, tai (vảy ngoài) ngắn màu xanh viền đỏ. Vỏ màu đỏ tím sẫm sáng bóng. Thịt quả màu đỏ tím thẫm (cánh sen đậm), mọng nước, hạt đen nhỏ li ti phân bố đều. Vị ngọt đậm đà hơn thanh long ruột trắng, độ chua rất thấp.
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\- Phân hạng: Loại 1 (VIP) từ 500g - 750g/quả, vỏ bóng mượt, tai xanh cứng cáp. Loại 2 dưới 400g/quả hoặc tai quả bị héo nhẹ.
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Chanh: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: chanh; mã thực phẩm Việt Nam 5003.
+- Năng lượng: 24 kcal; protein: 0,9 g; lipid: 0,3 g.
+- Glucid theo bảng Việt Nam: 4,5 g; celluloza: 1,3 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 145 mg; natri: chưa có số liệu; canxi: 40 mg; sắt: 0,6 mg; vitamin C: 77 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Thanh long ruột đỏ: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5003, trang PDF 233](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=233).
 
-\- Chọn quả tròn trịa nặng trịch tay, vỏ đỏ tím sẫm đồng đều, các tai quả còn xanh tươi dẻo dai bấm căng mọng.
+---
 
-\- Tránh quả vỏ xỉn màu mềm nhũn, tai quả thâm đen khô quắt hoặc đỉnh núm chảy nước nhớt vì quả đã bị thối cuống.
+# LÊ (PEAR)
 
+## Lê: Nhận diện và tên gọi
 
+- Quả lê có nhiều giống; số liệu tham khảo nhóm quả không phải số liệu riêng mọi giống lê nhập khẩu.
 
-\## Thanh long ruột đỏ: Có thể làm những món gì \& Mẹo sơ chế
+## Lê: Cách chọn
 
-\- Mẹo sơ chế: Cắt bỏ 2 đầu cuống, khía dọc 1 đường trên vỏ rồi dùng tay lột vỏ nhẹ nhàng từ trên xuống dưới.
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
-\- Món tráng miệng \& đồ uống: Cắt miếng ướp lạnh, sinh tố thanh long đỏ sữa chua, nước ép thanh long đỏ chanh leo, thạch rau câu tạo màu đỏ tự nhiên, kem que thanh long.
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Món bánh: Làm màu đỏ tự nhiên cho bánh mì thanh long, bánh bao, trân châu đỏ.
+## Lê: Có thể làm những món gì
 
+- Ăn tươi; salad; lê nấu; sinh tố.
 
+## Lê: Sơ chế và chế biến
 
-\## Thanh long ruột đỏ: Quy cách bảo quản
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
-\- Nhiệt độ thường (25 - 28°C): Để nơi thoáng râm giữ được 3 - 5 ngày.
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Ngăn mát tủ lạnh (5 - 8°C): Bọc túi nylon đục lỗ giữ tươi giòn mọng suốt 10 - 15 ngày. Không để sát ngăn phả hơi lạnh trực tiếp để tránh dập úng tai quả.
+## Lê: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Thanh long ruột đỏ: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Lê: Lưu ý khi sử dụng
 
-\- Cung cấp 50 kcal/100g, chứa hàm lượng sắc tố Anthocyanin cực cao chống lão hóa, giàu Vitamin C và chất xơ giúp nhuận tràng trị táo bón.
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\- Hiện tượng tự nhiên: Sau khi ăn nhiều thanh long ruột đỏ, nước tiểu hoặc phân có thể chuyển sang màu hơi hồng đỏ vô hại do sắc tố betalain bài tiết qua đường tiết niệu.
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Lê: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: lê; mã thực phẩm Việt Nam 5023.
+- Năng lượng: 45 kcal; protein: 0,7 g; lipid: 0,2 g.
+- Glucid theo bảng Việt Nam: 10,2 g; celluloza: 0,6 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 88 mg; natri: chưa có số liệu; canxi: 19 mg; sắt: 2,3 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Thanh long ruột đỏ: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5023, trang PDF 253](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=253).
 
-\- Thu hoạch: Quanh năm nhờ phương pháp chong đèn thanh long vụ nghịch.
+---
 
-\- Vùng trồng tập trung: Châu Thành (Long An), Chợ Gạo (Tiền Giang) và Bình Thuận.
+# KIWI (KIWIFRUIT)
 
+## Kiwi: Nhận diện và tên gọi
 
+- Kiwi xanh và kiwi vàng khác giống; dùng số liệu theo loại đối chiếu đã ghi.
 
-\---
+## Kiwi: Cách chọn
 
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\# MĂNG CỤT (LÁI THIÊU / BẾN TRE)
+## Kiwi: Có thể làm những món gì
 
+- Ăn tươi; salad; sinh tố; món tráng miệng.
 
+## Kiwi: Sơ chế và chế biến
 
-\## Măng cụt: Đặc điểm nhận diện \& Phân hạng quy cách
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
-\- Dáng quả hình cầu tròn đều, vỏ rất dày xốp mềm, màu nâu tím hoặc tím sẫm bóng bẩy. Múi măng cụt trắng nõn mọng nước chia thành 4 - 8 múi quanh tâm quả. Vị chua ngọt thanh tao quý phái, thịt múi mềm mịn tan ngay trong miệng.
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tiêu chuẩn phân hạng: Loại 1 (VIP) từ 8 - 10 quả/kg, vỏ da cám (lấm tấm vàng), đáy có 6 - 8 cánh hoa (nhiều múi hạt lép). Loại 2 quả nhỏ (12 - 15 quả/kg) hoặc quả da trơn láng.
+## Kiwi: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Măng cụt: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+## Kiwi: Lưu ý khi sử dụng
 
-\- Đếm số cánh hoa dưới đáy quả: Số cánh hoa tương ứng 100% với số múi bên trong (chọn quả 6 - 8 cánh hoa). Nắn nhẹ quanh vỏ thấy mềm đều tay có độ đàn hồi đệm mút cao su. Cuống còn xanh tươi.
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\- Tránh quả nắn vào cứng đơ như đá vì măng cụt đã bị chai sượng hoặc mủ vàng chui vào ruột; tránh quả vỏ đen bóng chảy nước vàng.
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Kiwi: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: kiwi; mã thực phẩm Việt Nam 5056.
+- Năng lượng: 56 kcal; protein: 1,1 g; lipid: 0,5 g.
+- Glucid theo bảng Việt Nam: 11,7 g; celluloza: 3 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 312 mg; natri: chưa có số liệu; canxi: 34 mg; sắt: 0,31 mg; vitamin C: 93 mg.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Măng cụt: Có thể làm những món gì \& Mẹo sơ chế
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5056, trang PDF 286](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=286).
 
-\- Mẹo gọt măng cụt xanh làm gỏi: Gọt dưới vòi nước chảy liên tục để mủ trắng không dính đen vào cùi thịt; ngâm cùi vào thau nước đá pha chanh đường để giữ độ giòn trắng nõn.
+---
 
-\- Món đặc sản: Gỏi gà măng cụt Lái Thiêu (món gỏi trứ danh mùa hè với cùi măng cụt chua ngọt giòn rụm kết hợp thịt gà ta thả vườn), gỏi tôm thịt măng cụt.
+# NHO (GRAPE)
 
-\- Món tráng miệng: Ăn chín trực tiếp tươi mát, sinh tố măng cụt dâu tây, kem măng cụt.
+## Nho: Nhận diện và tên gọi
 
+- Nho tươi khác nho khô và nước ép; không dùng một số liệu cho cả ba.
 
+## Nho: Cách chọn
 
-\## Măng cụt: Quy cách bảo quản
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
-\- Nhiệt độ phòng (25 - 28°C): Để nơi râm mát dùng trong 2 - 3 ngày.
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Ngăn mát tủ lạnh: Cho vào hộp kín lót khăn giấy ở nhiệt độ 8 - 10°C, giữ ngon suốt 7 - 10 ngày mà không bị chai vỏ.
+## Nho: Có thể làm những món gì
 
+- Ăn tươi; salad; sinh tố; món tráng miệng.
 
+## Nho: Sơ chế và chế biến
 
-\## Măng cụt: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
-\- Cung cấp 73 kcal/100g, chứa nhóm hợp chất quý Xanthones trong cùi và vỏ kháng viêm, tăng miễn dịch. Tính mát giải nhiệt cực tốt khi ăn kèm quả nóng như sầu riêng.
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- CẢNH BÁO TƯƠNG KỴ: TUYỆT ĐỐI KHÔNG ăn măng cụt cùng lúc với đường tinh luyện đậm đặc hoặc nước giải khát có gas vì phản ứng hóa sinh dễ gây khó thở, ngộ độc; không dùng cùng lúc với thuốc chống đông máu.
+## Nho: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Măng cụt: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Nho: Lưu ý khi sử dụng
 
-\- Mùa vụ ngắn: Rộ từ tháng 5 đến tháng 7 dương lịch hàng năm.
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\- Vùng trồng trứ danh: Lái Thiêu (Bình Dương), Chợ Lách (Bến Tre), Long Khánh (Đồng Nai).
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Nho: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: nho; mã thực phẩm Việt Nam 5037.
+- Năng lượng: 68 kcal; protein: 0,4 g; lipid: 0,2 g.
+- Glucid theo bảng Việt Nam: 16,3 g; celluloza: 0,6 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 191 mg; natri: chưa có số liệu; canxi: 17 mg; sắt: 0,6 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\---
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5037, trang PDF 267](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=267).
 
+---
 
+# MÍT (JACKFRUIT)
 
-\# MẬN HẬU BẮC HÀ / SƠN LA
+## Mít: Nhận diện và tên gọi
 
+- Mục này là múi mít chín tươi. Mít non và hạt mít là phần thực phẩm khác, cần dữ liệu riêng.
 
+## Mít: Cách chọn
 
-\## Mận hậu: Đặc điểm nhận diện \& Phân hạng quy cách
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
-\- Quả hình cầu tròn, đỉnh hơi nhọn nhẹ hoặc phẳng. Vỏ mỏng, khi chín chuyển sang màu đỏ tím sẫm, phủ một lớp phấn trắng tự nhiên dày mịn. Thịt mận màu đỏ thẫm mọng nước, giòn rụm róc hạt, vị chua ngọt thanh mát hài hòa, chát nhẹ tự nhiên ở vỏ.
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Phân hạng: Mận VIP (Mận Ruby) từ 18 - 25 quả/kg, quả to đều, vỏ tím sẫm mọng phấn. Mận loại 2 từ 30 - 45 quả/kg.
+## Mít: Có thể làm những món gì
 
+- Ăn tươi; sinh tố; sữa chua mít; món tráng miệng.
 
+## Mít: Sơ chế và chế biến
 
-\## Mận hậu: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
-\- Chọn quả tròn căng mọng, nguyên lớp phấn trắng mờ bao phủ, cuống xanh dính chắc. Nắn nhẹ thấy hơi mềm êm tay là mận chín ngọt.
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\- Tránh quả vỏ xanh lét (mận non chát gắt), quả da thâm đen mềm nhũn chảy nước vì mận lưu kho bị ủng ruột.
+## Mít: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
-\## Mận hậu: Có thể làm những món gì \& Mẹo sơ chế
+## Mít: Lưu ý khi sử dụng
 
-\- Mẹo sơ chế: Khía tròn thân mận xoay nhẹ tách đôi hạt; ngâm nước muối loãng 5 phút rửa sạch lớp phấn.
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\- Món ăn vặt \& đồ uống: Mận hậu lắc muối ớt đường cay giòn, siro mận ngâm đường giải nhiệt mùa hè, trà mận hậu hạt chia, mứt mận hậu dẻo.
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Mít: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: mít chín; mã thực phẩm Việt Nam 5028.
+- Năng lượng: 50 kcal; protein: 0,6 g; lipid: 0,3 g.
+- Glucid theo bảng Việt Nam: 11,1 g; celluloza: 1,2 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 368 mg; natri: chưa có số liệu; canxi: 21 mg; sắt: 0,4 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Mận hậu: Quy cách bảo quản
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5028, trang PDF 258](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=258).
 
-\- Nhiệt độ phòng: Rải nơi râm mát khô ráo dùng trong 2 - 3 ngày.
+---
 
-\- Ngăn mát tủ lạnh (4 - 8°C): Đựng túi giấy hoặc hộp thoáng khí giữ giòn ngon 7 - 10 ngày.
+# HỒNG XIÊM (SAPOCHE / SAPODILLA)
 
+## Hồng xiêm: Nhận diện và tên gọi
 
+- Hồng xiêm khác hồng giòn; dùng thịt quả chín và bỏ hạt khi ăn.
 
-\## Mận hậu: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
+## Hồng xiêm: Cách chọn
 
-\- Cung cấp 46 kcal/100g, chứa Vitamin C, Polyphenol chống oxy hóa giúp kích thích tiêu hóa và sáng da.
+- Chọn nguyên liệu còn nguyên vẹn, loại bỏ phần thối hỏng; mua hàng được xử lý và bảo quản sạch.
+- Hàng đã cắt cần được giữ lạnh; kiểm tra nhãn và ngày sử dụng.
 
-\- Lưu ý: Vỏ mận chứa axit hữu cơ cao; người bị viêm loét dạ dày không ăn lúc đói. Ăn quá nhiều mận dễ gây nóng trong, nhiệt miệng và hại men răng.
+Nguồn: [FDA — chọn rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Hồng xiêm: Có thể làm những món gì
 
+- Ăn tươi; sinh tố; sữa chua trái cây; món tráng miệng.
 
-\## Mận hậu: Mùa vụ thu hoạch \& Vùng trồng trứ danh
+## Hồng xiêm: Sơ chế và chế biến
 
-\- Chính vụ: Rộ từ tháng 5 đến tháng 7 dương lịch.
+- Rửa dưới vòi nước sạch trước khi cắt hoặc ăn; không dùng xà phòng hay chất tẩy rửa. Dùng dao, thớt sạch; tách khỏi thịt cá sống.
+- Bỏ vỏ, hạt hoặc lõi không ăn được tùy loại; số liệu dinh dưỡng tính phần thực sự ăn.
 
-\- Vùng trồng trứ danh: Thung lũng Nà Ka, Mộc Châu (Sơn La) và Bắc Hà (Lào Cai).
+Nguồn: [FDA — sơ chế rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Hồng xiêm: Bảo quản
 
+- Hàng đã cắt và loại cần giữ lạnh: để trong hộp sạch ở ngăn mát không quá 4°C; tách khỏi thịt cá sống.
+- Hàng nguyên quả: bảo quản theo độ chín, đặc tính loại quả và nhãn sản phẩm; không đặt một hạn dùng chung cho mọi loại.
+- Sau chế biến, làm lạnh thực phẩm dễ hỏng trong 2 giờ; trời trên 32°C thì trong 1 giờ.
 
-\---
+Nguồn: [FDA — bảo quản rau quả](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Hồng xiêm: Lưu ý khi sử dụng
 
+- Rửa không loại hết mọi vi sinh vật; giữ riêng thực phẩm sống và thức ăn đã chế biến. Không dùng quả hoặc rau thối hỏng chỉ vì đã bỏ một phần bên ngoài.
 
-\# NA DAI (MÃNG CẦU TA ĐỒNG BÀNH)
+Nguồn: [FDA — sử dụng rau quả an toàn](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## Hồng xiêm: Dinh dưỡng — quả tươi, phần ăn được
 
+- Cơ sở: **100 g phần ăn được**, quả tươi, phần ăn được; chưa cộng dầu, đường, muối hoặc sốt.
+- Thực phẩm đối chiếu: hồng xiêm; mã thực phẩm Việt Nam 5022.
+- Năng lượng: 48 kcal; protein: 0,5 g; lipid: 0,7 g.
+- Glucid theo bảng Việt Nam: 10 g; celluloza: 2,5 g. Celluloza không đồng nghĩa với chất xơ tổng; không so trực tiếp với carbohydrate hoặc chất xơ USDA.
+- Kali: 193 mg; natri: 12 mg; canxi: 52 mg; sắt: 2,3 mg; vitamin C: chưa có số liệu.
+- Đường tổng và các vi chất khác chưa đưa vào mục này; không suy ra bằng 0 từ ô trống hoặc số liệu chưa kiểm chứng.
+- Số liệu tham khảo theo bản ghi nguồn; không phải kết quả phân tích riêng giống, vùng trồng hay lô hàng.
+- Số liệu của thực phẩm sống không phải hướng dẫn ăn sống. Khẩu phần thực tế cần tính theo khối lượng phần ăn được và trạng thái tương ứng.
 
-\## Na dai: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Quả hình nón hoặc tim tròn, bề mặt chia thành từng mắt na xếp khít nhau. Vỏ mỏng màu xanh sáng hoặc vàng xanh khi chín. Thịt quả trắng sữa dai dẻo, các múi dính kết chặt vào nhau không mủn nát, hạt đen nhánh bóng láng, vị ngọt đậm thơm nồng.
-
-\- Tiêu chuẩn phân hạng: Hàng loại 1 (VIP) từ 350g đến 500g/quả, mắt to phẳng nở rộng. Hàng loại 2 dưới 250g/quả, mắt nhỏ sít sao.
-
-
-
-\## Na dai: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả mắt to đều, kẽ rãnh giữa các mắt na nở rộng chuyển sang màu trắng ngà hoặc hơi ửng vàng. Cầm nặng tay, bấm nhẹ thấy vỏ mềm êm tay.
-
-\- Tránh quả mắt nhỏ sít sao vỏ cứng ngắc (na non bị hái ép không chín ngọt), quả thâm đen kẽ mắt hoặc có lớp màng trắng tưa sợi do rệp sáp bám phá hoại.
-
-
-
-\## Na dai: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo bóc múi bỏ hạt: Tách vỏ na, dùng nĩa hoặc đầu dao gạt nhẹ hạt đen ra khỏi từng múi thịt dai dẻo.
-
-\- Món tráng miệng \& đồ uống: Bóc vỏ ăn tươi trực tiếp, sinh tố na dai cốt dừa, kem na dầm sữa chua, thạch na thanh mát.
-
-
-
-\## Na dai: Quy cách bảo quản
-
-\- Chờ chín: Đặt nơi thoáng gió (24 - 28°C) từ 1 - 3 ngày để na chín mềm tự nhiên.
-
-\- Khi đã chín: Cho vào túi kín để ngăn mát tủ lạnh (5 - 8°C) dùng trong 2 - 3 ngày.
-
-
-
-\## Na dai: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp 94 kcal/100g, chứa nhiều Vitamin C, Magie, Vitamin B6 và Kali hỗ trợ sức khỏe tim mạch và tăng cường miễn dịch.
-
-\- CẢNH BÁO NGUY HIỂM: TUYỆT ĐỐI KHÔNG cắn vỡ hoặc nuốt hạt na vì nhân bên trong hạt na chứa độc tố Annonacin cực mạnh gây ngộ độc đường ruột.
-
-
-
-\## Na dai: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Mùa vụ: Rộ từ tháng 8 đến tháng 10 dương lịch hàng năm.
-
-\- Vùng trồng trứ danh: Vùng núi đá Đồng Bành (Chi Lăng, Lạng Sơn) và núi Bà Đen (Tây Ninh).
-
-
-
-\---
-
-
-
-\# DÂU TÂY ĐÀ LẠT / MỘC CHÂU
-
-
-
-\## Dâu tây: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Quả hình nón hoặc tim nhỏ, vỏ quả mỏng màu đỏ tươi hoặc đỏ cam căng bóng, hạt nhỏ li ti màu vàng nhạt phủ ngoài bề mặt. Thịt quả mềm mại xốp mọng nước, vị chua ngọt thanh dịu nhẹ tự nhiên, hương thơm quyến rũ.
-
-\- Phân hạng: Hàng VIP (Dâu giống Hana/Hàn Quốc trồng nhà kính) quả to tròn mọng đỏ từ 20g - 35g/quả. Hàng xô quả nhỏ chua hơn.
-
-
-
-\## Dâu tây: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả đỏ tươi đều khắp thân quả, không có vệt trắng loang lổ ở gần cuống. Cuống và đài hoa còn xanh tươi dính chắc vào quả.
-
-\- Tránh quả mềm nhũn, chảy nhớt ướt hoặc cuống ngả sang màu nâu thâm vì dâu rất nhanh bị nấm mốc xâm nhập làm chua ủng.
-
-
-
-\## Dâu tây: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo sơ chế: Giữ nguyên cuống khi ngâm rửa nhẹ nhàng dưới vòi nước chảy (không ngắt cuống trước khi rửa để nước lã không ngấm vào ruột làm nhạt dâu). Rửa xong mới ngắt bỏ cuống.
-
-\- Món ngọt: Dâu tây dầm sữa chua, sinh tố dâu chuối yến mạch, mứt dâu tây phết bánh mì, bánh tart dâu tây, dâu tây nhúng socola.
-
-\- Món salad: Salad dâu tây ức gà xé sốt dầu giấm balsamic.
-
-
-
-\## Dâu tây: Quy cách bảo quản
-
-\- Lưu trữ tủ mát (2 - 4°C): Tuyệt đối KHÔNG rửa nước trước khi cất; xếp dâu 1 lớp vào hộp kín có lót khăn giấy khô hút ẩm, bảo quản từ 3 - 5 ngày.
-
-\- Cấp đông (-18°C): Rửa sạch bỏ cuống để ráo, cấp đông để xay sinh tố suốt 6 tháng.
-
-
-
-\## Dâu tây: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp chỉ 32 kcal/100g, cực giàu Vitamin C, Axit Ellagic, Mangan và Folate chống oxy hóa tế bào và làm sáng da.
-
-\- Lưu ý: Dâu tây nằm trong nhóm quả mỏng dễ nhiễm dư lượng thuốc bảo vệ thực vật, nên ưu tiên chọn nguồn trồng nhà màng hữu cơ/VietGAP.
-
-
-
-\## Dâu tây: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Chính vụ: Rộ từ tháng 11 đến tháng 4 năm sau.
-
-\- Vùng trồng tập trung: Vùng ôn đới mát mẻ Đà Lạt (Lâm Đồng) và Mộc Châu (Sơn La).
-
-
-
-\---
-
-
-
-\# CHANH DÂY (CHANH LEO)
-
-
-
-\## Chanh dây: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Quả hình cầu hoặc bầu dục nhỏ (10 - 15 quả/kg). Vỏ dày dai cứng màu tím sậm hoặc vàng óng. Ruột chứa nhiều hạt đen bọc màng nhầy màu vàng cam mọng đẫm nước cốt, vị chua thanh sắc nét xen ngọt dịu, hương thơm nồng nàn kích thích khứu giác.
-
-\- Phân hạng: Hàng loại 1 quả to nặng, vỏ tím bóng hoặc nhăn tự nhiên, cùi mỏng ruột đầy ắp cốt.
-
-
-
-\## Chanh dây: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả vỏ hơi nhăn nheo, màu tím sậm đậm đà, cầm nặng trịch tay (chanh càng nhăn vỏ thì nước càng ngọt thanh và đậm hương).
-
-\- Tránh quả lắc nghe tiếng óc nước lỏng bỏng bên trong (ruột đã bị tách vỏ thối chua) hoặc quả nhẹ bẫng khô ruột.
-
-
-
-\## Chanh dây: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo lấy cốt: Bổ đôi quả, dùng thìa cạo ruột vào rây miết nhẹ để lọc lấy nước cốt nguyên chất bỏ hạt, hoặc để nguyên hạt tùy món.
-
-\- Món đồ uống: Nước chanh dây mật ong hạt chia, trà đào chanh leo, sinh tố xoài chanh leo mát lạnh.
-
-\- Món sốt mặn \& bánh ngọt: Bò bít tết sốt chanh leo chua ngọt, cá hồi áp chảo sốt chanh leo mọng nước, bánh mousse chanh dây.
-
-
-
-\## Chanh dây: Quy cách bảo quản
-
-\- Nhiệt độ thường: Để nơi thoáng gió (24 - 28°C) dùng ngon trong 5 - 7 ngày.
-
-\- Ngăn mát tủ lạnh: Cho túi kín bảo quản được 2 - 3 tuần.
-
-\- Cấp đông (-18°C): Nạo toàn bộ ruột đổ vào khay đá viên cất tủ đông dùng dần suốt 6 tháng.
-
-
-
-\## Chanh dây: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp 97 kcal/100g, chứa nhiều Vitamin C, Vitamin A, Sắt, Kali và chất xơ giúp an thần, dễ ngủ, hạ huyết áp.
-
-\- Lưu ý: Người viêm loét dạ dày tá tràng nặng không uống nước chanh dây quá chua lúc bụng đói. Hạt chanh leo nuốt nhiều khó tiêu đối với người tiêu hóa yếu.
-
-
-
-\## Chanh dây: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Thu hoạch: Cho trái năng suất cao quanh năm.
-
-\- Vùng trồng trứ danh: Gia Lai, Đắk Lắk và Lâm Đồng.
-
-
-
-\---
-
-
-
-\# DỪA XIÊM XANH BẾN TRE
-
-
-
-\## Dừa xiêm: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Quả hình tròn hoặc bầu dục nhỏ, vỏ ngoài màu xanh lục tươi sáng. Trọng lượng nguyên quả từ 1.2kg đến 1.8kg. Nước dừa ngọt thanh khiết tự nhiên, không lợ. Cơm dừa nạo mỏng mềm dẻo như thạch. Thể tích nước từ 250ml đến 350ml/quả.
-
-\- Phân hạng: Dừa xiêm loại 1 chuẩn quả vừa phải (cơm nạo dẻo), nước ngọt sắc đạt độ Brix cao.
-
-
-
-\## Dừa xiêm: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả cuống còn dính chắc vào buồng, bấm nhẹ móng tay vào cuống mềm tưa nhựa ướt là dừa mới hái. Chọn dừa ở giai đoạn "cơm nạo dẻo" là nước ngọt đậm nhất.
-
-\- Tránh quả cuống teo thâm xì hoặc dừa gọt trọc bị ngâm hóa chất tẩy trắng.
-
-
-
-\## Dừa xiêm: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo bổ dừa: Dùng dao chặt vát chóp đầu vỏ dừa theo hình tròn rồi bẩy nhẹ nắp vỏ ra, cắm ống hút thưởng thức nguyên chất.
-
-\- Đồ uống \& giải khát: Uống trực tiếp tươi mát, thạch dừa xiêm nguyên trái mát lạnh, sinh tố dừa dầm trân châu Hải Phòng.
-
-\- Món mặn truyền thống: Nước dừa xiêm kho thịt ba chỉ (thịt kho tàu), gà hấp nước dừa, tôm càng xanh hấp nước dừa xiêm.
-
-
-
-\## Dừa xiêm: Quy cách bảo quản
-
-\- Dừa nguyên quả: Để nơi thoáng mát giữ được 7 - 10 ngày.
-
-\- Dừa gọt trọc: Bọc màng bọc kín cất ngăn mát tủ lạnh (2 - 5°C) giữ được 10 - 15 ngày. Nước dừa chặt ra phải uống ngay trong 1 - 2 tiếng.
-
-
-
-\## Dừa xiêm: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp 19 kcal/100ml nước, dồi dào chất điện giải tự nhiên (Kali, Natri, Magie, Canxi) giúp bù nước tức thì.
-
-\- CẢNH BÁO TƯƠNG KỴ: TUYỆT ĐỐI KHÔNG uống nước dừa xiêm lạnh vào ban đêm hoặc ngay sau khi vừa đi ngoài trời nắng gắt về vì gây sốc nhiệt, tụt huyết áp đột ngột và trúng gió lạnh bụng. Phụ nữ mang thai 3 tháng đầu kiêng uống nước dừa vì tính hàn mạnh làm mềm cơ trơn tử cung.
-
-
-
-\## Dừa xiêm: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Thu hoạch: Quanh năm suốt 4 mùa.
-
-\- Chỉ dẫn địa lý: Đặc sản độc quyền tỉnh Bến Tre (Châu Thành, Giồng Trôm).
-
-
-
-\---
-
-
-
-\# DỨA (KHÓM / THƠM) MD2 \& CẦU ĐÚC
-
-
-
-\## Dứa: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Giống Dứa MD2: Quả to (1.5kg - 2.5kg), mắt nở phẳng, vỏ mỏng, thịt vàng óng ngọt lịm không gây rát lưỡi.
-
-\- Giống Khóm Cầu Đúc: Quả nhỏ thon (0.8kg - 1.2kg), mắt sâu, vị ngọt đậm sắc nước.
-
-\- Phân hạng: Hàng loại 1 quả tròn bầu ngắn (nhiều thịt), mắt nở đều phẳng, chín vàng từ cuống lên chóp.
-
-
-
-\## Dứa: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả dáng tròn ngắn, mắt nở to phẳng, ngọn lá đỉnh còn xanh tươi cứng cáp. Ngửi đáy quả có mùi thơm ngọt dịu tự nhiên.
-
-\- Tránh quả có mùi chua khú hay nồng men rượu (dứa chín ủng thối), quả vỏ xanh đen mắt nhọn sát nhau vì là dứa non chua gắt.
-
-
-
-\## Dứa: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo gọt dứa không rát lưỡi: Gọt sạch vỏ ngoài, dùng dao khía chéo bỏ sạch 100% mắt dứa (mắt dứa chứa nấm mốc gây ngộ độc). Cắt miếng ngâm qua nước muối loãng 3 phút để phân hủy bớt enzyme bromelain gây rát lưỡi.
-
-\- Món mặn: Mực xào dứa cần tỏi, sườn xào chua ngọt, canh chua cá lóc nấu dứa, cá nục kho dứa nước dừa.
-
-\- Món ngọt \& tráng miệng: Nước ép dứa cần tây detox, mứt dứa dẻo cuộn bánh tráng, bánh dứa Đài Loan.
-
-
-
-\## Dứa: Quy cách bảo quản
-
-\- Nhiệt độ phòng: Để nơi thoáng mát hướng ngọn lên trên dùng trong 2 - 4 ngày.
-
-\- Ngăn mát tủ lạnh: Gọt vỏ bỏ mắt cắt miếng để hộp kín cất ở 4 - 8°C dùng trong 3 - 5 ngày.
-
-
-
-\## Dứa: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp 50 kcal/100g, chứa enzyme Bromelain phân giải protein mạnh mẽ, giàu Vitamin C và Mangan hỗ trợ tiêu hóa dầu mỡ và chống viêm.
-
-\- CẢNH BÁO TƯƠNG KỴ: Không ăn dứa cùng lúc với sữa tươi bò hoặc trứng gà sống vì enzyme bromelain làm kết tủa protein gây khó tiêu nôn ói. Người viêm loét dạ dày nặng không ăn lúc bụng đói.
-
-
-
-\## Dứa: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Vùng trồng nổi tiếng: Tân Phước (Tiền Giang), Cầu Đúc (Hậu Giang), Đồng Giao (Ninh Bình) và Quỳnh Lưu (Nghệ An).
-
-
-
-\---
-
-
-
-\# HỒNG GIÒN ĐÀ LẠT / SƠN LA
-
-
-
-\## Hồng giòn: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Dáng quả tròn dẹt (hồng Fuyu) hoặc hình tim thuôn (hồng chén). Trọng lượng từ 150g đến 250g/quả. Vỏ mỏng bóng màu vàng cam óng ả. Thịt quả vàng tươi, giòn rụm sần sật, không hạt hoặc ít hạt, vị ngọt thanh mát tự nhiên và tuyệt đối không chát.
-
-\- Phân hạng: Hàng loại 1 quả cứng đanh tay, vỏ bóng mịn không tì vết trầy xước, tai cuống xanh tươi bám chặt.
-
-
-
-\## Hồng giòn: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả cầm nặng trịch tay, sờ cứng cáp đanh chắc, vỏ vàng cam đều từ cuống đến đáy. Tai cuống còn màu xanh vàng bám khít thân quả.
-
-\- Tránh quả mềm nhũn, vỏ thâm đen xỉn màu hoặc tai quả bị dập rụng vì hồng đã quá hạn bảo quản hoặc bị nát ruột.
-
-
-
-\## Hồng giòn: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo sơ chế: Gọt vỏ mỏng, cắt miếng dọc theo chiều quả ăn trực tiếp tươi giòn.
-
-\- Món tráng miệng \& salad: Ăn tươi ướp lạnh, salad hồng giòn ức gà hạt điều, hồng giòn sấy dẻo treo gió kiểu Nhật (Hoshigaki).
-
-
-
-\## Hồng giòn: Quy cách bảo quản
-
-\- Ngăn mát tủ lạnh (4 - 8°C): Buộc kín trong túi nylon giữ độ giòn rụm từ 10 - 15 ngày.
-
-\- Tránh để ngoài nhiệt độ phòng quá lâu vì thịt quả sẽ tự chuyển từ giòn sang mềm dẻo. Không rửa nước trước khi cất.
-
-
-
-\## Hồng giòn: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp 70 kcal/100g, chứa Vitamin A (Beta-carotene) cực cao, Vitamin C, Mangan và chất xơ hòa tan giúp sáng mắt và bảo vệ mạch máu.
-
-\- CẢNH BÁO ĐẠI KỴ HÀNG ĐẦU: TUYỆT ĐỐI KHÔNG ăn hồng giòn cùng lúc hoặc gần bữa ăn với hải sản (tôm, cua, cá) hoặc thịt ngỗng giàu đạm. Chất Tanin và Pectin trong quả hồng khi gặp protein đậm đặc và axit dạ dày sẽ kết tủa thành khối bã sỏi dạ dày (bezoar) gây tắc ruột, thủng dạ dày cực kỳ nguy hiểm. Không ăn hồng lúc bụng đói cồn cào.
-
-
-
-\## Hồng giòn: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Chính vụ mùa thu: Từ tháng 8 đến tháng 11 dương lịch hàng năm.
-
-\- Vùng trồng nổi tiếng: Đà Lạt (Lâm Đồng), Mộc Châu (Sơn La) và Lạng Sơn.
-
-
-
-\---
-
-
-
-\# MÃNG CẦU XIÊM (MÃNG CẦU GAI)
-
-
-
-\## Mãng cầu xiêm: Đặc điểm nhận diện \& Phân hạng quy cách
-
-\- Dáng quả bầu dục dài hoặc hình tim méo, kích thước lớn từ 1.0kg đến 3.0kg/quả. Vỏ ngoài màu xanh thẫm phủ gai mềm cong không đau tay. Ruột gồm nhiều múi dính liền trắng muốt mọng nước, vị chua ngọt đậm đà hài hòa, hương thơm thanh mát.
-
-\- Phân hạng: Hàng loại 1 quả to cân đối, gai nở phẳng cách xa nhau, nắn mềm đều tay.
-
-
-
-\## Mãng cầu xiêm: Cách chọn tươi ngon \& Tránh hàng kém chất lượng
-
-\- Chọn quả da vàng xanh nhạt, các gai mềm nở to giãn rộng. Nắn nhẹ thấy mềm êm tay đàn hồi là quả chín tới.
-
-\- Tránh quả gai nhọn hoắt sát nhau cứng ngắc vì là quả non bị hái ép, khi chín sẽ bị nhạt sượng chua gắt.
-
-
-
-\## Mãng cầu xiêm: Có thể làm những món gì \& Mẹo sơ chế
-
-\- Mẹo bóc múi: Lột vỏ ngoài, tách thịt quả ra từng múi nhỏ rồi dùng thìa hoặc tay rút bỏ hạt đen bóng.
-
-\- Món tráng miệng \& giải khát: Sinh tố mãng cầu sữa đặc chua ngọt béo ngậy, mãng cầu dầm đường sữa chua đá tuyết, mứt mãng cầu xiêm dẻo ngày Tết, trà mãng cầu xiêm giải nhiệt.
-
-
-
-\## Mãng cầu xiêm: Quy cách bảo quản
-
-\- Chờ chín: Để nơi thoáng gió (24 - 28°C) từ 2 - 4 ngày để quả mềm thơm.
-
-\- Sau khi bóc múi: Cho hộp kín để ngăn mát dùng trong 3 ngày.
-
-\- Cấp đông (-18°C): Múi mãng cầu trộn chút đường đóng túi hút chân không trữ đông suốt 6 tháng.
-
-
-
-\## Mãng cầu xiêm: Dinh dưỡng, Lưu ý sức khỏe \& Thực phẩm tương kỵ
-
-\- Cung cấp 66 kcal/100g, chứa hợp chất nhóm Acetogenins, giàu Vitamin C, B1, B2 và Kali giúp tăng miễn dịch và kháng viêm.
-
-\- CẢNH BÁO: Hạt mãng cầu xiêm chứa độc tố; tuyệt đối không nuốt hay xay vỡ hạt vào đồ uống. Người bị huyết áp thấp hoặc bệnh Parkinson nên hạn chế dùng lượng lớn liên tục.
-
-
-
-\## Mãng cầu xiêm: Mùa vụ thu hoạch \& Vùng trồng trứ danh
-
-\- Thu hoạch: Rải đều quanh năm.
-
-\- Vùng trồng tập trung: Hậu Giang, Tiền Giang, Tây Ninh và Đắk Lắk.
-
+Nguồn: [Viện Dinh dưỡng — Bảng thành phần thực phẩm Việt Nam 2007, mã 5022, trang PDF 252](https://www.fao.org/fileadmin/templates/food_composition/documents/pdf/VTN_FCT_2007.pdf#page=252).
